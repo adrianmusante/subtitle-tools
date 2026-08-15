@@ -1,0 +1,5 @@
+{
+  "args": ["-o", "{{output}}", "{{input}}"],
+  "expected_target": "output"
+}
+

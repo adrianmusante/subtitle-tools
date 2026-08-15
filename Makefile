@@ -1,29 +1,67 @@
-SHELL=/bin/bash
-MAKEFLAGS+=-s
+SHELL := /bin/bash
+MAKEFLAGS += -s
 
-BUILD_DIR:="$(PWD)/bin"
-EXECUTABLE_NAME:=subtitle-tools
-MAIN_PACKAGE:=./cmd/$(EXECUTABLE_NAME)
-FIX_CASES_DIR:=./internal/cli/testdata/fix/cases
+# Resolve the directory of THIS Makefile (works with `make -C` and `make -f`)
+MAKEFILE_PATH := $(abspath $(lastword $(MAKEFILE_LIST)))
+PROJECT_DIR   := $(abspath $(dir $(MAKEFILE_PATH)))
 
-go-test:
-	@echo "Running tests..."
-	go test ./...
+GO            ?= go
+BINARY        ?= subtitle-tools
+PKG_MAIN      := $(PROJECT_DIR)/cmd/$(BINARY)
+BUILD_DIR     := $(PROJECT_DIR)/bin
+COVERAGE_OUT  ?= coverage.out
+INTERNAL_CLI_PATH := $(PROJECT_DIR)/internal/cli
+FIX_CASES_DIR := $(INTERNAL_CLI_PATH)/testdata/fix/cases
+LOCAL_DIR     := $(PROJECT_DIR)/_local
+
+.PHONY: help
+help:
+	@echo "Targets:"
+	@echo "  tidy                     - go mod tidy"
+	@echo "  fmt                      - go fmt ./..."
+	@echo "  test                     - run all unit tests (writes $(COVERAGE_OUT))"
+	@echo "  test-fix-regression       - run fix CLI regression fixtures"
+	@echo "  test-fix-cases            - list available fix CLI regression cases"
+	@echo "  test-fix-case             - run a single fix CLI case (CASE=... or fzf)"
+	@echo "  test-fix-update-expected  - regenerate fix CLI expected fixtures"
+	@echo "  build                    - build $(BINARY) into $(BUILD_DIR)/"
+	@echo "  build-windows            - build Windows amd64 .exe"
+	@echo "  build-windows-arm64      - build Windows arm64 .exe"
+	@echo "  build-all                - build for linux, windows, and macOS"
+	@echo "  version                  - print $(BINARY) version"
+	@echo "  release-tag              - create and push annotated tag (VERSION=x.y.z)"
+	@echo "  clean                    - remove $(BUILD_DIR) and $(COVERAGE_OUT)"
+	@echo "  fix-local-copy           - copy .srt files to _local/srt/source/<timestamp> (SRC=...)"
+	@echo "  fix-local-run            - run fix on a source snapshot (SOURCE=... or fzf, ARGS=...)"
+
+.PHONY: tidy
+tidy:
+	$(GO) mod tidy
+
+.PHONY: fmt
+fmt:
+	$(GO) fmt ./...
+
+.PHONY: test
+test:
+	$(GO) test -coverprofile=$(COVERAGE_OUT) ./...
 
 # Runs fix CLI regression fixtures without updating expected outputs.
-go-test-fix-regression:
-	@echo "Running fix CLI regression fixtures..."
-	go test ./internal/cli -run TestFixCLI_RegressionCases
+.PHONY: test-fix-regression
+test-fix-regression:
+	$(GO) test "$(INTERNAL_CLI_PATH)" -run TestFixCLI_RegressionCases
 
 # Lists available fix CLI regression cases.
-go-test-fix-cases:
+.PHONY: test-fix-cases
+test-fix-cases:
 	@echo "Available fix CLI regression cases:"
 	@find "$(FIX_CASES_DIR)" -mindepth 1 -maxdepth 1 -type d -exec basename {} \; | sort
 
 # Runs a single fix CLI regression case.
-# Usage: make go-test-fix-case CASE=strip-hi-safe-inplace
+# Usage: make test-fix-case CASE=strip-hi-safe-inplace
 # If CASE is empty and fzf is installed, an interactive selector is shown.
-go-test-fix-case:
+.PHONY: test-fix-case
+test-fix-case:
 	@CASE_NAME="$(CASE)"; \
 	if [ -z "$$CASE_NAME" ]; then \
 		if command -v fzf >/dev/null 2>&1; then \
@@ -40,48 +78,146 @@ go-test-fix-case:
 		exit 1; \
 	fi; \
 	echo "Running fix CLI regression case: $$CASE_NAME"; \
-	go test ./internal/cli -run "TestFixCLI_RegressionCases/$$CASE_NAME$$"
+	$(GO) test "$(INTERNAL_CLI_PATH)" -run "TestFixCLI_RegressionCases/$$CASE_NAME$$"
 
 # Regenerates expected outputs for fix CLI regression fixtures.
-go-test-fix-update-expected:
-	@echo "Updating fix CLI regression expected fixtures..."
-	UPDATE_FIX_GOLDEN=1 go test ./internal/cli -run TestFixCLI_RegressionCases
+.PHONY: test-fix-update-expected
+test-fix-update-expected:
+	UPDATE_FIX_GOLDEN=1 $(GO) test "$(INTERNAL_CLI_PATH)" -run TestFixCLI_RegressionCases
 
-go-sum:
-	rm -f go.sum && \
-	go mod tidy
-
+.PHONY: build
 build:
-	@echo "Building application..."
-	@mkdir -p "$(BUILD_DIR)"
-	go build -o "$(BUILD_DIR)/$(EXECUTABLE_NAME)" $(MAIN_PACKAGE)
+	mkdir -p $(BUILD_DIR)
+	$(GO) build -trimpath -ldflags="-s -w" -o $(BUILD_DIR)/$(BINARY) $(PKG_MAIN)
 
+.PHONY: build-windows
 build-windows:
-	@echo "Building for Windows (amd64)..."
-	@mkdir -p "$(BUILD_DIR)"
-	GOOS=windows GOARCH=amd64 go build -o "$(BUILD_DIR)/$(EXECUTABLE_NAME).exe" $(MAIN_PACKAGE)
+	mkdir -p $(BUILD_DIR)
+	GOOS=windows GOARCH=amd64 $(GO) build -trimpath -ldflags="-s -w" -o $(BUILD_DIR)/$(BINARY).exe $(PKG_MAIN)
 
+.PHONY: build-windows-arm64
 build-windows-arm64:
-	@echo "Building for Windows (arm64)..."
-	@mkdir -p "$(BUILD_DIR)"
-	GOOS=windows GOARCH=arm64 go build -o "$(BUILD_DIR)/$(EXECUTABLE_NAME)-arm64.exe" $(MAIN_PACKAGE)
+	mkdir -p $(BUILD_DIR)
+	GOOS=windows GOARCH=arm64 $(GO) build -trimpath -ldflags="-s -w" -o $(BUILD_DIR)/$(BINARY)-arm64.exe $(PKG_MAIN)
 
+.PHONY: build-all
 build-all: build build-windows build-windows-arm64
-	@echo "Building for macOS (amd64)..."
-	@mkdir -p "$(BUILD_DIR)"
-	GOOS=darwin GOARCH=amd64 go build -o "$(BUILD_DIR)/$(EXECUTABLE_NAME)-macos-amd64" $(MAIN_PACKAGE)
-	@echo "Building for macOS (arm64)..."
-	GOOS=darwin GOARCH=arm64 go build -o "$(BUILD_DIR)/$(EXECUTABLE_NAME)-macos-arm64" $(MAIN_PACKAGE)
-	@echo "All binaries built successfully!"
+	mkdir -p $(BUILD_DIR)
+	GOOS=darwin GOARCH=amd64 $(GO) build -trimpath -ldflags="-s -w" -o $(BUILD_DIR)/$(BINARY)-macos-amd64 $(PKG_MAIN)
+	GOOS=darwin GOARCH=arm64 $(GO) build -trimpath -ldflags="-s -w" -o $(BUILD_DIR)/$(BINARY)-macos-arm64 $(PKG_MAIN)
 
 .PHONY: version
 version:
-	@go run ./cmd/subtitle-tools --version
+	@$(GO) run $(PKG_MAIN) --version
 
-.PHONY: go-test go-test-fix-regression go-test-fix-cases go-test-fix-case go-test-fix-update-expected go-sum build build-windows build-windows-arm64 build-all release-tag
 # Usage: make release-tag VERSION=1.2.3
 .PHONY: release-tag
 release-tag:
 	@test -n "$(VERSION)" || (echo "VERSION is required (e.g. VERSION=1.2.3)" && exit 1)
 	git tag -a "v$(VERSION)" -m "Release v$(VERSION)"
 	git push origin "v$(VERSION)"
+
+.PHONY: clean
+clean:
+	rm -rf $(BUILD_DIR) $(COVERAGE_OUT)
+
+# Local fix workflow (uses LOCAL_DIR / _local/).
+# Copies all .srt files from SRC into a timestamped snapshot directory.
+# Usage: make fix-local-copy SRC=/path/to/subtitles
+.PHONY: fix-local-copy
+fix-local-copy:
+	@SRC_DIR="$(SRC)"; \
+	if [ -z "$$SRC_DIR" ]; then \
+		echo "SRC is required (e.g. SRC=/path/to/subtitles)"; \
+		exit 1; \
+	fi; \
+	if [ ! -d "$$SRC_DIR" ]; then \
+		echo "SRC must be an existing directory: $$SRC_DIR"; \
+		exit 1; \
+	fi; \
+	SRC_ABS="$$(cd "$$SRC_DIR" && pwd)"; \
+	TIMESTAMP="$$(date +%Y%m%d%H%M%S)"; \
+	DEST="$(LOCAL_DIR)/srt/source/$$TIMESTAMP"; \
+	COUNT=0; \
+	while IFS= read -r -d '' f; do \
+		rel="$${f#$$SRC_ABS/}"; \
+		mkdir -p "$$DEST/$$(dirname "$$rel")"; \
+		cp "$$f" "$$DEST/$$rel"; \
+		COUNT=$$((COUNT + 1)); \
+	done < <(find "$$SRC_ABS" -type f -name '*.srt' -print0); \
+	if [ "$$COUNT" -eq 0 ]; then \
+		echo "No .srt files found under $$SRC_ABS"; \
+		exit 1; \
+	fi; \
+	echo "Copied $$COUNT .srt file(s) to $$DEST"
+
+# Runs fix on all .srt files under a source directory with mirrored output layout.
+# Usage: make fix-local-run
+#        make fix-local-run SOURCE=/path/to/source
+#        make fix-local-run ARGS="--strip-hi --dry-run"
+.PHONY: fix-local-run
+fix-local-run: build
+	@SOURCE_DIR="$(SOURCE)"; \
+	if [ -z "$$SOURCE_DIR" ]; then \
+		if command -v fzf >/dev/null 2>&1; then \
+			SOURCE_NAME="$$(find "$(LOCAL_DIR)/srt/source" -mindepth 1 -maxdepth 1 -type d -exec basename {} \; 2>/dev/null | sort -r | fzf --prompt='Fix source> ' --height=40% --reverse --border --exit-0)"; \
+			if [ -n "$$SOURCE_NAME" ]; then \
+				SOURCE_DIR="$(LOCAL_DIR)/srt/source/$$SOURCE_NAME"; \
+			fi; \
+		fi; \
+	fi; \
+	if [ -z "$$SOURCE_DIR" ]; then \
+		echo "SOURCE is required (e.g. SOURCE=$(LOCAL_DIR)/srt/source/20260720123000)"; \
+		echo ""; \
+		echo "Available snapshots:"; \
+		find "$(LOCAL_DIR)/srt/source" -mindepth 1 -maxdepth 1 -type d -exec basename {} \; 2>/dev/null | sort -r; \
+		echo ""; \
+		echo "Tip: install fzf or pass SOURCE explicitly."; \
+		exit 1; \
+	fi; \
+	if [ ! -d "$$SOURCE_DIR" ]; then \
+		echo "SOURCE must be an existing directory: $$SOURCE_DIR"; \
+		exit 1; \
+	fi; \
+	SOURCE_DIR="$$(cd "$$SOURCE_DIR" && pwd)"; \
+	SOURCE_NAME="$$(basename "$$SOURCE_DIR")"; \
+	OUTPUT_BASE="$(LOCAL_DIR)/srt/output/$$SOURCE_NAME"; \
+	OUTPUT_DIR="$$OUTPUT_BASE"; \
+	idx=0; \
+	while [ -e "$$OUTPUT_DIR" ]; do \
+		idx=$$((idx + 1)); \
+		OUTPUT_DIR="$${OUTPUT_BASE}_$$idx"; \
+	done; \
+	mkdir -p "$$OUTPUT_DIR"; \
+	LOG_FILE="$$OUTPUT_DIR/fix.log"; \
+	: > "$$LOG_FILE"; \
+	echo "=== fix-local-run $$(date -Iseconds) ===" | tee -a "$$LOG_FILE"; \
+	echo "source: $$SOURCE_DIR" | tee -a "$$LOG_FILE"; \
+	echo "args: --skip-backup --strip-style $(ARGS)" | tee -a "$$LOG_FILE"; \
+	echo "" | tee -a "$$LOG_FILE"; \
+	COUNT=0; \
+	while IFS= read -r -d '' f; do \
+		rel="$${f#$$SOURCE_DIR/}"; \
+		out="$$OUTPUT_DIR/$$rel"; \
+		mkdir -p "$$(dirname "$$out")"; \
+		echo ">> $$rel" | tee -a "$$LOG_FILE"; \
+		"$(BUILD_DIR)/$(BINARY)" fix -v --skip-backup --strip-style -o "$$out" $(ARGS) "$$f" 2>&1 | tee -a "$$LOG_FILE"; \
+		echo "" | tee -a "$$LOG_FILE"; \
+		COUNT=$$((COUNT + 1)); \
+	done < <(find "$$SOURCE_DIR" -type f -name '*.srt' -print0); \
+	if [ "$$COUNT" -eq 0 ]; then \
+		echo "No .srt files found under $$SOURCE_DIR"; \
+		exit 1; \
+	fi; \
+	show_path() { local f="$$1"; echo -n "$$f" ; if command -v wslpath >/dev/null 2>&1; then printf ' -> %s' $$(wslpath -w "$$f"); fi }; \
+	echo "Processed $$COUNT .srt file(s)" | tee -a "$$LOG_FILE"; \
+	echo "  source: $$(show_path "$$SOURCE_DIR")" | tee -a "$$LOG_FILE"; \
+	echo "  output: $$(show_path "$$OUTPUT_DIR")" | tee -a "$$LOG_FILE"; \
+	echo "  log:    $$(show_path "$$LOG_FILE")" | tee -a "$$LOG_FILE"
+
+# =============================================================================
+# Optional local targets (not tracked by git).
+# Place `Makefile.local` next to this Makefile (same directory) for personal tasks.
+# If the file does not exist, this include is silently ignored.
+# =============================================================================
+-include $(PROJECT_DIR)/Makefile.local

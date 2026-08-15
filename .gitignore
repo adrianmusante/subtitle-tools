@@ -1,6 +1,7 @@
 .env
 docker-compose.override.yml
 _local/
+Makefile.local
 # Log file
 *.log
 
@@ -14,3 +15,6 @@ bin/
 logs/
 dist/
 tmp/
+
+# Go test coverage
+coverage.out

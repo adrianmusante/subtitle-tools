@@ -37,6 +37,33 @@ func TestReindex(t *testing.T) {
 	}
 }
 
+func TestValidateSubtitle(t *testing.T) {
+	valid := &Subtitle{FromTime: time.Second, ToTime: 2 * time.Second, Text: "Hello"}
+	cases := []struct {
+		name    string
+		sub     *Subtitle
+		wantErr bool
+	}{
+		{name: "valid", sub: valid, wantErr: false},
+		{name: "nil", sub: nil, wantErr: true},
+		{name: "zero_duration", sub: &Subtitle{FromTime: time.Second, ToTime: time.Second, Text: "Ghost"}, wantErr: true},
+		{name: "inverted", sub: &Subtitle{FromTime: 2 * time.Second, ToTime: time.Second, Text: "Oops"}, wantErr: true},
+		{name: "empty_text", sub: &Subtitle{FromTime: time.Second, ToTime: 2 * time.Second, Text: ""}, wantErr: true},
+		{name: "whitespace_only", sub: &Subtitle{FromTime: time.Second, ToTime: 2 * time.Second, Text: " \n\t "}, wantErr: true},
+	}
+	for _, tc := range cases {
+		t.Run(tc.name, func(t *testing.T) {
+			err := ValidateSubtitle(tc.sub)
+			if tc.wantErr && err == nil {
+				t.Fatalf("expected error, got nil")
+			}
+			if !tc.wantErr && err != nil {
+				t.Fatalf("expected no error, got %v", err)
+			}
+		})
+	}
+}
+
 func TestCleanText_TrimSpace(t *testing.T) {
 	cases := []struct {
 		name string

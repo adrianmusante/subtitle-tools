@@ -11,7 +11,7 @@ on:
         description: "What to do"
         type: choice
         required: true
-        default: dry-run
+        default: release
         options:
           - dry-run
           - release
@@ -35,8 +35,10 @@ jobs:
   goreleaser:
     name: Publish GitHub Release
     runs-on: [ubuntu-latest]
+    env:
+      GH_TOKEN: ${{ secrets.BOT_GH_TOKEN != '' && secrets.BOT_GH_TOKEN || secrets.GITHUB_TOKEN }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
           ref: ${{ github.event_name == 'workflow_dispatch' && inputs.branch || github.ref }}
@@ -164,7 +166,7 @@ jobs:
           version: ${{ env.GORELEASER_VERSION }}
           args: release --clean
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ env.GH_TOKEN }}
 
       # Attach the SBOM as a release asset when publishing.
       - name: Upload SBOM to GitHub Release

@@ -1,6 +1,9 @@
 package run
 
-import "os"
+import (
+	"os"
+	"time"
+)
 
 // NewWorkdir creates a unique per-run working directory.
 //
@@ -10,8 +13,9 @@ import "os"
 // If baseDir is provided, it ensures baseDir exists, creates a unique subdir
 // inside it, and returns a no-op cleanup function.
 func NewWorkdir(baseDir, prefix string) (runDir string, cleanup func(), err error) {
+	pattern := "subtitle-tools-" + prefix + "-" + time.Now().Format("20060102150405") + "-"
 	if baseDir == "" {
-		d, err := os.MkdirTemp("", "subtitle-tools-"+prefix+"-")
+		d, err := os.MkdirTemp("", pattern)
 		if err != nil {
 			return "", nil, err
 		}
@@ -21,7 +25,7 @@ func NewWorkdir(baseDir, prefix string) (runDir string, cleanup func(), err erro
 	if err := os.MkdirAll(baseDir, 0o755); err != nil {
 		return "", nil, err
 	}
-	d, err := os.MkdirTemp(baseDir, "subtitle-tools-"+prefix+"-")
+	d, err := os.MkdirTemp(baseDir, pattern)
 	if err != nil {
 		return "", nil, err
 	}

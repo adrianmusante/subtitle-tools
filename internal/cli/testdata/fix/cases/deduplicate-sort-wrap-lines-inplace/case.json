@@ -1,0 +1,5 @@
+{
+  "args": ["--strip-style", "--skip-backup", "{{input}}"],
+  "expected_target": "input"
+}
+

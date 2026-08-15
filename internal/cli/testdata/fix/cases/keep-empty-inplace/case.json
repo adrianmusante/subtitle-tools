@@ -1,0 +1,5 @@
+{
+  "args": ["--skip-backup", "{{input}}"],
+  "expected_target": "input"
+}
+

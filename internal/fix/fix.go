@@ -1,7 +1,6 @@
 package fix
 
 import (
-	"bufio"
 	"context"
 	"errors"
 	"fmt"
@@ -17,13 +16,10 @@ import (
 	"github.com/adrianmusante/subtitle-tools/internal/srt"
 )
 
-const DefaultMinWordsForMerging = 3
-const DefaultMaxLineLength = 70
-const DefaultMaxLinesPerSubtitle = 6
-
-// DefaultMinSubtitleDurationForDedup is the max duration to consider a subtitle
-// "super-short" and eligible for deduplication/merge if it repeats previous text.
-const DefaultMinSubtitleDurationForDedup = 150 * time.Millisecond
+// defaultMinSubtitleDurationForDedup is the max duration (and max gap from the
+// previous cue) for absorbing a super-short adjacent cue that only repeats
+// previous text (exact cue text or exact line containment — not substring).
+const defaultMinSubtitleDurationForDedup = 150 * time.Millisecond
 
 var translatorPattern = regexp.MustCompile(`(?i)traductor|traducción|traduccion|translate|translator`)
 
@@ -44,8 +40,8 @@ type Options struct {
 	DryRun     bool
 	WorkDir    string
 
-	MaxLineLength int
-	MinWordsMerge int
+	MaxLineLength  int
+	SkipWordsMerge bool
 
 	StripStyle     bool
 	StripHI        bool
@@ -72,9 +68,6 @@ func Run(ctx context.Context, opts Options) (Result, error) {
 	if opts.MaxLineLength <= 0 {
 		opts.MaxLineLength = DefaultMaxLineLength
 	}
-	if opts.MinWordsMerge <= 0 {
-		opts.MinWordsMerge = DefaultMinWordsForMerging
-	}
 	if opts.CreateBackup && opts.BackupExt == "" {
 		return Result{}, errors.New("backup ext is required")
 	}
@@ -93,32 +86,47 @@ func Run(ctx context.Context, opts Options) (Result, error) {
 
 	namer := run.NewTempNamer(opts.WorkDir, opts.InputPath)
 
-	tmpOutputPath, err := mergeSubtitles(opts.InputPath, opts, namer)
+	f, err := os.Open(opts.InputPath)
 	if err != nil {
-		if !errors.Is(err, ErrSubtitlesOutOfOrder) {
-			return Result{}, err
-		}
-		slog.Warn("Subtitles out of order. Trying to sort and remerge.")
-		// Attempt sort + remerge
-		sortedPath, err2 := sortSubtitles(tmpOutputPath, namer)
-		if err2 != nil {
-			return Result{}, fmt.Errorf("out of order; sorting failed: %w", err2)
-		}
-		mergedSortedFilePath, err3 := mergeSubtitles(sortedPath, opts, namer)
-		if err3 != nil {
-			return Result{}, fmt.Errorf("out of order; remerge failed: %w", err3)
-		}
-		tmpOutputPath = mergedSortedFilePath
+		return Result{}, err
 	}
-
-	tmpOutputPath, err = shiftTimeSubtitles(tmpOutputPath, opts.ShiftTime, namer)
+	subs, err := srt.ReadAll(f)
+	fs.CloseOrLog(f, opts.InputPath)
 	if err != nil {
 		return Result{}, err
 	}
 
+	srt.Sort(subs)
+	if err := dumpStep(opts.DryRun, namer, "sorted", subs); err != nil {
+		return Result{}, err
+	}
+
+	// Run twice to ensure the merged subtitles reach a stable, idempotent state
+	for i := range 2 {
+		subs, err = mergeSubtitles(subs, opts)
+		if err != nil {
+			return Result{}, err
+		}
+		stepName := fmt.Sprintf("merge-%d", i+1)
+		if err := dumpStep(opts.DryRun, namer, stepName, subs); err != nil {
+			return Result{}, err
+		}
+	}
+
+	if opts.ShiftTime != 0 {
+		subs, err = shiftTimeSubtitles(subs, opts.ShiftTime)
+		if err != nil {
+			return Result{}, err
+		}
+		if err := dumpStep(opts.DryRun, namer, "shift-time", subs); err != nil {
+			return Result{}, err
+		}
+	}
+
+	tmpOutputPath := namer.Step("staged")
 	// Guard: if all subtitles were stripped, preserve original content as fallback
 	// and keep the regular output flow so alternate destinations still get a file.
-	if info, statErr := os.Stat(tmpOutputPath); statErr == nil && info.Size() == 0 {
+	if len(subs) == 0 {
 		wasEmptyOutput = true
 		slog.Warn("processing produced an empty output; using original input as fallback",
 			"input_path", opts.InputPath)
@@ -127,6 +135,10 @@ func Run(ctx context.Context, opts Options) (Result, error) {
 			return Result{}, err
 		}
 		tmpOutputPath = fallbackOutputPath
+	} else {
+		if err := writeSubtitlesFile(tmpOutputPath, subs); err != nil {
+			return Result{}, err
+		}
 	}
 
 	outputPath := opts.OutputPath
@@ -140,7 +152,8 @@ func Run(ctx context.Context, opts Options) (Result, error) {
 
 	// If the destination already exists and has the same content as what we
 	// generated, don't overwrite it (avoids unnecessary file replacement / trash).
-	outputEquals, err := fs.FilesEqual(outputPath, tmpOutputPath)
+	// Missing destination yields an error from FilesEqual; treat as not equal.
+	outputEquals, _ := fs.FilesEqual(outputPath, tmpOutputPath)
 	if outputEquals {
 		slog.Info("output identical to existing file; not overwriting", "path", outputPath)
 	} else {
@@ -160,21 +173,20 @@ func Run(ctx context.Context, opts Options) (Result, error) {
 	return Result{WrittenPath: outputPath, WasEmpty: wasEmptyOutput}, nil
 }
 
-func isContinueLine(s string) bool {
-	if len(s) == 0 {
-		return true
+func dumpStep(dryRun bool, namer run.TempNamer, step string, subs []*srt.Subtitle) error {
+	if !dryRun {
+		return nil
 	}
-	r := []rune(s)[0]
-	return r == '&' || r == ',' || unicode.IsLower(r)
+	return writeSubtitlesFile(namer.Step(step), subs)
 }
 
-func isEndLine(s string) bool {
-	if len(s) == 0 {
-		return false
+func writeSubtitlesFile(path string, subs []*srt.Subtitle) error {
+	out, err := os.Create(path)
+	if err != nil {
+		return err
 	}
-	runes := []rune(s)
-	r := runes[len(runes)-1]
-	return r == '.' || r == '>'
+	defer fs.CloseOrLog(out, path)
+	return srt.WriteAll(out, subs)
 }
 
 func normalizeSubtitleText(text string, opts Options) string {
@@ -233,114 +245,85 @@ func isDecorativeLine(line string) bool {
 	return hasSymbol
 }
 
-func mergeShortLines(text string, minWords int, maxLineLen int) string {
-	lines := strings.Split(text, "\n")
-	var merged []string
-	var buffer string
-
-	for _, line := range lines {
-		line = strings.TrimSpace(line)
-		if !isHtmlTagLine(line) &&
-			len(strings.Fields(line)) <= minWords &&
-			(buffer == "" || (isContinueLine(line) && !isEndLine(buffer))) {
-			var candidate string
-			if len(buffer) > 0 {
-				candidate = buffer + " " + line
-			} else {
-				candidate = line
-			}
-			if len(candidate) >= maxLineLen {
-				if len(buffer) > 0 {
-					merged = append(merged, buffer)
-				}
-				buffer = line
-			} else {
-				buffer = candidate
-			}
-		} else {
-			if len(buffer) > 0 {
-				merged = append(merged, buffer)
-			}
-			buffer = line
-		}
+// shouldAbsorbShortDuplicate reports whether next is a flash cue that only
+// repeats last's text and should be folded into last by extending ToTime.
+// Requires: next duration < defaultMinSubtitleDurationForDedup, gap from last
+// end < that same threshold, and text match by full equality or exact line
+// containment (not substring Contains).
+func shouldAbsorbShortDuplicate(last, next *srt.Subtitle) bool {
+	if last == nil || next == nil {
+		return false
 	}
-	if len(buffer) > 0 {
-		merged = append(merged, buffer)
+	if next.ToTime-next.FromTime >= defaultMinSubtitleDurationForDedup {
+		return false
 	}
-	return srt.CleanText(strings.Join(merged, "\n"))
+	if next.FromTime-last.ToTime >= defaultMinSubtitleDurationForDedup {
+		return false
+	}
+	return cueTextRepeatedByLines(last.Text, next.Text)
 }
 
-func wrapSubtitleLines(text string, maxLen int) string {
-	lines := strings.Split(text, "\n")
-	var result []string
-
-	for _, line := range lines {
-		line = strings.TrimSpace(line)
-		if isHtmlTagLine(line) {
-			result = append(result, line)
-			continue
-		}
-		words := strings.Fields(line)
-		var currentLine string
-		var currentLen int
-
-		for _, word := range words {
-			extra := 0
-			if currentLen > 0 {
-				extra = 1
-			}
-			if currentLen+len(word)+extra > maxLen {
-				result = append(result, currentLine)
-				currentLine = word
-				currentLen = len(word)
-			} else {
-				if currentLen > 0 {
-					currentLine += " "
-					currentLen++
-				}
-				currentLine += word
-				currentLen += len(word)
-			}
-		}
-		if currentLen > 0 {
-			result = append(result, currentLine)
+func cueTextRepeatedByLines(lastText, nextText string) bool {
+	lastLines := nonEmptyTrimmedLines(strings.Split(lastText, "\n"))
+	nextLines := nonEmptyTrimmedLines(strings.Split(nextText, "\n"))
+	if len(lastLines) == 0 || len(nextLines) == 0 {
+		return false
+	}
+	if strings.Join(lastLines, "\n") == strings.Join(nextLines, "\n") {
+		return true
+	}
+	seen := make(map[string]struct{}, len(lastLines))
+	for _, line := range lastLines {
+		seen[line] = struct{}{}
+	}
+	for _, line := range nextLines {
+		if _, ok := seen[line]; !ok {
+			return false
 		}
 	}
-	return srt.CleanText(strings.Join(result, "\n"))
+	return true
 }
 
-func mergeSubtitles(inputPath string, opts Options, namer run.TempNamer) (string, error) {
-	if inputPath == "" {
-		return "", errors.New("empty file path")
-	}
-	outputTmpPath := namer.Step("merge")
-
-	f, err := os.Open(inputPath)
-	if err != nil {
-		return "", err
-	}
-	defer fs.CloseOrLog(f, inputPath)
-
-	out, err := os.Create(outputTmpPath)
-	if err != nil {
-		return "", err
-	}
-	defer fs.CloseOrLog(out, outputTmpPath)
-
-	scanner := bufio.NewScanner(f)
-
-	newIdx := 1
+func mergeSubtitles(subs []*srt.Subtitle, opts Options) ([]*srt.Subtitle, error) {
 	var lastSubtitle *srt.Subtitle
 	var processed []*srt.Subtitle
+	out := make([]*srt.Subtitle, 0, len(subs))
 	outOfOrder := false
 
-	for {
-		subtitle, err := srt.ReadOne(scanner)
-		if err != nil {
-			return outputTmpPath, err
+	flushLast := func() {
+		if lastSubtitle == nil {
+			return
 		}
+		s := lastSubtitle
+		lastSubtitle = nil // After flushing, the last subtitle is no longer valid
+		// Drop non-displayable cues (nil, zero/inverted duration, empty text).
+		// Overlapping zero-duration cues are already folded into last earlier in the loop.
+		if err := srt.ValidateSubtitle(s); err != nil {
+			return
+		}
+		text := srt.CleanText(s.Text)
+		text = dedupeCueLines(text)
+		text = layoutSubtitleLines(text, opts.MaxLineLength, opts.SkipWordsMerge)
+		// Layout may split a single line into identical lines (e.g. a repeated
+		// phrase that only becomes duplicate after wrap). Re-dedupe so one pass
+		// matches what a second fix would do; re-layout if the text changed.
+		if after := dedupeCueLines(text); after != text {
+			text = layoutSubtitleLines(after, opts.MaxLineLength, opts.SkipWordsMerge)
+		}
+		// Final CleanText is a safety net if dedupe/layout leave whitespace or empty lines.
+		text = srt.CleanText(text)
+		if len(text) != 0 {
+			s.Text = text
+			out = append(out, s)
+		}
+	}
 
-		if subtitle != nil { // Normalize text early to improve deduplication and translator skipping.
+	for i := 0; i <= len(subs); i++ {
+		var subtitle *srt.Subtitle
+		if i < len(subs) {
+			// Copy so normalize/merge mutations don't alias the input slice entries.
+			cp := *subs[i]
+			subtitle = &cp
 			normalizedText := normalizeSubtitleText(subtitle.Text, opts)
 			if normalizedText != subtitle.Text {
 				subtitle.Text = normalizedText
@@ -376,30 +359,23 @@ func mergeSubtitles(inputPath string, opts Options, namer run.TempNamer) (string
 					outOfOrder = true
 				} else { // Check for overlapping subtitles
 					if subtitle.FromTime-lastSubtitle.ToTime < 0 {
-						// If the next subtitle overlaps the previous one, merge the text and extend the end time.
+						// Merge overlapping text; keep the later end so a shorter (or zero-duration)
+						// overlapping cue cannot shrink the covering interval.
 						lastSubtitle.Text = strings.Join([]string{lastSubtitle.Text, subtitle.Text}, "\n")
-						lastSubtitle.ToTime = subtitle.ToTime
+						if subtitle.ToTime > lastSubtitle.ToTime {
+							lastSubtitle.ToTime = subtitle.ToTime
+						}
 						continue
 					}
-					// Skip super-short subtitles that mostly repeat the previous text; extend the previous subtitle instead.
-					if subtitle.ToTime-subtitle.FromTime < DefaultMinSubtitleDurationForDedup && strings.Contains(lastSubtitle.Text, subtitle.Text) {
+					// Absorb super-short adjacent cues that only repeat previous text.
+					if shouldAbsorbShortDuplicate(lastSubtitle, subtitle) {
 						lastSubtitle.ToTime = subtitle.ToTime
 						continue
 					}
 				}
 			}
 
-			lastSubtitle.Text = srt.CleanText(lastSubtitle.Text)
-			if len(lastSubtitle.Text) > 0 {
-				lastSubtitle.Text = wrapSubtitleLines(lastSubtitle.Text, opts.MaxLineLength)
-				lines := strings.Split(lastSubtitle.Text, "\n")
-				if len(lines) > DefaultMaxLinesPerSubtitle {
-					lastSubtitle.Text = mergeShortLines(lastSubtitle.Text, opts.MinWordsMerge, opts.MaxLineLength)
-				}
-				if err := srt.WriteOne(out, lastSubtitle, &newIdx); err != nil {
-					return outputTmpPath, err
-				}
-			}
+			flushLast()
 		}
 
 		if subtitle == nil {
@@ -409,79 +385,19 @@ func mergeSubtitles(inputPath string, opts Options, namer run.TempNamer) (string
 	}
 
 	if outOfOrder {
-		return outputTmpPath, ErrSubtitlesOutOfOrder
+		return out, ErrSubtitlesOutOfOrder
 	}
-	return outputTmpPath, nil
+	return out, nil
 }
 
-func sortSubtitles(inputPath string, namer run.TempNamer) (string, error) {
-	if inputPath == "" {
-		return "", errors.New("empty file path")
-	}
-	outputPath := namer.Step("sort")
-
-	f, err := os.Open(inputPath)
-	if err != nil {
-		return "", err
-	}
-	defer fs.CloseOrLog(f, inputPath)
-
-	subtitles, err := srt.ReadAll(f)
-	if err != nil {
-		return outputPath, err
-	}
-
-	srt.Sort(subtitles)
-
-	out, err := os.Create(outputPath)
-	if err != nil {
-		return "", err
-	}
-	defer fs.CloseOrLog(out, outputPath)
-
-	err = srt.WriteAll(out, subtitles)
-	if err != nil {
-		return outputPath, err
-	}
-
-	return outputPath, nil
-}
-
-func shiftTimeSubtitles(inputPath string, shiftTime time.Duration, namer run.TempNamer) (string, error) {
-	if inputPath == "" {
-		return "", errors.New("empty file path")
-	}
+func shiftTimeSubtitles(subs []*srt.Subtitle, shiftTime time.Duration) ([]*srt.Subtitle, error) {
 	if shiftTime == 0 {
-		return inputPath, nil
+		return subs, nil
 	}
 
 	slog.Info("shifting subtitle times", "shift_time", shiftTime)
 
-	f, err := os.Open(inputPath)
-	if err != nil {
-		return "", err
-	}
-	defer fs.CloseOrLog(f, inputPath)
-
-	outputTmpPath := namer.Step("shift-time")
-	out, err := os.Create(outputTmpPath)
-	if err != nil {
-		return "", err
-	}
-	defer fs.CloseOrLog(out, outputTmpPath)
-
-	scanner := bufio.NewScanner(f)
-	newIdx := 1
-	for {
-		subtitle, err := srt.ReadOne(scanner)
-		if err != nil {
-			return outputTmpPath, err
-		}
-		if subtitle == nil {
-			break
-		}
-
-		// Shift times and check for negative results.
+	for i, subtitle := range subs {
 		origFrom := subtitle.FromTime
 		origTo := subtitle.ToTime
 		shiftedFrom := origFrom + shiftTime
@@ -491,18 +407,14 @@ func shiftTimeSubtitles(inputPath string, shiftTime time.Duration, namer run.Tem
 			slog.Debug("negative subtitle time after shift", "subtitle", subtitle,
 				"shifted_from", shiftedFrom, "shifted_to", shiftedTo,
 				"shift_time", shiftTime)
-			return outputTmpPath, fmt.Errorf(
+			return subs, fmt.Errorf(
 				"negative subtitle time after shift for cue %d: original [%v --> %v], shifted [%v --> %v], shift %v",
-				newIdx, origFrom, origTo, shiftedFrom, shiftedTo, shiftTime,
+				i+1, origFrom, origTo, shiftedFrom, shiftedTo, shiftTime,
 			)
 		}
 
 		subtitle.FromTime = shiftedFrom
 		subtitle.ToTime = shiftedTo
-
-		if err := srt.WriteOne(out, subtitle, &newIdx); err != nil {
-			return outputTmpPath, err
-		}
 	}
-	return outputTmpPath, nil
+	return subs, nil
 }

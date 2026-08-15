@@ -205,3 +205,18 @@ func Reindex(subtitles []*Subtitle) {
 		s.Idx = i + 1
 	}
 }
+
+// ValidateSubtitle reports whether a cue is displayable: non-nil, positive
+// duration (FromTime < ToTime), and non-empty text after CleanText.
+func ValidateSubtitle(subtitle *Subtitle) error {
+	if subtitle == nil {
+		return fmt.Errorf("nil subtitle")
+	}
+	if subtitle.FromTime >= subtitle.ToTime {
+		return fmt.Errorf("invalid subtitle time range: from %s to %s", subtitle.FromTime, subtitle.ToTime)
+	}
+	if CleanText(subtitle.Text) == "" {
+		return fmt.Errorf("empty subtitle text")
+	}
+	return nil
+}

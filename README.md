@@ -41,12 +41,13 @@ Fixes:
 - overlaps: subtitles sharing the same time span.
 - out of order: subtitles not sorted by time.
 - cue index: invalid sequence of cue indices.
-- line wrap: rewraps lines that may exceed typical screen width.
+- line wrap: merges continuable short lines and rewraps phrases with balanced breaks under max line length.
 - style stripping: removes styling such as HTML tags (when enabled).
 - HI stripping: removes hearing-impaired cues (when enabled).
 - empty cues: removes subtitles with no text.
+- zero-duration cues: removes orphan subtitles whose start equals end time; zero-duration cues that overlap a previous cue are merged into it via the normal overlap handling.
 - decoration-only cues: removes cues that contain only decorative symbols (e.g. music notes) and no other text.
-- deduplication: removes duplicated subtitles.
+- deduplication: removes duplicated subtitles and repeated lines within a cue (dialogue/exclamation echoes may repeat at most twice only when the cue has no other spam; otherwise strict first-occurrence dedupe applies; pure single-letter/numeric spelling cues are left intact; when a cue has a real phrase, consecutive single-letter/numeric noise runs longer than 3 lines are stripped).
 - time shifting: shifts all cue times by a specified duration (when enabled).
 
 #### Usage:
@@ -57,18 +58,18 @@ subtitle-tools fix [flags] <input-file>
 
 Flags:
 
-| Flag                | Environment variable     | Description                                                                       | Type     | Default    |
-|---------------------|--------------------------|-----------------------------------------------------------------------------------|----------|------------|
-| `--dry-run`         | `SUBTITLE_TOOLS_DRY_RUN` | Write output to a temporary file and do not overwrite the original                | bool     | `false`    |
-| `--max-line-len`    |                          | Max line length when wrapping                                                     | int      | `70`       |
-| `--min-words-merge` |                          | Minimum words to consider a line short for merging                                | int      | `3`        |
-| `-o, --output`      |                          | Output file path (defaults to overwriting input)                                  | string   |            |
-| `--shift-time`      |                          | Shift all cue times by the specified duration (e.g. 500ms, -2s, 1s250ms)          | duration | `0s`       |
-| `--skip-backup`     |                          | Do not create a .bak backup when overwriting the input file                       | bool     | `false`    |
-| `--strip-hi`        |                          | Remove hearing-impaired cues (e.g. [music])                                       | bool     | `false`    |
-| `--strip-hi-mode`   |                          | HI stripping mode: safe, standard, safe-plus, standard-plus                       | string   | `standard` |
-| `--strip-style`     |                          | Remove HTML/XML style tags from subtitle text                                     | bool     | `false`    |
-| `-w, --workdir`     | `SUBTITLE_TOOLS_WORKDIR` | Working directory base; unique subdirectory per run                               | string   |            |
+| Flag                 | Environment variable     | Description                                                                              | Type     | Default    |
+|----------------------|--------------------------|------------------------------------------------------------------------------------------|----------|------------|
+| `--dry-run`          | `SUBTITLE_TOOLS_DRY_RUN` | Write output to a temporary file and do not overwrite the original                       | bool     | `false`    |
+| `--max-line-len`     |                          | Max line length when wrapping                                                            | int      | `60`       |
+| `-o, --output`       |                          | Output file path (defaults to overwriting input)                                         | string   |            |
+| `--shift-time`       |                          | Shift all cue times by the specified duration (e.g. 500ms, -2s, 1s250ms)                 | duration | `0s`       |
+| `--skip-backup`      |                          | Do not create a .bak backup when overwriting the input file                              | bool     | `false`    |
+| `--skip-words-merge` |                          | Do not merge continuable short lines; only wrap each line independently                  | bool     | `false`    |
+| `--strip-hi`         |                          | Remove hearing-impaired cues (e.g. [music])                                              | bool     | `false`    |
+| `--strip-hi-mode`    |                          | HI stripping mode: safe, standard, safe-plus, standard-plus                              | string   | `standard` |
+| `--strip-style`      |                          | Remove HTML/XML style tags from subtitle text                                            | bool     | `false`    |
+| `-w, --workdir`      | `SUBTITLE_TOOLS_WORKDIR` | Working directory base; unique subdirectory per run                                      | string   |            |
 
 Behavior:
 - If `-o/--output` is omitted, `fix` overwrites the input file.
@@ -77,6 +78,7 @@ Behavior:
 - If `-w/--workdir` is provided, a unique subdirectory is created inside it per run.
   If omitted, a system temp directory is used and deleted at the end.
 - If `--strip-style` is set, all styling (e.g. HTML tags) is removed from subtitle lines.
+- By default, `fix` merges continuable short lines and wraps each phrase with balanced line breaks under `--max-line-len`. Use `--skip-words-merge` to wrap each original line independently without merging.
 - If `--strip-hi` is set, HI cues are removed after style stripping.
 - `--strip-hi-mode safe` is conservative: strips only `[]` cues with low risk of over-cleaning.
 - `--strip-hi-mode standard` (default) is more thorough: strips `[]` cues including speaker prefixes and inline cues.

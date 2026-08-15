@@ -1,6 +1,7 @@
 package fix
 
 import (
+	"bytes"
 	"context"
 	"os"
 	"path/filepath"
@@ -9,6 +10,7 @@ import (
 	"time"
 
 	"github.com/adrianmusante/subtitle-tools/internal/run"
+	"github.com/adrianmusante/subtitle-tools/internal/srt"
 )
 
 func TestFixFile_DryRun_WritesTempAndKeepsOriginal(t *testing.T) {
@@ -30,7 +32,7 @@ func TestFixFile_DryRun_WritesTempAndKeepsOriginal(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		SkipTranslator: true,
 		CreateBackup:   false,
 		BackupExt:      ".bak",
@@ -58,6 +60,141 @@ func TestFixFile_DryRun_WritesTempAndKeepsOriginal(t *testing.T) {
 	if _, err := os.Stat(res.WrittenPath); err != nil {
 		t.Fatalf("expected output file to exist: %v", err)
 	}
+
+	if !hasStepDump(t, workdir, "sorted") {
+		t.Fatalf("dry-run should dump sorted step")
+	}
+	if !hasStepDump(t, workdir, "merge-1") {
+		t.Fatalf("dry-run should dump merge step")
+	}
+}
+
+func hasStepDump(t *testing.T, workdir, step string) bool {
+	t.Helper()
+	entries, err := os.ReadDir(workdir)
+	if err != nil {
+		t.Fatalf("ReadDir: %v", err)
+	}
+	suffix := "." + step + ".srt"
+	for _, e := range entries {
+		if strings.HasSuffix(e.Name(), suffix) {
+			return true
+		}
+	}
+	return false
+}
+
+func TestFixFile_OutOfOrder_SortsOriginalAndMergesOverlapsOnce(t *testing.T) {
+	workdir, cleanup, err := run.NewWorkdir("", "test")
+	if err != nil {
+		t.Fatalf("NewWorkdir: %v", err)
+	}
+	defer cleanup()
+
+	input := filepath.Join(workdir, "in.srt")
+	// Cue that ends before the previous starts. Sort runs first, then a single
+	// merge overlaps the earlier pair on raw text.
+	orig := strings.Join([]string{
+		"1",
+		"00:00:10,000 --> 00:00:11,000",
+		"Late",
+		"",
+		"2",
+		"00:00:01,000 --> 00:00:05,000",
+		"Alpha",
+		"",
+		"3",
+		"00:00:03,000 --> 00:00:06,000",
+		"Beta",
+		"",
+		"",
+	}, "\n")
+	if err := os.WriteFile(input, []byte(orig), 0o644); err != nil {
+		t.Fatalf("WriteFile: %v", err)
+	}
+
+	res, err := Run(context.Background(), Options{
+		InputPath:      input,
+		OutputPath:     "",
+		DryRun:         true,
+		WorkDir:        workdir,
+		MaxLineLength:  DefaultMaxLineLength,
+		SkipWordsMerge: false,
+		SkipTranslator: true,
+		CreateBackup:   false,
+		BackupExt:      ".bak",
+	})
+	if err != nil {
+		t.Fatalf("Run: %v", err)
+	}
+
+	gotB, err := os.ReadFile(res.WrittenPath)
+	if err != nil {
+		t.Fatalf("ReadFile output: %v", err)
+	}
+	got := string(gotB)
+	want := strings.Join([]string{
+		"1",
+		"00:00:01,000 --> 00:00:06,000",
+		"Alpha",
+		"Beta",
+		"",
+		"2",
+		"00:00:10,000 --> 00:00:11,000",
+		"Late",
+		"",
+		"",
+	}, "\n")
+	if got != want {
+		t.Fatalf("out-of-order overlap merge mismatch\ngot:\n%s\nwant:\n%s", got, want)
+	}
+
+	if !hasStepDump(t, workdir, "sorted") {
+		t.Fatalf("dry-run should dump sorted step")
+	}
+	if !hasStepDump(t, workdir, "merge-1") {
+		t.Fatalf("dry-run should dump merge step")
+	}
+
+	sortedPath := stepDumpPath(t, workdir, "sorted")
+	sortedB, err := os.ReadFile(sortedPath)
+	if err != nil {
+		t.Fatalf("ReadFile sorted dump: %v", err)
+	}
+	wantSorted := strings.Join([]string{
+		"1",
+		"00:00:01,000 --> 00:00:05,000",
+		"Alpha",
+		"",
+		"2",
+		"00:00:03,000 --> 00:00:06,000",
+		"Beta",
+		"",
+		"3",
+		"00:00:10,000 --> 00:00:11,000",
+		"Late",
+		"",
+		"",
+	}, "\n")
+	if string(sortedB) != wantSorted {
+		t.Fatalf("sorted dump mismatch\ngot:\n%s\nwant:\n%s", sortedB, wantSorted)
+	}
+}
+
+func stepDumpPath(t *testing.T, workdir, step string) string {
+	t.Helper()
+	entries, err := os.ReadDir(workdir)
+	if err != nil {
+		t.Fatalf("ReadDir: %v", err)
+	}
+	suffix := "." + step + ".srt"
+	for _, e := range entries {
+		if strings.HasSuffix(e.Name(), suffix) {
+			return filepath.Join(workdir, e.Name())
+		}
+	}
+	t.Fatalf("no dump for step %q", step)
+	return ""
 }
 
 func TestFixFile_InPlace_CreatesBackup(t *testing.T) {
@@ -81,7 +218,7 @@ func TestFixFile_InPlace_CreatesBackup(t *testing.T) {
 		DryRun:         false,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		SkipTranslator: true,
 		CreateBackup:   true,
 		BackupExt:      ".bak",
@@ -124,7 +261,7 @@ func TestFixFile_InPlace_NoChanges_DoesNotCreateBackup(t *testing.T) {
 		DryRun:         false,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		SkipTranslator: true,
 		CreateBackup:   true,
 		BackupExt:      ".bak",
@@ -217,7 +354,7 @@ func TestFixFile_StripStyle_RemovesTags(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripStyle:     true,
 		SkipTranslator: true,
 		CreateBackup:   false,
@@ -293,7 +430,7 @@ func TestFixFile_StripHI_RemovesHICues(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripHI:        true,
 		SkipTranslator: true,
 		CreateBackup:   false,
@@ -406,7 +543,7 @@ func TestFixFile_StripHI_SafePlus_RemovesClosedMultilineCue(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripHI:        true,
 		StripHIMode:    StripHIModeSafePlus,
 		SkipTranslator: true,
@@ -464,7 +601,7 @@ func TestFixFile_StripHI_Safe_RemovesLineReducedToDash(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripHI:        true,
 		StripHIMode:    StripHIModeSafe,
 		SkipTranslator: true,
@@ -494,8 +631,7 @@ func TestFixFile_StripHI_Safe_RemovesLeadingCueWithColon(t *testing.T) {
 	orig := strings.Join([]string{
 		"1",
 		"00:00:01,000 --> 00:00:02,000",
-		"[over radio]: Utah... hit by",
-		"machine-gun fire. Casualties...",
+		"[over radio]: Utah... hit by machine-gun fire. Casualties...",
 		"",
 		"",
 	}, "\n")
@@ -506,8 +642,7 @@ func TestFixFile_StripHI_Safe_RemovesLeadingCueWithColon(t *testing.T) {
 	expected := strings.Join([]string{
 		"1",
 		"00:00:01,000 --> 00:00:02,000",
-		"Utah... hit by",
-		"machine-gun fire. Casualties...",
+		"Utah... hit by machine-gun fire. Casualties...",
 		"",
 		"",
 	}, "\n")
@@ -518,7 +653,7 @@ func TestFixFile_StripHI_Safe_RemovesLeadingCueWithColon(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripHI:        true,
 		StripHIMode:    StripHIModeSafe,
 		SkipTranslator: true,
@@ -548,8 +683,7 @@ func TestFixFile_StripHI_Standard_RemovesLeadingCueWithColon(t *testing.T) {
 	orig := strings.Join([]string{
 		"1",
 		"00:00:01,000 --> 00:00:02,000",
-		"[over radio]: Utah... hit by",
-		"machine-gun fire. Casualties...",
+		"[over radio]: Utah... hit by machine-gun fire. Casualties...",
 		"",
 		"",
 	}, "\n")
@@ -560,8 +694,7 @@ func TestFixFile_StripHI_Standard_RemovesLeadingCueWithColon(t *testing.T) {
 	expected := strings.Join([]string{
 		"1",
 		"00:00:01,000 --> 00:00:02,000",
-		"Utah... hit by",
-		"machine-gun fire. Casualties...",
+		"Utah... hit by machine-gun fire. Casualties...",
 		"",
 		"",
 	}, "\n")
@@ -572,7 +705,7 @@ func TestFixFile_StripHI_Standard_RemovesLeadingCueWithColon(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripHI:        true,
 		StripHIMode:    StripHIModeStandard,
 		SkipTranslator: true,
@@ -624,7 +757,7 @@ func TestFixFile_StripHI_StandardMode(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripHI:        true,
 		StripHIMode:    StripHIModeStandard,
 		SkipTranslator: true,
@@ -678,7 +811,7 @@ func TestFixFile_StripHI_StandardPlusMode(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripHI:        true,
 		StripHIMode:    StripHIModeStandardPlus,
 		SkipTranslator: true,
@@ -735,7 +868,7 @@ func TestFixFile_StripStyleThenHI(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripStyle:     true,
 		StripHI:        true,
 		SkipTranslator: true,
@@ -756,39 +889,36 @@ func TestFixFile_StripStyleThenHI(t *testing.T) {
 	}
 }
 
-func TestShiftTimeSubtitles_ZeroShift_ReturnsSamePath(t *testing.T) {
-	workdir, cleanup, err := run.NewWorkdir("", "test")
+func mustReadSubs(t *testing.T, content string) []*srt.Subtitle {
+	t.Helper()
+	subs, err := srt.ReadAll(strings.NewReader(content))
 	if err != nil {
-		t.Fatalf("NewWorkdir: %v", err)
+		t.Fatalf("ReadAll: %v", err)
 	}
-	defer cleanup()
+	return subs
+}
 
-	input := filepath.Join(workdir, "in.srt")
-	orig := "1\n00:00:01,000 --> 00:00:02,000\nHello\n\n"
-	if err := os.WriteFile(input, []byte(orig), 0o644); err != nil {
-		t.Fatalf("WriteFile: %v", err)
+func mustWriteSubs(t *testing.T, subs []*srt.Subtitle) string {
+	t.Helper()
+	var buf bytes.Buffer
+	if err := srt.WriteAll(&buf, subs); err != nil {
+		t.Fatalf("WriteAll: %v", err)
 	}
+	return buf.String()
+}
 
-	namer := run.NewTempNamer(workdir, input)
-	shiftTime := time.Duration(0)
-
-	outPath, err := shiftTimeSubtitles(input, shiftTime, namer)
+func TestShiftTimeSubtitles_ZeroShift_ReturnsSameSlice(t *testing.T) {
+	subs := mustReadSubs(t, "1\n00:00:01,000 --> 00:00:02,000\nHello\n\n")
+	out, err := shiftTimeSubtitles(subs, 0)
 	if err != nil {
 		t.Fatalf("shiftTimeSubtitles: %v", err)
 	}
-	if outPath != input {
-		t.Fatalf("zero shift should return input path unchanged; got %q", outPath)
+	if len(out) != 1 || out[0] != subs[0] {
+		t.Fatalf("zero shift should return the same slice entries")
 	}
 }
 
 func TestShiftTimeSubtitles_PositiveShift(t *testing.T) {
-	workdir, cleanup, err := run.NewWorkdir("", "test")
-	if err != nil {
-		t.Fatalf("NewWorkdir: %v", err)
-	}
-	defer cleanup()
-
-	input := filepath.Join(workdir, "in.srt")
 	orig := strings.Join([]string{
 		"1",
 		"00:00:01,000 --> 00:00:02,000",
@@ -800,10 +930,6 @@ func TestShiftTimeSubtitles_PositiveShift(t *testing.T) {
 		"",
 		"",
 	}, "\n")
-	if err := os.WriteFile(input, []byte(orig), 0o644); err != nil {
-		t.Fatalf("WriteFile: %v", err)
-	}
-
 	expected := strings.Join([]string{
 		"1",
 		"00:00:03,000 --> 00:00:04,000",
@@ -816,31 +942,16 @@ func TestShiftTimeSubtitles_PositiveShift(t *testing.T) {
 		"",
 	}, "\n")
 
-	namer := run.NewTempNamer(workdir, input)
-	shiftTime := 2 * time.Second
-
-	outPath, err := shiftTimeSubtitles(input, shiftTime, namer)
+	out, err := shiftTimeSubtitles(mustReadSubs(t, orig), 2*time.Second)
 	if err != nil {
 		t.Fatalf("shiftTimeSubtitles: %v", err)
 	}
-
-	b, err := os.ReadFile(outPath)
-	if err != nil {
-		t.Fatalf("ReadFile: %v", err)
-	}
-	if string(b) != expected {
-		t.Fatalf("output mismatch\nexpected:\n%s\n\nactual:\n%s", expected, string(b))
+	if got := mustWriteSubs(t, out); got != expected {
+		t.Fatalf("output mismatch\nexpected:\n%s\n\nactual:\n%s", expected, got)
 	}
 }
 
 func TestShiftTimeSubtitles_NegativeShift(t *testing.T) {
-	workdir, cleanup, err := run.NewWorkdir("", "test")
-	if err != nil {
-		t.Fatalf("NewWorkdir: %v", err)
-	}
-	defer cleanup()
-
-	input := filepath.Join(workdir, "in.srt")
 	orig := strings.Join([]string{
 		"1",
 		"00:00:02,000 --> 00:00:03,000",
@@ -852,10 +963,6 @@ func TestShiftTimeSubtitles_NegativeShift(t *testing.T) {
 		"",
 		"",
 	}, "\n")
-	if err := os.WriteFile(input, []byte(orig), 0o644); err != nil {
-		t.Fatalf("WriteFile: %v", err)
-	}
-
 	expected := strings.Join([]string{
 		"1",
 		"00:00:01,500 --> 00:00:02,500",
@@ -868,40 +975,18 @@ func TestShiftTimeSubtitles_NegativeShift(t *testing.T) {
 		"",
 	}, "\n")
 
-	namer := run.NewTempNamer(workdir, input)
-	shiftTime := -500 * time.Millisecond
-
-	outPath, err := shiftTimeSubtitles(input, shiftTime, namer)
+	out, err := shiftTimeSubtitles(mustReadSubs(t, orig), -500*time.Millisecond)
 	if err != nil {
 		t.Fatalf("shiftTimeSubtitles: %v", err)
 	}
-
-	b, err := os.ReadFile(outPath)
-	if err != nil {
-		t.Fatalf("ReadFile: %v", err)
-	}
-	if string(b) != expected {
-		t.Fatalf("output mismatch\nexpected:\n%s\n\nactual:\n%s", expected, string(b))
+	if got := mustWriteSubs(t, out); got != expected {
+		t.Fatalf("output mismatch\nexpected:\n%s\n\nactual:\n%s", expected, got)
 	}
 }
 
 func TestShiftTimeSubtitles_NegativeResult_ReturnsError(t *testing.T) {
-	workdir, cleanup, err := run.NewWorkdir("", "test")
-	if err != nil {
-		t.Fatalf("NewWorkdir: %v", err)
-	}
-	defer cleanup()
-
-	input := filepath.Join(workdir, "in.srt")
-	orig := "1\n00:00:01,000 --> 00:00:02,000\nHello\n\n"
-	if err := os.WriteFile(input, []byte(orig), 0o644); err != nil {
-		t.Fatalf("WriteFile: %v", err)
-	}
-
-	namer := run.NewTempNamer(workdir, input)
-	shiftTime := -2 * time.Second // -2s, causes 1s - 2s = -1s
-
-	_, err = shiftTimeSubtitles(input, shiftTime, namer)
+	subs := mustReadSubs(t, "1\n00:00:01,000 --> 00:00:02,000\nHello\n\n")
+	_, err := shiftTimeSubtitles(subs, -2*time.Second) // -2s, causes 1s - 2s = -1s
 	if err == nil {
 		t.Fatal("expected an error for negative subtitle time, got nil")
 	}
@@ -936,7 +1021,7 @@ func TestFixFile_KeepStyle_Default(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		SkipTranslator: true,
 		CreateBackup:   false,
 		BackupExt:      ".bak",
@@ -974,7 +1059,7 @@ func TestFixFile_InvalidStripHIMode_ReturnsError(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripHI:        true,
 		StripHIMode:    "super-aggressive",
 		SkipTranslator: true,
@@ -1019,7 +1104,7 @@ func TestFixFile_StripHI_Standard_PreservesDialogueDash(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripHI:        true,
 		StripHIMode:    StripHIModeStandard,
 		SkipTranslator: true,
@@ -1053,8 +1138,7 @@ func TestFixFile_StripHI_Standard_PreservesMusicWithLyrics_AndRemovesEmptyMusicL
 		"",
 		"2",
 		"00:00:03,000 --> 00:00:04,000",
-		"♪ He had a boogie style",
-		"that no one else could play ♪",
+		"♪ He had a boogie style that no one else could play ♪",
 		"",
 		"3",
 		"00:00:05,000 --> 00:00:06,000",
@@ -1085,7 +1169,7 @@ func TestFixFile_StripHI_Standard_PreservesMusicWithLyrics_AndRemovesEmptyMusicL
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripHI:        true,
 		StripHIMode:    StripHIModeStandard,
 		SkipTranslator: true,
@@ -1152,7 +1236,7 @@ func TestFixFile_RemovesEmptyMusicLines(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		SkipTranslator: true,
 		CreateBackup:   false,
 		BackupExt:      ".bak",
@@ -1188,16 +1272,16 @@ func TestFixFile_EmptyOutput_FallsBackToInputContentForAlternateOutput(t *testin
 	}
 
 	res, err := Run(context.Background(), Options{
-		InputPath:     input,
-		OutputPath:    output,
-		DryRun:        false,
-		WorkDir:       workdir,
-		MaxLineLength: DefaultMaxLineLength,
-		MinWordsMerge: DefaultMinWordsForMerging,
-		StripHI:       true,
-		StripHIMode:   StripHIModeSafe,
-		CreateBackup:  false,
-		BackupExt:     ".bak",
+		InputPath:      input,
+		OutputPath:     output,
+		DryRun:         false,
+		WorkDir:        workdir,
+		MaxLineLength:  DefaultMaxLineLength,
+		SkipWordsMerge: false,
+		StripHI:        true,
+		StripHIMode:    StripHIModeSafe,
+		CreateBackup:   false,
+		BackupExt:      ".bak",
 	})
 	if err != nil {
 		t.Fatalf("Run: %v", err)
@@ -1321,7 +1405,7 @@ func TestFixFile_RemovesDecorativeLines(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		SkipTranslator: true,
 		CreateBackup:   false,
 		BackupExt:      ".bak",
@@ -1380,7 +1464,7 @@ func TestFixFile_StripHI_Safe_RemovesClosedMultilineSquareCue_AndPreservesDialog
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripHI:        true,
 		StripHIMode:    StripHIModeSafe,
 		SkipTranslator: true,
@@ -1437,7 +1521,7 @@ func TestFixFile_StripHI_SafePlus_RemovesClosedMultilineParenCue(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripHI:        true,
 		StripHIMode:    StripHIModeSafePlus,
 		SkipTranslator: true,
@@ -1467,8 +1551,7 @@ func TestFixFile_StripHI_SafePlus_MixedDelimiterMultilineCue_IsPreserved(t *test
 	orig := strings.Join([]string{
 		"1",
 		"00:00:01,000 --> 00:00:02,000",
-		"(overlapping radio chatter",
-		"continues]",
+		"(overlapping radio chatter continues]",
 		"",
 		"",
 	}, "\n")
@@ -1482,7 +1565,7 @@ func TestFixFile_StripHI_SafePlus_MixedDelimiterMultilineCue_IsPreserved(t *test
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripHI:        true,
 		StripHIMode:    StripHIModeSafePlus,
 		SkipTranslator: true,
@@ -1512,8 +1595,7 @@ func TestFixFile_StripHI_Safe_UnclosedMultilineCue_IsPreserved(t *testing.T) {
 	orig := strings.Join([]string{
 		"1",
 		"00:00:01,000 --> 00:00:02,000",
-		"[overlapping radio chatter",
-		"continues without closure",
+		"[overlapping radio chatter continues without closure",
 		"",
 		"",
 	}, "\n")
@@ -1521,13 +1603,22 @@ func TestFixFile_StripHI_Safe_UnclosedMultilineCue_IsPreserved(t *testing.T) {
 		t.Fatalf("WriteFile: %v", err)
 	}
 
+	expected := strings.Join([]string{
+		"1",
+		"00:00:01,000 --> 00:00:02,000",
+		"[overlapping radio chatter",
+		"continues without closure",
+		"",
+		"",
+	}, "\n")
+
 	res, err := Run(context.Background(), Options{
 		InputPath:      input,
 		OutputPath:     "",
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripHI:        true,
 		StripHIMode:    StripHIModeSafe,
 		SkipTranslator: true,
@@ -1541,8 +1632,8 @@ func TestFixFile_StripHI_Safe_UnclosedMultilineCue_IsPreserved(t *testing.T) {
 	if err != nil {
 		t.Fatalf("ReadFile output: %v", err)
 	}
-	if string(b) != orig {
-		t.Fatalf("unclosed multiline cue should be preserved\nexpected:\n%s\n\nactual:\n%s", orig, string(b))
+	if string(b) != expected {
+		t.Fatalf("unclosed multiline cue should be preserved\nexpected:\n%s\n\nactual:\n%s", expected, string(b))
 	}
 }
 
@@ -1588,7 +1679,7 @@ func TestFixFile_StripHI_SafePlus_RemovesClosedMultilineBraceCue(t *testing.T) {
 		DryRun:         true,
 		WorkDir:        workdir,
 		MaxLineLength:  DefaultMaxLineLength,
-		MinWordsMerge:  DefaultMinWordsForMerging,
+		SkipWordsMerge: false,
 		StripHI:        true,
 		StripHIMode:    StripHIModeSafePlus,
 		SkipTranslator: true,
