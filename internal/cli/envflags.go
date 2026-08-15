@@ -34,7 +34,7 @@ const (
 	flagMaxBatchChars    = "max-batch-chars"
 	flagMaxLineLen       = "max-line-len"
 	flagMaxWorkers       = "max-workers"
-	flagMinWordsMerge    = "min-words-merge"
+	flagSkipWordsMerge   = "skip-words-merge"
 	flagModel            = "model"
 	flagOutputShorthand  = "o"
 	flagOutput           = "output"

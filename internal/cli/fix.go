@@ -34,7 +34,7 @@ var fixCmd = &cobra.Command{
 		workdir, _ := cmd.Flags().GetString(flagWorkdir)
 		skipBackup, _ := cmd.Flags().GetBool(flagSkipBackup)
 
-		minWords, _ := cmd.Flags().GetInt(flagMinWordsMerge)
+		skipWordsMerge, _ := cmd.Flags().GetBool(flagSkipWordsMerge)
 		maxLineLen, _ := cmd.Flags().GetInt(flagMaxLineLen)
 		stripHI, _ := cmd.Flags().GetBool(flagStripHI)
 		stripHIMode, _ := cmd.Flags().GetString(flagStripHIMode)
@@ -89,7 +89,7 @@ var fixCmd = &cobra.Command{
 			DryRun:         dryRun,
 			WorkDir:        runWorkdir,
 			MaxLineLength:  maxLineLen,
-			MinWordsMerge:  minWords,
+			SkipWordsMerge: skipWordsMerge,
 			StripHI:        stripHI,
 			StripHIMode:    stripHIMode,
 			StripStyle:     stripStyle,
@@ -122,7 +122,7 @@ func registerFixFlags(cmd *cobra.Command) {
 	cmd.Flags().Bool(flagSkipBackup, false, "Do not create a .bak backup when overwriting the input file")
 	cmd.Flags().StringP(flagWorkdir, flagWorkdirShorthand, "", "Working directory base. If set, a unique subdirectory is created per run")
 
-	cmd.Flags().Int(flagMinWordsMerge, fix.DefaultMinWordsForMerging, "Minimum words to consider a line 'short' for merging")
+	cmd.Flags().Bool(flagSkipWordsMerge, false, "Do not merge continuable short lines; only wrap each line independently")
 	cmd.Flags().Int(flagMaxLineLen, fix.DefaultMaxLineLength, "Max line length when wrapping")
 	cmd.Flags().Bool(flagStripHI, false, "Remove hearing-impaired (HI) cues like [music]")
 	cmd.Flags().String(flagStripHIMode, fix.DefaultStripHIMode, "HI stripping mode: safe, standard, safe-plus, or standard-plus")

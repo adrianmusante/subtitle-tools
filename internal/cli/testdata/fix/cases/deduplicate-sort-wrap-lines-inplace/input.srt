@@ -1,0 +1,7408 @@
+1
+00:00:42,920 --> 00:00:47,420
+No hay por qué dudar si eso es lo que desea.
+
+2
+00:00:48,920 --> 00:00:53,390
+Naciste porque eras deseado... deseado por el mundo.
+
+3
+00:00:59,120 --> 00:00:59,210
+Las afueras de Kanazi
+
+4
+00:00:59,210 --> 00:00:59,290
+Las afueras de Kanazi
+
+5
+00:00:59,290 --> 00:00:59,370
+Las afueras de Kanazi
+
+6
+00:00:59,370 --> 00:00:59,460
+Las afueras de Kanazi
+
+7
+00:00:59,460 --> 00:01:03,540
+Las afueras de Kanazi
+
+8
+00:01:19,140 --> 00:01:19,230
+PLANT Special Economic
+Ciudad de Aldrin
+
+9
+00:01:19,230 --> 00:01:19,310
+PLANT Special Economic
+Ciudad de Aldrin
+
+10
+00:01:19,310 --> 00:01:19,350
+PLANT Special Economic
+Ciudad de Aldrin
+
+11
+00:01:19,350 --> 00:01:19,430
+PLANT Special Economic
+Ciudad de Aldrin
+
+12
+00:01:19,430 --> 00:01:19,480
+PLANT Special Economic
+Ciudad de Aldrin
+
+13
+00:01:19,480 --> 00:01:19,560
+PLANT Special Economic
+Ciudad de Aldrin
+
+14
+00:01:19,560 --> 00:01:19,640
+PLANT Special Economic
+Ciudad de Aldrin
+
+15
+00:01:19,640 --> 00:01:19,680
+PLANT Special Economic
+Ciudad de Aldrin
+
+16
+00:01:19,680 --> 00:01:19,770
+PLANT Special Economic
+Ciudad de Aldrin
+
+17
+00:01:19,770 --> 00:01:19,850
+PLANT Special Economic
+Ciudad de Aldrin
+
+18
+00:01:19,850 --> 00:01:19,890
+PLANT Special Economic
+Ciudad de Aldrin
+
+19
+00:01:19,890 --> 00:01:19,980
+PLANT Special Economic
+Ciudad de Aldrin
+
+20
+00:01:19,980 --> 00:01:20,060
+PLANT Special Economic
+Ciudad de Aldrin
+
+21
+00:01:20,060 --> 00:01:20,100
+PLANT Special Economic
+Ciudad de Aldrin
+
+22
+00:01:20,100 --> 00:01:23,670
+PLANT Special Economic
+Ciudad de Aldrin
+
+23
+00:01:28,740 --> 00:01:32,340
+Aldrin City - Puesto de guarnición del 117º Equipo de Defensa de la ZAFT
+
+24
+00:01:36,760 --> 00:01:39,850
+Se ha emitido Condición Roja. Condición Roja.
+
+25
+00:01:38,200 --> 00:01:44,400
+Nave de asalto planetario "Millennium" de la clase Compass Super Minerva
+
+26
+00:01:40,060 --> 00:01:42,730
+Fuerzas de asalto que se cree que son Cosmos Azules han invadido
+
+27
+00:01:42,850 --> 00:01:45,270
+la región autónoma de Aldrin, en la República de África.
+
+28
+00:01:45,520 --> 00:01:46,400
+¿Eh?
+
+29
+00:01:46,460 --> 00:01:48,650
+Millennium - Despacho de los pilotos
+
+30
+00:01:46,480 --> 00:01:47,650
+¿Ya?
+
+31
+00:01:48,650 --> 00:01:52,990
+Todos los pilotos a sus máquinas. Todo el personal, comiencen sus operaciones designadas inmediatamente.
+
+32
+00:01:49,010 --> 00:01:52,860
+Millennium - Plataforma de lanzamiento de Mobile Suits
+
+33
+00:01:53,070 --> 00:01:56,700
+La exploración del comportamiento estima que los invasores se lanzaron desde Kanazi.
+
+34
+00:01:53,300 --> 00:01:58,160
+Millennium - Puente principal
+
+35
+00:01:56,780 --> 00:01:58,990
+Intercepción prevista en el próximo cero-cinco.
+
+36
+00:01:59,450 --> 00:02:04,210
+Conexiones seguras con el cuartel general de Compass
+y el gobierno de Aldrin.
+
+37
+00:02:04,290 --> 00:02:07,550
+Operación nueve-cero-dos-dos en marcha.
+
+38
+00:02:07,670 --> 00:02:09,380
+El equipo Yamato está listo para el lanzamiento.
+
+39
+00:02:09,550 --> 00:02:14,380
+Catapulta Equipo Alfa, continúen monitoreando inductancia dos-cero a siete-cero.
+
+40
+00:02:12,800 --> 00:02:17,010
+Las fuerzas enemigas parecen del tamaño de un escuadrón. Bueno, este es un informe de las fuerzas en el lugar,
+
+41
+00:02:15,280 --> 00:02:18,260
+Cambio de la corrección del campo magnético del desplazamiento uno al cinco.
+
+42
+00:02:17,140 --> 00:02:20,100
+por lo que sería mejor estimar en el extremo superior.
+
+43
+00:02:18,990 --> 00:02:22,390
+Equipo Bravo, sigan controlando cuánto helio queda en la cámara de refrigeración.
+
+44
+00:02:20,220 --> 00:02:22,390
+Pero parece que la situación es bastante grave.
+
+45
+00:02:23,060 --> 00:02:27,230
+Entendido. Después de que la Libertad se abra paso, Shinn, dirígete a defender las instalaciones del gobierno.
+
+46
+00:02:23,060 --> 00:02:25,120
+Despliegue completo del equipo de prevención de catástrofes.
+
+47
+00:02:25,120 --> 00:02:27,590
+Equipo Rojo confirmando armamento final.
+
+48
+00:02:27,310 --> 00:02:28,020
+¿Eh?
+
+49
+00:02:27,810 --> 00:02:32,570
+El estatus es alfa-nevada-zulu-echo-nevada.
+
+50
+00:02:28,110 --> 00:02:29,420
+Lunamaria y Agnes,
+
+51
+00:02:29,420 --> 00:02:32,570
+llevar a cabo la evacuación de civiles, mientras que el apoyo a las fuerzas de defensa Aldrin
+
+52
+00:02:32,650 --> 00:02:33,650
+¿Otra vez?
+
+53
+00:02:32,650 --> 00:02:34,780
+Estado del comandante de lanzamiento confirmado.
+
+54
+00:02:33,780 --> 00:02:37,830
+¡Comandante! Atacaré a los enemigos en primera línea. Por favor, llévame contigo.
+
+55
+00:02:35,510 --> 00:02:38,730
+120 restantes hasta el punto de lanzamiento de separación orbital.
+
+56
+00:02:37,950 --> 00:02:39,620
+¡Comandante! ¡Yo también iré!
+
+57
+00:02:39,740 --> 00:02:40,600
+¡No puedes!
+
+58
+00:02:40,860 --> 00:02:42,500
+No quiero ampliar el campo de batalla.
+
+59
+00:02:43,210 --> 00:02:45,540
+Equipo Haken, os confío el Milenio.
+
+60
+00:02:47,040 --> 00:02:48,670
+¡Déjelo en nuestras manos, Comandante!
+
+61
+00:02:48,750 --> 00:02:51,760
+Conexiones de catapulta, todos los sistemas en línea.
+
+62
+00:02:51,880 --> 00:02:54,630
+La pista está despejada. No hay obstáculos en la pista.
+
+63
+00:02:54,970 --> 00:02:59,180
+El equipo de vigilancia antiaérea comparte datos de observación del espacio aéreo en el canal D2.
+
+64
+00:02:59,310 --> 00:03:03,140
+El Equipo Rojo ha completado la evacuación. GELGOOG está listo para el lanzamiento.
+
+65
+00:03:03,430 --> 00:03:06,310
+Lunamaria Hawke. GELGOOG, ¡vamos!
+
+66
+00:03:08,770 --> 00:03:10,650
+GYAN es bueno para el lanzamiento.
+
+67
+00:03:10,770 --> 00:03:13,820
+Agnes Giebenrath. GYAN, ¡saliendo!
+
+68
+00:03:16,030 --> 00:03:17,820
+La justicia es buena para el lanzamiento.
+
+69
+00:03:17,910 --> 00:03:20,410
+Shinn Asuka. ¡Justicia, saliendo!
+
+70
+00:03:23,290 --> 00:03:25,920
+El siguiente es Freedom. Bueno para el lanzamiento.
+
+71
+00:03:28,790 --> 00:03:31,380
+Kira Yamato. ¡Libertad, despegando!
+
+72
+00:03:31,520 --> 00:03:38,530
+No quiero perder el deseo
+
+73
+00:03:38,530 --> 00:03:45,370
+No quiero perder mi fuego
+
+74
+00:03:45,370 --> 00:03:51,880
+Es hora de contar los combates
+
+75
+00:03:51,880 --> 00:04:02,140
+Sólo un camino hacia la libertad
+
+76
+00:04:02,140 --> 00:04:08,730
+Libertad
+
+77
+00:04:08,730 --> 00:04:15,570
+Libertad
+
+78
+00:04:38,090 --> 00:04:44,760
+jikuu wo kirisaite
+Atravesar el espacio y el tiempo
+
+79
+00:04:44,760 --> 00:04:51,770
+jiyuu wo tsukamaete
+Aprovecha tu libertad
+
+80
+00:04:51,770 --> 00:04:58,440
+Te no hira ni tsukanda
+Lo agarré con la palma de la mano
+
+81
+00:05:00,490 --> 00:05:03,530
+Tooi sora o nagameteiru
+Mientras miro el cielo lejano,
+
+82
+00:05:03,530 --> 00:05:07,250
+Mirai o miru wake janai
+No miro al futuro
+
+83
+00:05:07,250 --> 00:05:14,040
+Nandomo heiwa no rinen o dareka ni toikaketemitakute
+Quise pedirle paz a alguien, muchas veces antes
+
+84
+00:05:13,480 --> 00:05:16,480
+Se trata de la agencia mundial de vigilancia de la paz Compass.
+
+85
+00:05:14,040 --> 00:05:20,930
+Kagayaiteita hitomi no oku seigi wa kesshite ugokanai
+En la profundidad de unos ojos brillantes, la justicia nunca vacila
+
+86
+00:05:16,610 --> 00:05:19,990
+Esta es una advertencia a las fuerzas atacantes. Cesen la lucha inmediatamente.
+
+87
+00:05:20,930 --> 00:05:27,810
+Tenbin no you, kasuka na yure risei o kakimidasu
+Un leve vaivén de una balanza que perturba la razón
+
+88
+00:05:28,180 --> 00:05:33,860
+Kimi no Resistencia boku no Distancia
+Tu resistencia, la distancia entre nosotros
+
+89
+00:05:30,580 --> 00:05:33,080
+¡Otra vez esto no...!
+
+90
+00:05:33,860 --> 00:05:41,360
+Tooku hanare sugiteiru
+Nos estamos alejando demasiado
+
+91
+00:05:41,360 --> 00:05:48,370
+Junsui na egao o sasae ni kakenuketa ano koro no kaze o
+Quiero volver a sentir el viento que sopló aquellos días con una sonrisa
+
+92
+00:05:48,370 --> 00:06:00,340
+Mou ichido kanjitai Salva las lágrimas
+Una vez más Save Tears
+
+93
+00:05:51,560 --> 00:05:54,610
+¡Agnes, apóyame!
+
+94
+00:05:56,520 --> 00:06:00,110
+¡¿De qué estás hablando?!
+¡Mi máquina es para combate cuerpo a cuerpo!
+
+95
+00:06:00,240 --> 00:06:01,780
+¡Sois la unidad de apoyo!
+
+96
+00:06:00,340 --> 00:06:14,060
+Mushoo no ai ga aru kokoro no okusoko no
+Hay amor incondicional en lo más profundo de mi corazón
+
+97
+00:06:14,060 --> 00:06:29,450
+Shinjiru kimochi demo suna no you koboreochiru
+Incluso mis creencias se derraman como arena
+
+98
+00:06:29,450 --> 00:06:31,620
+Libertad
+
+99
+00:06:33,520 --> 00:06:36,150
+Maldita sea, no tengo nada que hacer aquí.
+
+100
+00:06:41,360 --> 00:06:45,360
+¡Nos retiramos! ¡Retrocederemos el frente y recuperaremos nuestra posición en Kanzai!
+
+101
+00:06:49,580 --> 00:06:51,830
+Informe del cuartel general de defensa de Aldrin.
+
+102
+00:06:51,950 --> 00:06:58,590
+Michael está detrás de esta batalla.
+¡Acabad con Kanazi y sacad a Michael!
+
+103
+00:06:59,800 --> 00:07:01,760
+- ¿En serio?
+- ¿En serio?
+
+104
+00:07:01,940 --> 00:07:02,030
+Ciudad de Kanazi
+
+105
+00:07:02,030 --> 00:07:02,110
+Ciudad de Kanazi
+
+106
+00:07:02,110 --> 00:07:02,190
+Ciudad de Kanazi
+
+107
+00:07:02,190 --> 00:07:02,280
+Ciudad de Kanazi
+
+108
+00:07:02,280 --> 00:07:06,430
+Ciudad de Kanazi
+
+109
+00:07:04,220 --> 00:07:07,510
+¡Le advierto que cese su avance!
+
+110
+00:07:07,640 --> 00:07:09,930
+¡El Coronel Michael no está aquí!
+
+111
+00:07:10,060 --> 00:07:13,640
+Seguir luchando sólo causará daños a la población civil.
+
+112
+00:07:14,730 --> 00:07:17,310
+A menos que esta situación cambie...
+
+113
+00:07:17,940 --> 00:07:24,030
+Pero nadie toma nunca esa decisión. La gente olvida... y repite los mismos errores.
+
+114
+00:07:24,870 --> 00:07:25,490
+¡Maldita sea!
+
+115
+00:07:30,950 --> 00:07:32,830
+¿Cómo?
+
+116
+00:07:32,910 --> 00:07:35,250
+¡Vas a caer! ¡Esto es por Miran!
+
+117
+00:07:35,330 --> 00:07:36,790
+¡¿Por qué no lo entiendes?!
+
+118
+00:07:57,900 --> 00:07:59,190
+Comandante...
+
+119
+00:07:59,690 --> 00:08:02,270
+Realmente está a otro nivel que Shinn.
+
+120
+00:08:16,790 --> 00:08:21,270
+734 a CP. Muchas personas necesitan ser rescatadas en la zona residencial del norte de la ciudad.
+
+121
+00:08:21,270 --> 00:08:24,170
+- Traslado al hospital municipal.
+- CP a 734.
+
+122
+00:08:24,230 --> 00:08:28,300
+El hospital no puede aceptar pacientes debido a los daños. Espera a que se instalen puestos de socorro provisionales.
+
+123
+00:08:28,430 --> 00:08:32,970
+Aquí 312. Los incendios son extensos y están fuera de control. Solicito un escuadrón de bomberos
+
+124
+00:08:33,100 --> 00:08:36,980
+165 a CP. Un puente se ha derrumbado, por lo que los camiones de bomberos no pueden pasar.
+
+125
+00:08:37,790 --> 00:08:43,230
+Hangar de la nave de asalto móvil clase Arcángel "Arcángel" de Compass
+
+126
+00:08:39,100 --> 00:08:41,880
+Cuatro miembros, liderados por la Comodoro Kira Yamato.
+
+127
+00:08:41,880 --> 00:08:43,610
+Solicitud de autorización de embarque.
+
+128
+00:08:44,150 --> 00:08:46,440
+Autorizado. Buen trabajo.
+
+129
+00:08:46,530 --> 00:08:50,660
+Parece que las unidades lo manejaron sin problemas.
+
+130
+00:08:50,820 --> 00:08:53,280
+¿Qué tal? ¿Te estás acostumbrando al nuevo modelo?
+
+131
+00:08:53,410 --> 00:08:55,620
+- Sí.
+- Bueno, sí...
+
+132
+00:08:57,620 --> 00:08:59,080
+¿Cuál es el informe de daños?
+
+133
+00:08:59,670 --> 00:09:04,750
+Hasta ahora han muerto 257 personas, 68 de ellas civiles.
+
+134
+00:09:05,460 --> 00:09:07,210
+Todavía puede haber más.
+
+135
+00:09:08,340 --> 00:09:13,350
+Esta vez tampoco había nave nodriza.
+Fue un ataque sorpresa sólo con trajes móviles.
+
+136
+00:09:13,680 --> 00:09:15,760
+Es la red de Michael.
+
+137
+00:09:16,520 --> 00:09:22,520
+Lo que realmente buscan es que ZAFT cometa una violación de fronteras.
+
+138
+00:09:22,980 --> 00:09:27,860
+Debe creer que usar su propio nombre como cebo les atraerá fácilmente.
+
+139
+00:09:28,110 --> 00:09:31,240
+Doma, Ehron, Laiha...
+siempre usan la misma táctica.
+
+140
+00:09:31,410 --> 00:09:32,240
+Sí...
+
+141
+00:09:32,410 --> 00:09:35,580
+¿Cuánto tiempo van a
+con cosas como esta?
+
+142
+00:09:36,700 --> 00:09:39,910
+Una operación en la que presuponen que no volverán...
+
+143
+00:09:40,040 --> 00:09:42,080
+No tendrán suficientes pilotos
+¡o máquinas por mucho tiempo!
+
+144
+00:09:42,170 --> 00:09:44,250
+Pero se han mantenido.
+
+145
+00:09:45,750 --> 00:09:47,670
+Por eso es un problema.
+
+146
+00:09:48,710 --> 00:09:52,300
+Las raíces de este problema
+son bastante profundas, en realidad.
+
+147
+00:09:55,050 --> 00:09:57,140
+Era Cósmica 73.
+
+148
+00:09:57,510 --> 00:10:02,810
+La nueva guerra entre la Tierra y las PLANTAS comienza con Break the World
+
+149
+00:10:03,020 --> 00:10:08,440
+había cambiado gradualmente de aspecto
+y finalmente llegó a su fin.
+
+150
+00:10:08,940 --> 00:10:13,240
+El Plan Destiny, presentado
+como un nuevo sistema mundial,
+
+151
+00:10:13,360 --> 00:10:17,740
+fue completamente borrada con la muerte del Presidente del Consejo Durandal, su defensor.
+
+152
+00:10:16,720 --> 00:10:20,600
+L5 Sector PLANT
+
+153
+00:10:17,870 --> 00:10:24,250
+Una vez más, una profunda pena y mucha confusión quedaron a su paso.
+
+154
+00:10:20,980 --> 00:10:24,500
+Ciudad de Aprilius
+
+155
+00:10:24,540 --> 00:10:28,670
+¡¿No sabe el Presidente Clyne del daño infligido a nuestras fuerzas?!
+
+156
+00:10:26,110 --> 00:10:28,940
+PLANTA Edificio del Consejo Supremo
+
+157
+00:10:28,940 --> 00:10:31,630
+Sala de conferencias secundaria
+
+158
+00:10:28,960 --> 00:10:33,970
+Fuimos el blanco de una agresión unilateral del Cosmos Azul.
+
+159
+00:10:34,130 --> 00:10:39,060
+Considerando las emociones de los soldados, ¡las acciones del Comandante Yamato son demasiado despiadadas!
+
+160
+00:10:40,890 --> 00:10:45,020
+Todavía no se ha cerrado la brecha entre Naturales y Coordinadores.
+
+161
+00:10:45,520 --> 00:10:48,270
+Además de los movimientos independentistas
+en varios lugares,
+
+162
+00:10:48,650 --> 00:10:53,950
+El Cosmos Azul dirigido por el coronel Michael realizó repetidos ataques de guerrilla.
+
+163
+00:10:54,360 --> 00:10:59,160
+El antagonismo y el odio siguen latentes en varios lugares hasta el día de hoy.
+
+164
+00:11:08,040 --> 00:11:13,340
+Preocupados por la situación, los dirigentes de las PLANT, Orb y la Federación Atlántica
+
+165
+00:11:13,550 --> 00:11:17,430
+formó la agencia mundial
+la paz mundial.
+
+166
+00:11:17,840 --> 00:11:22,350
+Nombraron a Lacus Clyne
+como su presidente inaugural.
+
+167
+00:11:23,330 --> 00:11:28,730
+PLANT Edificio del Consejo Supremo - Evidencia 01 Objeto réplica
+
+168
+00:11:23,770 --> 00:11:27,060
+Presidente Lament, siento haberle preocupado.
+
+169
+00:11:27,190 --> 00:11:28,190
+Está bien...
+
+170
+00:11:28,310 --> 00:11:32,900
+Pero Jagannath y otros no tienen más remedio que hablar con dureza.
+
+171
+00:11:33,360 --> 00:11:36,410
+He oído que el resentimiento dentro
+las fuerzas militares está aumentando.
+
+172
+00:11:36,610 --> 00:11:37,570
+Sí...
+
+173
+00:11:37,820 --> 00:11:43,290
+Aunque no debería activarse mientras Compass cargue con la culpa...
+
+174
+00:11:43,370 --> 00:11:45,160
+Pero incluso eso tiene sus limitaciones.
+
+175
+00:11:46,290 --> 00:11:50,380
+Aunque comprendas que sólo los tontos no pueden olvidar sus odios,
+
+176
+00:11:50,630 --> 00:11:53,300
+seguimos gobernados por nuestras emociones.
+
+177
+00:11:53,630 --> 00:11:57,010
+Porque lo que perdimos fue demasiado grande...
+
+178
+00:11:57,340 --> 00:11:58,090
+Sí...
+
+179
+00:11:58,220 --> 00:12:00,430
+Entonces, ¿Michael estaba en Kanazi?
+
+180
+00:12:01,680 --> 00:12:06,600
+Entonces es probable que se esconde en
+la zona de amortiguación militar en Eurasia...?
+
+181
+00:12:06,850 --> 00:12:08,810
+Es muy posible...
+
+182
+00:12:08,940 --> 00:12:09,900
+Hmm...
+
+183
+00:12:10,020 --> 00:12:14,860
+Aunque lo sepamos, en nuestra situación actual no podemos echarle el guante.
+
+184
+00:12:15,030 --> 00:12:15,990
+Bien...
+
+185
+00:12:17,400 --> 00:12:21,410
+¿Vuelve el Milenio a casa
+por primera vez en un mes?
+
+186
+00:12:21,580 --> 00:12:25,870
+Espero que el comodoro pueda descansar
+al menos un poco esta vez.
+
+187
+00:12:26,000 --> 00:12:28,040
+Sí... al menos según el plan.
+
+188
+00:12:26,350 --> 00:12:30,910
+PLANT Edificio del Consejo Supremo - Jardines flotantes
+
+189
+00:12:28,500 --> 00:12:30,420
+Eso está bien.
+
+190
+00:12:30,920 --> 00:12:31,880
+¡Azul!
+
+191
+00:12:33,380 --> 00:12:40,840
+Aunque... Sólo le he visto unas pocas veces, pero el Comandante Yamato es realmente un hombre extraño.
+
+192
+00:12:41,430 --> 00:12:45,970
+Da la impresión de ser un hombre tranquilo, inadecuado para los campos de batalla,
+
+193
+00:12:46,430 --> 00:12:51,060
+pero actualmente está intentando cargar con los absurdos de esta guerra él solo.
+
+194
+00:12:51,690 --> 00:12:53,940
+Es un hombre amable...
+
+195
+00:12:54,020 --> 00:12:55,320
+Ya veo.
+
+196
+00:12:59,110 --> 00:13:02,780
+Por eso debo liberarlo, y rápido...
+
+197
+00:13:03,030 --> 00:13:06,750
+Antes de que su bondad lo destruya.
+
+198
+00:13:09,540 --> 00:13:11,210
+¿Eres el Primer Ministro Tao...?
+
+199
+00:13:13,080 --> 00:13:15,300
+Un placer, Presidente del Comité de Defensa.
+
+200
+00:13:15,550 --> 00:13:17,510
+Entonces, por aquí, por favor...
+
+201
+00:13:19,630 --> 00:13:23,800
+Esa es la propuesta de la Reina Aura de la Fundación.
+
+202
+00:13:20,150 --> 00:13:24,970
+Emiratos Árabes Unidos Capital - Olofat
+
+203
+00:13:23,970 --> 00:13:26,930
+¿Creo que las PLANT recibieron la misma propuesta?
+
+204
+00:13:27,060 --> 00:13:31,440
+Esa nación parece tener un conocimiento bastante preciso del paradero de Michael.
+
+205
+00:13:27,910 --> 00:13:31,060
+Emiratos Árabes Unidos - Residencia oficial del Líder
+
+206
+00:13:31,370 --> 00:13:34,480
+Oficina del Representante
+
+207
+00:13:31,730 --> 00:13:34,400
+Creo que vale la pena cooperar...
+
+208
+00:13:35,400 --> 00:13:41,070
+Cierto. Pero Toyah, las cosas siempre tienen dos lados.
+
+209
+00:13:41,200 --> 00:13:43,620
+¿Qué buscan exactamente a cambio?
+
+210
+00:13:43,740 --> 00:13:46,200
+Para unirse a Compass, aparentemente.
+
+211
+00:13:46,330 --> 00:13:51,500
+¿Y quieren que la comunidad internacional los acepte como nación independiente?
+
+212
+00:13:51,710 --> 00:13:53,000
+Es probable.
+
+213
+00:13:53,250 --> 00:13:55,000
+Desde su independencia,
+
+214
+00:13:55,130 --> 00:13:58,630
+Fundación ha mostrado maravillosos avances en tecnología y economía.
+
+215
+00:13:58,920 --> 00:14:01,380
+Sin embargo, sus relaciones
+con Eurasia no son tan buenas.
+
+216
+00:14:01,760 --> 00:14:06,560
+Después de todo, ha habido una tormenta de separatismos por toda Eurasia emulando su independencia.
+
+217
+00:14:06,620 --> 00:14:08,770
+Aprilius City - Edificio de la sede central de Compass
+
+218
+00:14:06,640 --> 00:14:08,770
+Lo que llaman el "shock fundacional"
+
+219
+00:14:09,290 --> 00:14:13,350
+Compass Headquarters Building - Despacho del Presidente
+
+220
+00:14:09,640 --> 00:14:13,850
+¿Cómo fue posible un nivel de reconstrucción tan notable?
+
+221
+00:14:13,980 --> 00:14:17,400
+He oído que fue obra de su
+primer ministro, Orphee Lam Tao.
+
+222
+00:14:17,520 --> 00:14:21,110
+El ex presidente Durandal
+había reconocido su talento...
+
+223
+00:14:22,150 --> 00:14:25,240
+Señora Presidenta, ¿cree usted
+que se trata del Plan Destiny?
+
+224
+00:14:25,320 --> 00:14:27,870
+No, no me refería a eso...
+
+225
+00:14:30,160 --> 00:14:34,670
+Negamos el futuro como
+presentado por el Presidente Durandal.
+
+226
+00:14:34,850 --> 00:14:38,880
+Sin embargo, debe haber muchos a los que ese futuro les parezca prometedor.
+
+227
+00:14:38,960 --> 00:14:41,970
+No podemos extender nuestro rechazo
+hasta esas personas.
+
+228
+00:14:42,630 --> 00:14:43,680
+En efecto.
+
+229
+00:14:43,760 --> 00:14:47,050
+Y si permitimos que se unan a Compass,
+
+230
+00:14:47,350 --> 00:14:51,890
+la relación entre los países del Consejo de Compass y Eurasia puede complicarse aún más...
+
+231
+00:14:52,180 --> 00:14:53,270
+Tienes razón.
+
+232
+00:14:53,600 --> 00:14:59,020
+Pero Orb tiene una deuda con ellos desde el incidente del secuestro de Freedom hace seis meses.
+
+233
+00:15:00,280 --> 00:15:01,940
+¿Estás en contra, Lacus?
+
+234
+00:15:05,660 --> 00:15:08,530
+Por favor, déjame pensarlo un poco.
+
+235
+00:15:08,720 --> 00:15:13,250
+- Hace un año-
+Territorio Orb - Isla de Onogoro
+
+236
+00:15:10,290 --> 00:15:13,750
+¿Qué? ¡Pero, Lacus! Eso significa...
+
+237
+00:15:13,910 --> 00:15:17,500
+No, Kira. No es porque otros lo deseen.
+
+238
+00:15:19,250 --> 00:15:20,840
+Yo mismo lo deseo.
+
+239
+00:15:22,090 --> 00:15:24,670
+Para luchar... junto a ti.
+
+240
+00:15:28,970 --> 00:15:29,970
+¡Lacus!
+
+241
+00:15:37,960 --> 00:15:41,440
+Ciudad de Aprilius - Puerto espacial
+
+242
+00:15:42,110 --> 00:15:45,280
+¿Quizá no confía en mí después de todo?
+
+243
+00:15:45,360 --> 00:15:46,280
+¿Eh?
+
+244
+00:15:46,400 --> 00:15:50,580
+Quiero decir... nuestro comandante siempre
+acaba luchando solo.
+
+245
+00:15:50,740 --> 00:15:54,040
+Pero dicen que así mantenemos nuestros daños bajos.
+
+246
+00:15:54,290 --> 00:15:56,120
+Ya lo sé, pero...
+
+247
+00:15:56,330 --> 00:15:59,000
+Es como, ¿para qué estamos aquí?
+
+248
+00:15:59,080 --> 00:15:59,920
+Hmm...
+
+249
+00:16:00,500 --> 00:16:03,420
+El comandante me había dicho
+entonces. Ese momento.
+
+250
+00:16:03,590 --> 00:16:07,130
+Luchemos juntos, dijo.
+
+251
+00:16:10,600 --> 00:16:15,020
+Me conmovieron mucho esas palabras, y por eso me uní a Compass.
+
+252
+00:16:15,310 --> 00:16:18,230
+Entonces, ¿te lo estás pensando?
+
+253
+00:16:18,520 --> 00:16:20,580
+¡No es nada de eso!
+
+254
+00:16:20,820 --> 00:16:25,650
+Quiero decir... como decirlo...
+Quiero ser de más utilidad... para el Sr. Kira.
+
+255
+00:16:25,900 --> 00:16:28,700
+Shinn, te han confiado
+la Justicia, ¿no es así?
+
+256
+00:16:28,820 --> 00:16:30,700
+No creo que haya falta de confianza...
+
+257
+00:16:30,820 --> 00:16:33,540
+Por supuesto, no hay ningún tipo de confianza.
+
+258
+00:16:33,620 --> 00:16:36,710
+Después de todo, te apodaron el Asesino de la Libertad.
+
+259
+00:16:36,790 --> 00:16:38,370
+¿Asesino de la libertad?
+
+260
+00:16:38,460 --> 00:16:42,290
+¿No lo sabías?
+La ignorancia es felicidad.
+
+261
+00:16:42,420 --> 00:16:47,590
+Nunca querría a mi lado a alguien que pudiera dispararme por la espalda en cualquier momento.
+
+262
+00:16:47,920 --> 00:16:48,970
+¡Agnes!
+
+263
+00:16:49,050 --> 00:16:52,180
+¿Por qué no entregas a la Justicia?
+
+264
+00:16:52,640 --> 00:16:55,520
+Que lo tengas es como echar perlas a los cerdos.
+
+265
+00:16:55,640 --> 00:16:59,140
+Mis habilidades y evaluaciones siempre fueron mejores que las tuyas en la academia.
+
+266
+00:17:00,140 --> 00:17:01,150
+¡Espera, Agnes!
+
+267
+00:17:01,230 --> 00:17:05,900
+Yo también pensaba que era extraño durante la guerra.
+Que estuvieras en la FE.
+
+268
+00:17:05,980 --> 00:17:11,360
+Pero al final, fuiste el peón perfecto para el Presidente Durandal, ¿no?
+
+269
+00:17:12,820 --> 00:17:14,490
+¡Ya basta!
+
+270
+00:17:15,850 --> 00:17:19,500
+Ciudad de Aprilius
+
+271
+00:17:16,370 --> 00:17:20,420
+Los daños en la zona de Aldrin han aumentado a 428 muertos.
+
+272
+00:17:20,350 --> 00:17:23,830
+Hogar de Kira y Lacus
+
+273
+00:17:20,540 --> 00:17:25,460
+Esto eleva a más de 5.000 las víctimas de los atentados terroristas perpetrados por los remanentes de las fuerzas del Cosmos Azul.
+
+274
+00:17:25,880 --> 00:17:30,090
+Varios gobiernos han incluido al autor intelectual, el coronel Michael, en la lista de buscados internacionales
+
+275
+00:17:30,090 --> 00:17:33,970
+y están buscando formas de desmantelar la organización.
+
+276
+00:17:34,050 --> 00:17:36,180
+Sin embargo, aún no se ha confirmado su paradero.
+
+277
+00:17:36,310 --> 00:17:38,430
+La base de las fuerzas remanentes del Cosmos Azul
+
+278
+00:17:38,540 --> 00:17:43,400
+está situada en una zona militar tampón entre Fundación y Eurasia...
+
+279
+00:17:43,480 --> 00:17:44,480
+¡Kira!
+
+280
+00:17:45,690 --> 00:17:47,480
+¡No puede ser!
+
+281
+00:17:54,070 --> 00:17:57,540
+Ya veo. Por favor, no te esfuerces
+demasiado.
+
+282
+00:17:57,660 --> 00:17:59,290
+¡No aceptaré eso!
+
+283
+00:17:59,370 --> 00:18:01,660
+El método de inducción de fermiones sigue sin ser bueno.
+
+284
+00:18:01,750 --> 00:18:05,210
+No podemos aceptar errores en el sensor de acoplamiento por obstáculos micrométricos.
+
+285
+00:18:05,290 --> 00:18:08,380
+¿Cree que se puede resolver,
+Teniente Heinlein?
+
+286
+00:18:09,430 --> 00:18:11,510
+Tendré que hacerlo como diseñador.
+
+287
+00:18:11,590 --> 00:18:13,680
+La división de desarrollo
+¡incompetencia es espantosa!
+
+288
+00:18:13,760 --> 00:18:16,100
+Configurarlo y ajustarlo
+para la Libertad lleva su tiempo.
+
+289
+00:18:16,180 --> 00:18:18,350
+Los fallos del programa de control autónomo también me dan dolores de cabeza.
+
+290
+00:18:18,680 --> 00:18:21,140
+Yo me encargo de todos los programas,
+
+291
+00:18:21,270 --> 00:18:23,770
+así que por favor ocúpese de los sensores,
+Teniente Heinlein.
+
+292
+00:18:24,060 --> 00:18:25,860
+Disculpas, Comodoro...
+
+293
+00:18:27,980 --> 00:18:30,900
+¿Está bien no volver?
+
+294
+00:18:30,990 --> 00:18:31,900
+Sí...
+
+295
+00:18:32,150 --> 00:18:34,570
+¿No le espera el Presidente Clyne?
+
+296
+00:18:35,240 --> 00:18:38,820
+Pero tengo que hacer esto
+útil cuanto antes...
+
+297
+00:18:36,200 --> 00:18:39,100
+No digas "lo hice como estaba diseñado".
+Hacer las cosas por costumbre no es bueno.
+
+298
+00:18:39,450 --> 00:18:42,630
+Los errores de comunicación cuántica se producen porque los ajustes del circuito de mercurio son demasiado sensibles.
+
+299
+00:18:39,800 --> 00:18:43,330
+El poder de abrumar al oponente es el atajo para resolver la situación...
+
+300
+00:18:43,100 --> 00:18:45,380
+Incluso los descerebrados pueden darse cuenta con un poco de reflexión.
+
+301
+00:18:43,460 --> 00:18:45,040
+¿Es eso lo que significa?
+
+302
+00:18:45,120 --> 00:18:46,790
+No es nada de eso.
+
+303
+00:18:48,040 --> 00:18:51,420
+Pero... no hemos podido proteger nada...
+
+304
+00:19:06,030 --> 00:19:06,860
+¿Kira?
+
+305
+00:19:09,900 --> 00:19:10,730
+¿Kira?
+
+306
+00:19:11,690 --> 00:19:13,150
+¿Cuál es el problema?
+
+307
+00:19:16,030 --> 00:19:17,030
+¡¿Kira?!
+
+308
+00:19:55,490 --> 00:19:58,110
+Dicen que no permitirán que vuelva a ocurrir.
+
+309
+00:19:58,240 --> 00:20:03,290
+¡Que el mundo no acabará así! ¡¿Pero quién puede decirlo con certeza?!
+
+310
+00:20:04,750 --> 00:20:10,250
+Entre tu mundo y el que he descrito, ¿cuál preferiría realmente la gente?
+
+311
+00:20:12,340 --> 00:20:17,590
+Nuestro mayor enemigo es la razón por la que el conflicto ha estado con nosotros desde los albores del tiempo,
+
+312
+00:20:17,720 --> 00:20:21,200
+y por qué nunca desaparecerá.
+Un enemigo que siempre ha estado con nosotros.
+
+313
+00:20:21,350 --> 00:20:24,770
+El enemigo que seguimos sin vencer es
+
+314
+00:20:24,890 --> 00:20:28,560
+que nuestra propia
+ignorancia y ambiciones egoístas.
+
+315
+00:21:00,780 --> 00:21:04,560
+Afueras de Aprilius
+
+316
+00:21:16,820 --> 00:21:21,990
+El Coronel Michael parece estar escondido en Eldore, cerca de la frontera con Eurasia.
+
+317
+00:21:22,820 --> 00:21:28,580
+Recibí una carta personal de la Reina Aura de la Fundación, diciendo que le gustaría ayudar en su captura.
+
+318
+00:21:29,500 --> 00:21:31,830
+¿Qué vas a hacer, Lacus?
+
+319
+00:21:32,250 --> 00:21:34,710
+Para ser honesto... no estoy seguro.
+
+320
+00:21:35,550 --> 00:21:37,800
+¿Qué piensas, Kira?
+
+321
+00:21:38,920 --> 00:21:40,220
+¿Por qué me lo preguntas a mí?
+
+322
+00:21:40,970 --> 00:21:42,260
+Es porque...
+
+323
+00:21:47,520 --> 00:21:52,060
+Si eso puede acabar con todo,
+no tengo ninguna razón para oponerme.
+
+324
+00:21:52,190 --> 00:21:53,020
+¿Cómo?
+
+325
+00:21:53,600 --> 00:21:58,860
+Esta guerra no tiene fin a la vista.
+La gente no cambia tan fácilmente.
+
+326
+00:21:59,150 --> 00:22:00,490
+¡Tú tampoco!
+
+327
+00:22:00,610 --> 00:22:04,700
+No sé lo que puedo hacer,
+ni lo que no puedo hacer.
+
+328
+00:22:05,030 --> 00:22:06,740
+Lo que puedo hacer...
+
+329
+00:22:08,450 --> 00:22:09,450
+Kira...
+
+330
+00:22:10,370 --> 00:22:12,750
+Alguien tiene que hacerlas.
+
+331
+00:22:14,710 --> 00:22:16,750
+Alguien tiene que...
+
+332
+00:22:20,630 --> 00:22:24,260
+Bur Eurasia no ha reconocido a
+Brújula todavía, ¿verdad?
+
+333
+00:22:24,550 --> 00:22:27,760
+Por eso también va la propia presidenta.
+
+334
+00:22:24,910 --> 00:22:28,260
+Millennium - Camarote del capitán
+
+335
+00:22:27,890 --> 00:22:31,180
+Estoy seguro de que habrá
+negociaciones y cosas, ¿verdad?
+
+336
+00:22:31,520 --> 00:22:34,690
+Hola, chicos. ¡Cuídense!
+
+337
+00:22:31,750 --> 00:22:36,650
+Millennium - Sala de recreo
+
+338
+00:22:34,940 --> 00:22:37,190
+¡Ese lugar tiene fantasmas y esas cosas!
+
+339
+00:22:37,320 --> 00:22:39,690
+- ¿Eh?
+- Fundación.
+
+340
+00:22:39,860 --> 00:22:45,340
+Durante su movimiento independentista, unos tipos de Eurasia supuestamente vieron un kelpie.
+
+341
+00:22:46,180 --> 00:22:47,350
+¿Qué es un kelpie?
+
+342
+00:22:47,700 --> 00:22:50,330
+Un monstruo que vive en el agua.
+
+343
+00:22:50,580 --> 00:22:54,620
+Bueno, sólo significa que el país
+es aún más misterioso.
+
+344
+00:22:54,750 --> 00:22:56,290
+- Oh... no...
+- Un monstruo...
+
+345
+00:22:56,580 --> 00:22:59,920
+¡Teniente Haken!
+
+346
+00:23:08,050 --> 00:23:10,100
+Veinte antes de la entrada atmosférica.
+
+347
+00:23:10,220 --> 00:23:13,100
+Cerrando todos los mamparos del puente.
+
+348
+00:23:14,060 --> 00:23:16,690
+Esta nave comenzará ahora la entrada atmosférica.
+
+349
+00:23:16,980 --> 00:23:18,980
+Transferir puente a zona blindada.
+
+350
+00:23:19,480 --> 00:23:23,610
+Declarando Protocolo R2.
+Todos prepárense para entrar.
+
+351
+00:23:23,990 --> 00:23:27,280
+Sistemas de refrigeración en línea.
+Escudos ablativos operativos.
+
+352
+00:23:28,800 --> 00:23:31,820
+Reino de la Fundación Capital - Ishtaria
+
+353
+00:23:31,820 --> 00:23:34,240
+Fundación Palacio Real
+
+354
+00:23:34,240 --> 00:23:36,660
+Salón de actos de la Fundación
+
+355
+00:23:45,550 --> 00:23:48,430
+Parece que su reconstrucción ha
+ido más lejos de lo que pensábamos.
+
+356
+00:23:48,590 --> 00:23:52,060
+Significa que o tienen civiles superiores, o un gran gobierno.
+
+357
+00:23:52,180 --> 00:23:54,350
+El Millennium se reúne con nosotros a estribor.
+
+358
+00:23:54,430 --> 00:23:59,110
+Alerta antiaérea y antisuelo en curso.
+Sensores de descenso en línea.
+
+359
+00:23:59,270 --> 00:24:02,280
+La trayectoria de descenso y la profundidad del agua
+no muestran obstrucción.
+
+360
+00:24:02,610 --> 00:24:05,150
+La salida del levitador se mantiene en 20.
+
+361
+00:24:05,240 --> 00:24:09,450
+El personal D confirma el estado de estanqueidad e informa.
+
+362
+00:24:27,740 --> 00:24:31,600
+Palacio Real - Helipuerto
+
+363
+00:24:35,350 --> 00:24:36,680
+Bienvenida, princesa.
+
+364
+00:24:37,020 --> 00:24:40,270
+Soy Orphee Lam Tao,
+primer ministro de la Fundación.
+
+365
+00:24:40,520 --> 00:24:42,570
+Doy la bienvenida a su llegada desde el fondo de mi corazón.
+
+366
+00:24:42,650 --> 00:24:45,570
+Soy el presidente de Compass, Lacus Clyne.
+
+367
+00:24:45,740 --> 00:24:48,150
+Es un honor conocerle.
+
+368
+00:25:02,340 --> 00:25:04,630
+Por fin puedo conocerte...
+
+369
+00:25:04,750 --> 00:25:06,170
+Lacus Clyne.
+
+370
+00:25:08,050 --> 00:25:09,550
+¿Tú eres...?
+
+371
+00:25:09,680 --> 00:25:11,800
+Soy tu destino...
+
+372
+00:25:13,180 --> 00:25:15,260
+El que guiará al mundo contigo.
+
+373
+00:25:18,230 --> 00:25:19,230
+Lacus.
+
+374
+00:25:32,070 --> 00:25:33,820
+Está en medio.
+
+375
+00:25:34,080 --> 00:25:35,160
+¿Qué ha sido eso...?
+
+376
+00:26:03,150 --> 00:26:05,030
+Bienvenido a la Fundación.
+
+377
+00:26:04,670 --> 00:26:08,650
+Palacio Real - Salón del Trono
+
+378
+00:26:05,730 --> 00:26:07,900
+Soy Aura Maha Khyber.
+
+379
+00:26:08,070 --> 00:26:11,740
+Estoy muy agradecido por la rápida respuesta de Compass.
+
+380
+00:26:13,070 --> 00:26:18,120
+Me siento muy honrado de tener el privilegio de una audiencia con usted, Reina Aura.
+
+381
+00:26:18,200 --> 00:26:23,040
+Nuestra nación también tiene problemas con los partidarios de Michael.
+
+382
+00:26:23,170 --> 00:26:26,340
+Ya hemos hecho varias peticiones
+a Eurasia,
+
+383
+00:26:26,460 --> 00:26:29,510
+pero parece que está tomando
+tiempo en responder...
+
+384
+00:26:29,880 --> 00:26:31,470
+No podemos hacer nada al respecto.
+
+385
+00:26:31,590 --> 00:26:35,340
+Tienen múltiples disturbios
+disturbios de los que ocuparse.
+
+386
+00:26:35,850 --> 00:26:40,770
+Realmente apreciamos su ayuda. Por favor, protejan a la gente de nuestro país.
+
+387
+00:26:41,350 --> 00:26:46,190
+No merecemos tales elogios.
+Pero intentaremos hacer todo lo que podamos.
+
+388
+00:26:46,440 --> 00:26:50,400
+No es mucho, pero he preparado una pequeña reunión para que podamos hablar agradablemente.
+
+389
+00:26:51,320 --> 00:26:55,410
+Me gustaría que te tomaras tu tiempo
+y nos cuentes tus historias.
+
+390
+00:27:09,190 --> 00:27:13,090
+Palacio Real - Campos de entrenamiento
+
+391
+00:27:12,920 --> 00:27:15,340
+Son nuestra guardia real.
+
+392
+00:27:15,470 --> 00:27:19,390
+Así que son los tan rumoreados
+Caballeros Negros, ya veo...
+
+393
+00:27:30,230 --> 00:27:33,030
+Oh, hermano. Simplemente no puedo
+ganar contra ti, Shura.
+
+394
+00:27:33,360 --> 00:27:36,570
+¿Puede entrenarnos durante un partido, comandante Yamato?
+
+395
+00:27:37,840 --> 00:27:39,490
+Oh no, yo...
+
+396
+00:27:39,580 --> 00:27:43,120
+¿Oh? ¿Un comandante que no puede usar espadas?
+
+397
+00:27:43,250 --> 00:27:46,960
+Tal vez esta cosa Compass
+no es tan genial después de todo?
+
+398
+00:27:47,170 --> 00:27:49,670
+Eso quedó demostrado el otro día.
+
+399
+00:27:49,750 --> 00:27:52,000
+¡Estás siendo grosero con nuestros invitados!
+
+400
+00:27:53,190 --> 00:27:55,550
+¡Comandante, iré!
+
+401
+00:27:55,800 --> 00:27:56,630
+¡Shinn!
+
+402
+00:27:56,970 --> 00:27:58,050
+Déjale que lo haga.
+
+403
+00:28:00,260 --> 00:28:03,310
+Comandante de la guardia real, Shura Serpentine.
+
+404
+00:28:03,640 --> 00:28:05,310
+¡Shinn Asuka del Equipo Yamato!
+
+405
+00:28:17,070 --> 00:28:18,070
+Shinn...
+
+406
+00:28:34,630 --> 00:28:37,590
+Oh tío, el Asesino de la Libertad
+tampoco era gran cosa.
+
+407
+00:28:37,680 --> 00:28:41,550
+Duró más que la media, ¿no?
+
+408
+00:28:41,850 --> 00:28:44,010
+Así que al final, Athrun Zala es el mejor...
+
+409
+00:28:44,140 --> 00:28:47,060
+- ¿Eh? ¿Por qué alguien como...?
+- Basta, Shinn.
+
+410
+00:28:49,600 --> 00:28:52,440
+¡Comandante Serpentine!
+¡Es suficiente!
+
+411
+00:28:52,570 --> 00:28:57,820
+El mundo sólo lo gobiernan los que tienen poder. ¿Tienes tú ese poder?
+
+412
+00:28:59,530 --> 00:29:02,200
+¡La gente no quiere un mundo así!
+
+413
+00:29:02,280 --> 00:29:04,410
+¿Es así?
+
+414
+00:29:05,490 --> 00:29:07,910
+Estoy deseando luchar bajo su mando.
+
+415
+00:29:08,870 --> 00:29:11,380
+¡Eres realmente patético!
+
+416
+00:29:11,500 --> 00:29:13,590
+Si así es como terminas,
+debería haber salido.
+
+417
+00:29:13,960 --> 00:29:15,550
+Basta, Agnes.
+
+418
+00:29:15,750 --> 00:29:17,630
+Agnes Giebenrath...
+
+419
+00:29:18,300 --> 00:29:19,970
+La valquiria de la luz de la luna.
+
+420
+00:29:21,340 --> 00:29:22,550
+Sí...
+
+421
+00:29:24,720 --> 00:29:26,640
+Los fuertes son tan hermosos.
+
+422
+00:29:32,170 --> 00:29:36,070
+Palacio Real - Sala Principal
+
+423
+00:29:38,690 --> 00:29:42,780
+Había oído hablar tanto de
+la prosperidad de su nación...
+
+424
+00:29:43,240 --> 00:29:48,830
+Nuestra nación se sirve de personal excepcional, independientemente de su edad u origen.
+
+425
+00:29:49,040 --> 00:29:52,290
+Y si es Natural o Coordinador.
+
+426
+00:29:52,420 --> 00:29:54,710
+Todo bajo la guía de Orphee.
+
+427
+00:29:58,420 --> 00:30:01,680
+¿Puedo pedir un baile, Princesa?
+
+428
+00:30:05,680 --> 00:30:06,850
+Con mucho gusto.
+
+429
+00:30:42,760 --> 00:30:47,180
+Pero pensar que chicos y chicas
+así eran los Caballeros Negros.
+
+430
+00:30:47,300 --> 00:30:49,140
+¿Qué les pasa?
+
+431
+00:30:49,270 --> 00:30:51,520
+Deben ser coordinadores, ¿no?
+
+432
+00:30:51,640 --> 00:30:53,640
+Es probable. Pero...
+
+433
+00:30:54,670 --> 00:30:55,560
+¿Pasa algo?
+
+434
+00:30:56,150 --> 00:30:58,980
+No parecen una unidad militar propiamente dicha.
+
+435
+00:31:00,650 --> 00:31:02,570
+¿Le gustaría bailar, Comandante?
+
+436
+00:31:03,490 --> 00:31:05,990
+No hemos venido aquí a hacer el tonto.
+
+437
+00:31:09,790 --> 00:31:13,580
+¿Por qué no dejas de hacer
+pases a nuestro comandante?
+
+438
+00:31:13,790 --> 00:31:15,790
+¿Por qué no? ¿Qué tiene de malo?
+
+439
+00:31:16,250 --> 00:31:19,460
+Quiero decir, ¿estás realmente enamorada de él?
+
+440
+00:31:20,050 --> 00:31:25,430
+No tengo intención de conformarme
+lo que venga, a diferencia de ti.
+
+441
+00:31:25,590 --> 00:31:26,680
+¿De qué estáis hablando?
+
+442
+00:31:26,840 --> 00:31:29,560
+¡Nada! ¡Venga, vamos!
+
+443
+00:31:29,680 --> 00:31:30,560
+¿Eh?
+
+444
+00:31:42,170 --> 00:31:47,490
+Palacio Real - Rosaleda
+
+445
+00:31:50,200 --> 00:31:52,370
+Todas estas espléndidas flores,
+
+446
+00:31:52,490 --> 00:31:55,410
+y son tan buenos como invisibles a tus ojos.
+
+447
+00:31:57,790 --> 00:32:01,170
+Han florecido sólo para ti. Por favor.
+
+448
+00:32:02,420 --> 00:32:06,050
+Muchas gracias.
+Son muy bonitos.
+
+449
+00:32:06,130 --> 00:32:09,390
+Me alegro. Si no te gustaron,
+
+450
+00:32:09,510 --> 00:32:12,470
+las rosas se habrían
+marchitado de decepción.
+
+451
+00:32:14,890 --> 00:32:15,930
+Huelen bien...
+
+452
+00:32:17,770 --> 00:32:19,860
+Al fin y al cabo, las sonrisas te sientan mejor.
+
+453
+00:32:21,480 --> 00:32:24,070
+Yo también comprendo sus preocupaciones.
+
+454
+00:32:24,190 --> 00:32:25,030
+¿Cómo?
+
+455
+00:32:25,240 --> 00:32:26,780
+Todo el mundo es así, ¿no?
+
+456
+00:32:27,200 --> 00:32:31,990
+Si vives el presente y buscas un camino que te lleve al futuro.
+
+457
+00:32:32,660 --> 00:32:38,460
+La gente no busca el conflicto. Sin embargo, por otro lado, el conflicto nunca deja de existir.
+
+458
+00:32:40,330 --> 00:32:44,050
+Tanto los coordinadores como los naturales
+siguen siendo humanos.
+
+459
+00:32:44,920 --> 00:32:49,930
+Es verdaderamente triste. Los humanos utilizan un concepto tan trivial como motivo de conflicto...
+
+460
+00:32:50,470 --> 00:32:51,470
+Sí.
+
+461
+00:32:51,680 --> 00:32:56,310
+Pero yo lo veo así. Las diferencias triviales no son el problema.
+
+462
+00:32:56,390 --> 00:32:59,600
+Una sociedad que no es verdaderamente
+justa es el verdadero problema...
+
+463
+00:32:59,730 --> 00:33:00,650
+¿Qué...?
+
+464
+00:33:00,730 --> 00:33:03,940
+Hoy en día, todo el mundo arrastra tras de sí las sombras de las llamas del camino.
+
+465
+00:33:04,020 --> 00:33:07,150
+La insatisfacción y el descontento
+se vuelven muy feas en momentos así.
+
+466
+00:33:08,860 --> 00:33:12,990
+Porque la distribución de la riqueza es injusta. Porque las vidas se valoran de forma diferente.
+
+467
+00:33:13,160 --> 00:33:15,590
+Porque no son debidamente
+apreciados en su sociedad.
+
+468
+00:33:15,850 --> 00:33:17,870
+Creo que por eso la gente entra en conflicto.
+
+469
+00:33:18,290 --> 00:33:23,670
+Una sociedad en la que todo el mundo es necesario para alguien. Si podemos presentar una sociedad justa e igualitaria...
+
+470
+00:33:23,750 --> 00:33:26,050
+Podríamos superar las diferencias entre Coordinadores y Naturales,
+
+471
+00:33:26,170 --> 00:33:28,760
+y el mundo seguramente
+progresará en una dirección mejor.
+
+472
+00:33:29,260 --> 00:33:30,630
+Eso es lo que pienso.
+
+473
+00:33:31,510 --> 00:33:36,310
+Es una idea maravillosa.
+Puede que sea cierto.
+
+474
+00:33:36,680 --> 00:33:41,520
+Que me digas eso, Princesa, me da confianza como alguien de la administración.
+
+475
+00:33:43,690 --> 00:33:47,940
+Quiero crear un mundo sin
+pobreza ni discriminación.
+
+476
+00:33:48,190 --> 00:33:50,700
+Siento que para eso me trajeron a este mundo...
+
+477
+00:33:51,780 --> 00:33:53,410
+Y tú también...
+
+478
+00:34:00,710 --> 00:34:03,150
+Lo siento mucho, Primer Ministro Orphee.
+
+479
+00:34:03,350 --> 00:34:06,090
+Parece que me siento un poco
+fatigado por el viaje...
+
+480
+00:34:06,090 --> 00:34:08,510
+Me despido, si no le importa.
+
+481
+00:34:08,630 --> 00:34:12,300
+Gracias por tan maravillosa hospitalidad.
+No me lo merecía.
+
+482
+00:34:18,640 --> 00:34:20,560
+Te traje un bocadillo de medianoche.
+
+483
+00:34:20,980 --> 00:34:23,350
+Gracias. Déjalo ahí.
+
+484
+00:34:25,960 --> 00:34:29,990
+Millennium - Centro de Mando de Mantenimiento
+
+485
+00:34:30,410 --> 00:34:31,400
+¿De qué se trata?
+
+486
+00:34:31,860 --> 00:34:34,620
+Lo siento tanto por usted, Comandante...
+
+487
+00:34:35,070 --> 00:34:38,790
+Esa mujer tuvo un baile llamativo con otro hombre delante de todos.
+
+488
+00:34:39,160 --> 00:34:42,160
+Mientras tanto, ¡estás a punto de adentrarte en un peligroso campo de batalla!
+
+489
+00:34:42,250 --> 00:34:43,600
+Sobre eso...
+
+490
+00:34:43,990 --> 00:34:45,540
+ese es el trabajo de cada uno de nosotros.
+
+491
+00:34:45,670 --> 00:34:47,420
+¡¿Por qué no te enfadas con ella?!
+
+492
+00:34:47,670 --> 00:34:51,300
+¡Se está aprovechando de tu amabilidad!
+
+493
+00:34:53,510 --> 00:34:57,140
+Mírame a mí. ¿Quieres que ella
+te dé por sentado?
+
+494
+00:34:57,260 --> 00:34:58,640
+¿Pero qué...?
+
+495
+00:34:59,060 --> 00:35:01,890
+¿Qué quiere decir con eso? ¿Qué quiere...
+
+496
+00:35:02,890 --> 00:35:05,310
+¡¿Qué tiene de bueno alguien así?!
+
+497
+00:35:05,440 --> 00:35:06,830
+¡Nunca haría eso!
+
+498
+00:35:07,030 --> 00:35:11,940
+¡Nunca enviaría a alguien a quien quiero al campo de batalla mientras yo sólo observo desde la seguridad!
+
+499
+00:35:12,070 --> 00:35:13,560
+¡Así no son las cosas!
+
+500
+00:35:14,450 --> 00:35:16,110
+¡No entiendes nada de nada!
+
+501
+00:35:26,770 --> 00:35:30,500
+Palacio Real - Puerto
+
+502
+00:35:35,010 --> 00:35:36,680
+El Primer Ministro Tao...
+
+503
+00:35:37,010 --> 00:35:42,600
+Una luna fina. Una luz sublime que trae el reposo igualmente dentro de las sombras.
+
+504
+00:35:43,560 --> 00:35:45,020
+¿No lo crees tú también?
+
+505
+00:35:45,350 --> 00:35:47,150
+Lo siento, hablaremos otro día.
+
+506
+00:35:47,230 --> 00:35:49,940
+¿Tienes las cualificaciones para perseguirla?
+
+507
+00:35:51,230 --> 00:35:54,150
+Perdona mi rudeza, pero tú
+no eres digno de estar con ella.
+
+508
+00:35:55,280 --> 00:35:57,840
+Destrucción, odio y muerte...
+
+509
+00:35:58,310 --> 00:36:00,870
+Cosas de esa naturaleza es todo lo que creas.
+
+510
+00:36:01,030 --> 00:36:01,910
+¿Me equivoco?
+
+511
+00:36:02,040 --> 00:36:02,870
+¿Qué...?
+
+512
+00:36:06,460 --> 00:36:10,340
+¿Qué le has robado al mundo al derrotar al Presidente Durandal?
+
+513
+00:36:11,130 --> 00:36:14,210
+Orden, paz, una sociedad sin conflictos...
+
+514
+00:36:14,300 --> 00:36:19,140
+¿Está haciendo lo suficiente para compensar lo que ha perdido el pueblo?
+
+515
+00:36:19,220 --> 00:36:20,510
+¿Qué estás...
+
+516
+00:36:20,760 --> 00:36:24,640
+Ahora que se ha presentado al mundo el Plan Destiny, no hay vuelta atrás.
+
+517
+00:36:25,100 --> 00:36:26,890
+Tú también lo entiendes, ¿verdad?
+
+518
+00:36:27,020 --> 00:36:31,980
+Todos quieren que se decida por ellos.
+Lo que pueden hacer, lo que se pide de ellos.
+
+519
+00:36:32,270 --> 00:36:34,940
+Ella es una luz que puede guiar un mundo así.
+
+520
+00:36:35,070 --> 00:36:39,200
+Quien esté a su lado debe ser alguien como ella, capaz de guiar al mundo.
+
+521
+00:36:40,450 --> 00:36:42,030
+Y puedo crearlo.
+
+522
+00:36:43,080 --> 00:36:46,500
+El mundo que ella desea.
+Un mundo de estabilidad y armonía,
+
+523
+00:36:46,620 --> 00:36:50,130
+sin una cadena de batallas...
+¡y puedo hacerlo!
+
+524
+00:36:50,830 --> 00:36:51,880
+Tal cosa...
+
+525
+00:36:51,960 --> 00:36:56,340
+No puede conseguirlo. Después de todo,
+todo lo que sabes es cómo luchar.
+
+526
+00:36:56,470 --> 00:36:58,010
+Todos... I...?
+
+527
+00:36:58,550 --> 00:37:02,510
+¿Y? Una vez que logremos la paz,
+¿qué harás?
+
+528
+00:37:02,970 --> 00:37:06,350
+¿Tomarás su mano con
+con la tuya ensangrentada?
+
+529
+00:37:11,630 --> 00:37:15,570
+Palacio Real - Hangar de trajes móviles
+
+530
+00:37:17,190 --> 00:37:18,200
+¿Quién es?
+
+531
+00:37:20,740 --> 00:37:25,490
+Oye... ¿No soy hermosa?
+¿Me falta encanto?
+
+532
+00:37:25,910 --> 00:37:28,290
+¿Por qué no puedo ser yo?
+
+533
+00:37:29,460 --> 00:37:33,250
+Eres hermosa, Valquiria Luz de Luna.
+
+534
+00:37:47,100 --> 00:37:49,230
+Shinn, tonto... mocoso.
+
+535
+00:37:49,460 --> 00:37:52,930
+Palacio Real - Pabellón del Puerto
+
+536
+00:37:59,820 --> 00:38:01,530
+¿No puedes conciliar el sueño?
+
+537
+00:38:01,910 --> 00:38:02,860
+El Primer Ministro Orphee...
+
+538
+00:38:02,950 --> 00:38:08,290
+Por favor, piensa en mí como una sombra
+creada por la luna.
+
+539
+00:38:11,830 --> 00:38:15,670
+¿Qué debemos hacer para que todo esto termine?
+
+540
+00:38:16,880 --> 00:38:23,340
+¿Por qué es tan difícil vivir
+en el perdón, sin luchar?
+
+541
+00:38:26,470 --> 00:38:29,600
+Es posible acabar con todo. Podemos hacerlo.
+
+542
+00:38:34,350 --> 00:38:39,400
+Estoy aquí para ayudarte.
+Por esa única razón.
+
+543
+00:38:40,150 --> 00:38:43,240
+¿Quién... eres tú?
+
+544
+00:38:43,320 --> 00:38:45,570
+Soy Orphee Lam Tao.
+
+545
+00:38:45,870 --> 00:38:50,290
+Uno que pueda formar pareja contigo y devolver la paz a este mundo.
+
+546
+00:38:56,290 --> 00:38:58,880
+Puede tal cosa... Sin embargo...
+
+547
+00:38:58,960 --> 00:39:02,010
+Para eso me dieron la vida.
+
+548
+00:39:02,340 --> 00:39:04,590
+Con el fin de cumplir con mi misión asignada.
+
+549
+00:39:04,930 --> 00:39:07,470
+Y tú también...
+
+550
+00:39:15,310 --> 00:39:17,560
+Vámonos, hijos míos.
+
+551
+00:39:17,540 --> 00:39:21,780
+Palacio Real - Habitaciones privadas de Aura
+
+552
+00:39:18,340 --> 00:39:20,010
+Por un nuevo futuro.
+
+553
+00:39:20,440 --> 00:39:22,650
+Como estabas destinado a...
+
+554
+00:39:23,370 --> 00:39:26,490
+Tal y como estaba todo determinado desde el principio.
+
+555
+00:39:27,490 --> 00:39:30,200
+El mundo te está esperando.
+
+556
+00:39:30,700 --> 00:39:34,580
+Estos son los detalles de la guerrilla del Cosmos Azul que nuestra nación conoce.
+
+557
+00:39:31,060 --> 00:39:34,960
+Palacio Real - Gran Sala de Conferencias
+
+558
+00:39:34,960 --> 00:39:37,790
+Michael está ocupando las ruinas
+de una fortaleza en Eldore.
+
+559
+00:39:37,920 --> 00:39:42,550
+Hemos confirmado que van y vienen de allí a suelo euroasiático a través de túneles subterráneos.
+
+560
+00:39:42,840 --> 00:39:46,680
+Supongo que también habrá algo similar en la Fundación.
+
+561
+00:39:46,760 --> 00:39:48,260
+Eso parece.
+
+562
+00:39:49,970 --> 00:39:56,690
+A continuación, el ejército de la Fundación contendrá a las fuerzas enemigas, al tiempo que dará prioridad a la orientación de los civiles.
+
+563
+00:39:56,940 --> 00:40:00,770
+Nuestro objetivo es detener
+y asegurar al Coronel Michael.
+
+564
+00:40:01,020 --> 00:40:06,070
+Pediremos a los combatientes del Cosmos Azul que se rindan y minimizaremos la pérdida de vidas humanas.
+
+565
+00:40:06,150 --> 00:40:09,030
+El Arcángel se encargará del mando de la primera línea.
+
+566
+00:40:09,490 --> 00:40:12,540
+No permitiremos que el Cosmos Azul ponga un pie en nuestra nación.
+
+567
+00:40:09,850 --> 00:40:13,750
+Fundación/Federación Euroasiática Línea de Demarcación Militar
+
+568
+00:40:12,660 --> 00:40:17,250
+Pero lo mismo ocurre con Compass.
+Sólo se te permite entrar en la región de Eldore.
+
+569
+00:40:17,370 --> 00:40:18,710
+Entendido.
+
+570
+00:40:19,250 --> 00:40:24,420
+Si cruzan la línea de demarcación militar, lo consideraremos una invasión y atacaremos inmediatamente.
+
+571
+00:40:24,590 --> 00:40:28,090
+Aunque sea Compass o Foundation.
+
+572
+00:40:30,760 --> 00:40:33,310
+¡Se acercan fuentes de calor!
+¡Más de 30!
+
+573
+00:40:33,430 --> 00:40:37,440
+¡Comiencen la intercepción con Hell-Darts, Wombats e Igelstellungs!
+
+574
+00:40:41,940 --> 00:40:46,280
+Shinn, Agnes y la Srta. Hilda, ¡a neutralizar los trajes móviles enemigos!
+
+575
+00:40:46,360 --> 00:40:48,610
+Me dirigiré al puesto de mando de Michael.
+
+576
+00:40:48,740 --> 00:40:49,740
+- ¡Roger!
+- ¡Roger!
+
+577
+00:40:57,310 --> 00:41:01,420
+Territorio de la Fundación
+
+578
+00:41:02,960 --> 00:41:05,860
+Equipo Shikishima, vayan y apoyen...
+la Justicia y GYAN.
+
+579
+00:41:06,060 --> 00:41:07,510
+Equipo Mahoroba, ¡seguidme!
+
+580
+00:41:34,760 --> 00:41:38,250
+Campamento Cosmos Azul - Instalación de defensa aérea
+
+581
+00:41:39,500 --> 00:41:40,500
+¡Atrás!
+
+582
+00:41:46,300 --> 00:41:47,550
+¡¿Todavía tienen cosas así?!
+
+583
+00:41:51,320 --> 00:41:55,760
+Línea de demarcación militar - Región de Eldore
+
+584
+00:41:54,050 --> 00:41:55,550
+¡Ayúdenos!
+
+585
+00:42:11,590 --> 00:42:13,780
+Palacio Real - Sala de Conferencias de Información de Guerra
+
+586
+00:42:11,950 --> 00:42:13,660
+¡Qué ruin!
+
+587
+00:42:15,700 --> 00:42:18,120
+Vehículos e infantería, ¡atrás!
+
+588
+00:42:18,200 --> 00:42:20,080
+¡¿Cómo se atreven a hacer eso?!
+
+589
+00:42:27,630 --> 00:42:29,630
+¡Maldito seas!
+
+590
+00:42:43,650 --> 00:42:46,770
+Rescatar a los heridos de
+las zonas urbanas de Eldore inmediatamente.
+
+591
+00:42:47,150 --> 00:42:48,320
+Eso está bien, ¿no?
+
+592
+00:42:49,400 --> 00:42:54,450
+No tenemos elección. Autorizaremos operaciones de rescate, pero sólo en la región de Eldore.
+
+593
+00:42:56,620 --> 00:42:57,580
+Entendido.
+
+594
+00:43:04,830 --> 00:43:06,540
+Inicie la operación.
+
+595
+00:43:07,090 --> 00:43:08,670
+Sí, déjalo en nuestras manos.
+
+596
+00:43:08,840 --> 00:43:09,670
+Entendido.
+
+597
+00:43:09,920 --> 00:43:11,460
+¡Matadlos a todos!
+
+598
+00:43:19,930 --> 00:43:22,600
+Cae en la oscuridad, Kira Yamato...
+
+599
+00:43:26,210 --> 00:43:28,380
+Campamento Cosmos Azul - Fortaleza
+
+600
+00:43:45,710 --> 00:43:46,790
+¿Comandante?
+
+601
+00:43:56,930 --> 00:43:58,090
+¿Michael?
+
+602
+00:44:12,530 --> 00:44:14,860
+¡Comandante! ¿Cuál es el problema?
+
+603
+00:44:14,940 --> 00:44:17,530
+¡Voy a asegurar a Michael!
+¡Shinn, necesito refuerzos!
+
+604
+00:44:17,610 --> 00:44:19,700
+¿Eh? Pero quiero decir...
+
+605
+00:44:19,780 --> 00:44:21,160
+¡Se escapa!
+
+606
+00:44:22,870 --> 00:44:26,410
+¡¿Qué pasa, Kira?! ¡Te estás acercando a la línea de demarcación! ¡¿Qué estás haciendo?!
+
+607
+00:44:26,710 --> 00:44:29,330
+La máquina del Comandante Yamato se está redirigiendo a One-Oh-Five-Charlie.
+
+608
+00:44:29,710 --> 00:44:31,670
+Se dirige a territorio euroasiático.
+
+609
+00:44:31,880 --> 00:44:33,250
+¿Qué ha sido eso?
+
+610
+00:44:34,340 --> 00:44:36,420
+¿Qué pasa, Ki-
+¿Comandante Yamato?
+
+611
+00:44:36,510 --> 00:44:38,680
+¡Encontré a Michael! ¡Asegurándolo!
+
+612
+00:44:38,800 --> 00:44:39,640
+¿Cómo?
+
+613
+00:44:41,300 --> 00:44:43,470
+¡Capitán La Flaga, informe de situación!
+
+614
+00:44:45,160 --> 00:44:47,100
+Territorio de la Federación Euroasiática - Puesto de mando sobre el terreno
+
+615
+00:44:46,600 --> 00:44:48,940
+¡La libertad se acerca a la línea de demarcación militar!
+
+616
+00:44:49,020 --> 00:44:52,480
+¿Qué significa esto? ¡¿No sabe lo que negociamos antes?!
+
+617
+00:44:52,610 --> 00:44:56,690
+¡Atención! ¡Libertad, se acerca a territorio de la Federación Euroasiática!
+
+618
+00:44:56,780 --> 00:44:58,660
+¡Cambia de rumbo inmediatamente!
+
+619
+00:44:58,950 --> 00:45:00,570
+¿Por qué a Eurasia...?
+
+620
+00:45:00,780 --> 00:45:02,370
+¡¿Qué está pasando, Presidente?!
+
+621
+00:45:02,490 --> 00:45:05,870
+Libertad por favor regrese inmediatamente. ¡Kira!
+
+622
+00:45:05,950 --> 00:45:08,460
+- ¡Inicien fuego de advertencia!
+- ¡Por favor, esperen!
+
+623
+00:45:08,730 --> 00:45:12,340
+Frontera de la Federación Euroasiática - Puesto de defensa aérea
+
+624
+00:45:15,670 --> 00:45:17,260
+¿Todavía vas a resistirte?
+
+625
+00:45:17,340 --> 00:45:19,050
+- ¡Comandante!
+- ¡Kira, detente!
+
+626
+00:45:19,180 --> 00:45:20,220
+¡No puedes, Kira!
+
+627
+00:45:20,510 --> 00:45:22,140
+¡Terminaré aquí mismo!
+
+628
+00:45:25,720 --> 00:45:27,810
+Esto es claramente un acto de agresión.
+
+629
+00:45:27,890 --> 00:45:31,230
+¡Kira! ¡¿Kira, no puedes oírme?!
+
+630
+00:45:31,350 --> 00:45:34,690
+¡Es Michael! ¡No puedo dejar que se escape ahora!
+
+631
+00:45:35,900 --> 00:45:39,240
+¡Esto no es lo que pretendíamos! ¡El Comandante Yamato actuó totalmente por su cuenta!
+
+632
+00:45:39,320 --> 00:45:42,410
+Para empezar, metiste a Compass en esto con esa idea, ¿no?
+
+633
+00:45:42,530 --> 00:45:44,910
+¡Entonces, tomaremos nuestras propias contramedidas!
+
+634
+00:45:44,990 --> 00:45:46,450
+Ya que hemos llegado a esto, Princesa...
+
+635
+00:45:46,580 --> 00:45:49,250
+Por favor, espere. Estoy seguro de que hay una razón.
+
+636
+00:45:49,370 --> 00:45:50,540
+El Comandante Yamato es...
+
+637
+00:45:50,670 --> 00:45:53,790
+Obviamente está delirando. Eso...
+o cometiendo traición.
+
+638
+00:45:53,880 --> 00:45:54,960
+¡Eso no puede ser!
+
+639
+00:45:55,040 --> 00:45:57,420
+Desgraciadamente, eso es lo que
+situación actual sugiere.
+
+640
+00:45:58,090 --> 00:46:02,180
+Si Compass no puede manejar la situación,
+por favor déjenoslo a nosotros.
+
+641
+00:46:02,930 --> 00:46:05,810
+¡Todos sus esfuerzos diplomáticos serán en vano!
+
+642
+00:46:06,140 --> 00:46:08,680
+Será totalmente contraproducente si hay víctimas humanas.
+
+643
+00:46:08,770 --> 00:46:10,980
+¡Todo porque una persona se descontroló!
+
+644
+00:46:11,350 --> 00:46:12,480
+Señorita Lacus...
+
+645
+00:46:16,820 --> 00:46:18,440
+De acuerdo.
+
+646
+00:46:19,070 --> 00:46:21,150
+Por favor... detén a Kira.
+
+647
+00:46:21,860 --> 00:46:22,490
+¿Qué...?
+
+648
+00:46:23,200 --> 00:46:27,040
+¿Eso significa que está autorizando ataques contra el Comodoro Yamato?
+
+649
+00:46:27,660 --> 00:46:28,540
+Sí.
+
+650
+00:46:28,620 --> 00:46:29,660
+Lacus...
+
+651
+00:46:29,790 --> 00:46:30,960
+Espere, Presidente Clyne...
+
+652
+00:46:32,460 --> 00:46:35,710
+Hay una poderosa interferencia.
+Todas las comunicaciones han sido cortadas.
+
+653
+00:46:35,790 --> 00:46:37,630
+El atasco es causado por un NJ Dazzler.
+
+654
+00:46:37,710 --> 00:46:39,170
+Esto aún no ha llegado a la aplicación práctica.
+
+655
+00:46:39,260 --> 00:46:41,050
+¿Saben cómo controlar la salpicadura cuántica?
+
+656
+00:46:41,130 --> 00:46:42,930
+Esto no es Eurasia ni Cosmos Azul.
+
+657
+00:46:43,050 --> 00:46:44,570
+Lunamaria, ¡lárgate!
+
+658
+00:46:45,190 --> 00:46:47,390
+¡Toma también un rifle de francotirador y un hilo de comunicación!
+
+659
+00:46:47,470 --> 00:46:50,100
+Buen trabajo, Shura. Cumple tu papel.
+
+660
+00:46:50,730 --> 00:46:51,560
+Entendido.
+
+661
+00:46:51,770 --> 00:46:52,980
+Acabaré con él en dos minutos.
+
+662
+00:46:54,530 --> 00:46:56,060
+¡Muere!
+
+663
+00:47:02,580 --> 00:47:04,200
+¿Los Caballeros Negros?
+
+664
+00:47:15,880 --> 00:47:17,210
+¡Para! ¡¿Por qué...?!
+
+665
+00:47:17,670 --> 00:47:20,380
+¿Por qué? Mira a tu alrededor.
+
+666
+00:47:26,080 --> 00:47:27,510
+¿Qué es lo que pasa?
+
+667
+00:47:28,430 --> 00:47:30,180
+¡Te vamos a matar!
+
+668
+00:47:31,350 --> 00:47:35,850
+¡Lo siento! Princesa Lacus dijo
+¡ya no te necesita!
+
+669
+00:47:50,080 --> 00:47:51,290
+Shura...
+
+670
+00:47:57,270 --> 00:47:58,190
+¿Comandante?
+
+671
+00:48:01,420 --> 00:48:02,670
+Shinn, ¿qué pasa?
+
+672
+00:48:05,840 --> 00:48:08,220
+¡No te metas en mi camino!
+
+673
+00:48:11,260 --> 00:48:13,310
+Realmente no aprendes, ¿verdad?
+
+674
+00:48:13,430 --> 00:48:17,100
+Ya he demostrado que alguien
+¡como tú no tiene ninguna oportunidad!
+
+675
+00:48:23,400 --> 00:48:24,340
+¡Shinn!
+
+676
+00:48:29,530 --> 00:48:31,240
+Estos tipos... así que realmente...
+
+677
+00:48:31,330 --> 00:48:33,830
+¡Es una trampa! ¡Arcángel, avanza!
+
+678
+00:48:33,950 --> 00:48:37,170
+Maas y Herbert, ¡apoyen la retirada de nuestros aliados!
+
+679
+00:48:37,250 --> 00:48:40,710
+Disparen bengalas de señalización. Nos dirigiremos a
+¡rescatar a Kira y a los otros!
+
+680
+00:48:42,440 --> 00:48:45,580
+Territorio de la Federación Euroasiática - Puesto de Misiles Nucleares Tácticos
+
+681
+00:48:45,590 --> 00:48:48,590
+Código de acceso... Allí.
+
+682
+00:48:56,180 --> 00:48:59,560
+Fuentes de calor parecidas a
+trajes móviles. ¡Distancia, 17.000!
+
+683
+00:49:02,190 --> 00:49:03,610
+¿Los Caballeros Negros?
+
+684
+00:49:03,690 --> 00:49:08,110
+Están muy por detrás del ejército euroasiático. ¿Qué están haciendo allí...?
+
+685
+00:49:08,360 --> 00:49:10,200
+¿Nos vieron?
+
+686
+00:49:10,280 --> 00:49:14,370
+No hay problema. Nosotros
+cuidar de ellos también.
+
+687
+00:49:19,960 --> 00:49:22,630
+Detección de fuentes de calor de objetos voladores que se cree que son misiles.
+
+688
+00:49:22,820 --> 00:49:24,460
+Proyección de imágenes ópticas.
+
+689
+00:49:25,840 --> 00:49:26,710
+Esos son...
+
+690
+00:49:26,840 --> 00:49:30,450
+GLCM Mk.72 tácticos
+¡misiles de crucero nucleares!
+
+691
+00:49:30,790 --> 00:49:32,220
+¡Son del ejército euroasiático!
+
+692
+00:49:34,350 --> 00:49:37,180
+Dos máquinas de los Caballeros Negros
+¡se dirigen hacia esta nave!
+
+693
+00:49:38,850 --> 00:49:40,310
+- ¡No puede ser!
+- ¿Qué es eso?
+
+694
+00:49:41,830 --> 00:49:45,370
+- ¿Probaste con el láser?
+- No sirve. No podemos asegurar una línea de comunicación.
+
+695
+00:49:42,190 --> 00:49:44,190
+Esto es de nuestra nación.
+
+696
+00:49:44,440 --> 00:49:48,360
+Se ha confirmado el lanzamiento de misiles nucleares desde territorio euroasiático.
+
+697
+00:49:45,370 --> 00:49:46,960
+Sigue llamando hasta que lo consigas.
+
+698
+00:49:46,960 --> 00:49:49,610
+Puede haber fuerzas que puedan comunicarse con la línea del frente.
+
+699
+00:49:49,360 --> 00:49:50,490
+¿El objetivo?
+
+700
+00:49:49,610 --> 00:49:51,740
+Nueve. La velocidad de avance no ha cambiado.
+No responden a nuestras llamadas.
+
+701
+00:49:50,910 --> 00:49:51,740
+A nosotros.
+
+702
+00:49:51,820 --> 00:49:54,120
+¡Comunicaciones de emergencia a Millennium!
+
+703
+00:49:54,240 --> 00:49:56,700
+¡No funciona! ¡Las comunicaciones siguen sin funcionar!
+
+704
+00:49:57,540 --> 00:49:59,210
+¡Han fijado nuestra nave!
+
+705
+00:50:02,920 --> 00:50:04,840
+¡Gottfrieds 1 y 2 han sido golpeados!
+
+706
+00:50:04,960 --> 00:50:08,720
+¡Combate antiaéreo! ¡Igelstellungs, Wombats, fuego!
+
+707
+00:50:08,840 --> 00:50:10,680
+¡Comienza el control de daños!
+
+708
+00:50:11,050 --> 00:50:13,390
+Lo siento, pero vas a caer.
+
+709
+00:50:13,800 --> 00:50:16,600
+Al final todo es lo mismo. ¡Qué dolor!
+
+710
+00:50:27,530 --> 00:50:30,150
+¡Igelstellungs y Hell-Darts inoperativos!
+
+711
+00:50:30,240 --> 00:50:33,280
+¡Múltiples fuentes de calor que se cree son misiles acercándose rápidamente!
+
+712
+00:50:33,360 --> 00:50:36,830
+¡Dispersen bengalas! ¡A estribor!
+
+713
+00:50:43,670 --> 00:50:45,080
+¡¿Las vigas no funcionan?!
+
+714
+00:50:45,210 --> 00:50:47,800
+¡Así que esta es la tan rumoreada Femto-tech Armor!
+
+715
+00:50:48,170 --> 00:50:50,550
+Correcto. Ahora que lo has visto, ¡muere!
+
+716
+00:50:56,390 --> 00:50:59,600
+Coordenadas de combate, Oh-Dos-Oh-Whiskey, Uno-Tres, Ocho-Noviembre.
+
+717
+00:50:59,720 --> 00:51:00,480
+¡Entendido!
+
+718
+00:51:02,690 --> 00:51:04,730
+¿Qué pasa, Shinn...?
+
+719
+00:51:04,850 --> 00:51:08,420
+¿Fallo? ¡Misfire no será el final!
+
+720
+00:51:08,560 --> 00:51:10,750
+¡Eran armas nucleares! ¡¿Quién demonios son esos idiotas?!
+
+721
+00:51:10,820 --> 00:51:13,320
+¡No sirve! No acepta
+¡controles de nuestro lado!
+
+722
+00:51:13,780 --> 00:51:17,160
+¡General Mayor, tenemos comunicación directa del palacio real de la Fundación!
+
+723
+00:51:17,280 --> 00:51:18,370
+Pónganos un parche.
+
+724
+00:51:25,080 --> 00:51:28,420
+¡Todos en retirada! ¡Envíen una orden de evacuación de emergencia a todas las ciudades!
+
+725
+00:51:28,500 --> 00:51:31,380
+Evacuaremos a tantos
+¡civiles bajo tierra como sea posible!
+
+726
+00:51:32,880 --> 00:51:34,010
+Por favor, por aquí.
+
+727
+00:51:34,090 --> 00:51:34,840
+Sin embargo...
+
+728
+00:51:34,970 --> 00:51:36,090
+Por favor, ¡date prisa!
+
+729
+00:51:45,560 --> 00:51:47,900
+¡Protege el puente! ¡Inmersión de choque!
+
+730
+00:51:47,980 --> 00:51:50,900
+¡Sí, señor! ¡Abran los conductos de ventilación!
+¡Milennium a inmersión de choque!
+
+731
+00:52:03,790 --> 00:52:04,620
+Ya está.
+
+732
+00:52:17,470 --> 00:52:19,300
+¡Hurra!
+
+733
+00:52:22,310 --> 00:52:23,930
+¡El segundo misil ha cambiado de rumbo!
+
+734
+00:52:24,480 --> 00:52:25,560
+¡¿Qué?!
+
+735
+00:52:25,640 --> 00:52:26,810
+¡Retirada, Lunamaria!
+¡No puedes derribar eso!
+
+736
+00:52:26,810 --> 00:52:28,060
+¡Retirada, Lunamaria!
+¡No puedes derribar eso!
+
+737
+00:52:28,940 --> 00:52:31,150
+Nunca se sabe hasta que se prueba.
+
+738
+00:52:33,650 --> 00:52:36,030
+Tan pronto como los preparativos
+completos, ¡parta inmediatamente!
+
+739
+00:52:52,380 --> 00:52:54,130
+¡Adelante!
+
+740
+00:53:33,750 --> 00:53:35,170
+Estos tipos... ¡¿Qué demonios?!
+
+741
+00:53:40,180 --> 00:53:42,680
+Por las máquinas de la Fundación... ¡Maldita sea!
+
+742
+00:53:44,890 --> 00:53:47,310
+Gottfrieds y Igelstellungs
+¡han sido aniquilados!
+
+743
+00:53:47,430 --> 00:53:49,980
+¡Los motores se han parado! ¡Las llamas se acercan al depósito de municiones!
+
+744
+00:53:50,060 --> 00:53:53,250
+¡Suelten motores! ¡Abandonaremos la nave!
+
+745
+00:53:53,390 --> 00:53:56,370
+- ¡Todos, abandonen el barco!
+- ¡Todos a cubierto!
+
+746
+00:54:03,030 --> 00:54:04,660
+¡Prepárense para el impacto!
+
+747
+00:54:11,580 --> 00:54:14,500
+No puedo dejar que hagas lo que quieras
+mientras la hermana mayor no está.
+
+748
+00:54:19,550 --> 00:54:22,470
+- Este es el monstruo...
+- Lo siento, hermana mayor...
+
+749
+00:54:25,810 --> 00:54:27,430
+¡Maas! ¡Herbert!
+
+750
+00:54:57,340 --> 00:54:58,710
+¡Malditos seáis!
+
+751
+00:55:05,430 --> 00:55:06,800
+¡Maldita sea!
+
+752
+00:55:13,270 --> 00:55:15,150
+Parece que este es el límite de tiempo.
+
+753
+00:55:15,270 --> 00:55:16,440
+Finalmente...
+
+754
+00:55:19,480 --> 00:55:20,780
+¡¿El Arcángel...?!
+
+755
+00:55:20,860 --> 00:55:23,200
+¡No mires para otro lado!
+
+756
+00:55:41,050 --> 00:55:42,880
+¡Agárrate, chico!
+
+757
+00:55:58,060 --> 00:55:59,770
+¡No puedes ganar!
+
+758
+00:55:59,900 --> 00:56:00,900
+¿Qué ha sido eso?
+
+759
+00:56:03,610 --> 00:56:06,070
+¡Porque ese es tu destino!
+
+760
+00:56:16,920 --> 00:56:18,540
+¡Ese es mío!
+
+761
+00:56:25,750 --> 00:56:26,970
+¡¿Agnes?!
+
+762
+00:56:30,010 --> 00:56:31,430
+¡¿Qué?!
+
+763
+00:56:44,280 --> 00:56:45,360
+Interesante.
+
+764
+00:56:49,070 --> 00:56:50,200
+- Es bueno.
+- ¡Esto es fuerte!
+
+765
+00:56:58,620 --> 00:57:00,380
+- ¡Kira!
+- ¿Athrun?
+
+766
+00:57:09,140 --> 00:57:10,970
+Siento haberte hecho esperar.
+
+767
+00:57:11,890 --> 00:57:13,060
+Llegas tarde...
+
+768
+00:57:23,820 --> 00:57:25,190
+¿Eres Athrun Zala?
+
+769
+00:57:27,190 --> 00:57:29,030
+¡Shura! ¡Ya es la hora!
+
+770
+00:57:31,780 --> 00:57:33,030
+¿Vienes?
+
+771
+00:57:34,700 --> 00:57:36,750
+Yo... iré contigo.
+
+772
+00:57:40,580 --> 00:57:42,790
+Agnes... ¿Por qué...?
+
+773
+00:57:42,920 --> 00:57:44,000
+¡Escapemos, Kira!
+
+774
+00:57:44,130 --> 00:57:46,340
+La tripulación del Arcángel está con nosotros.
+
+775
+00:58:17,470 --> 00:58:18,620
+¡No puede ser!
+
+776
+00:58:32,930 --> 00:58:33,840
+Kira...
+
+777
+00:58:33,950 --> 00:58:38,560
+Propiedad familiar Athha - Territorio Orb, Isla Akatsuki
+
+778
+00:58:34,300 --> 00:58:38,640
+Han pasado cuatro días desde la tragedia de Eldore. Los niveles de radiación siguen siendo altos.
+
+779
+00:58:38,720 --> 00:58:43,100
+Los esfuerzos de socorro de los principales aliados no han ido tan bien como estaba previsto.
+
+780
+00:58:38,910 --> 00:58:43,270
+Isla Akatsuki - Muelle Submarino Secreto
+
+781
+00:58:43,270 --> 00:58:48,070
+Con la vuelta al funcionamiento de las instalaciones del NJC, esta pesadilla ha estallado sobre el terreno.
+
+782
+00:58:48,150 --> 00:58:52,950
+El mundo está aterrorizado y las voces de protesta crecen día a día.
+
+783
+00:58:50,550 --> 00:58:52,980
+Isla Akatsuki - Puerto Submarino
+
+784
+00:58:52,970 --> 00:58:55,150
+Emiratos Árabes Unidos - Residencia oficial del Líder
+
+785
+00:58:53,490 --> 00:58:55,780
+Aproximadamente 1,5 km al este de la segunda zona cero,
+
+786
+00:58:55,910 --> 00:58:58,660
+confirmamos restos que
+creemos que es el Arcángel.
+
+787
+00:58:58,740 --> 00:59:04,290
+El Freedom, el Justice y los demás trajes móviles implicados en la operación siguen sin aparecer.
+
+788
+00:59:04,420 --> 00:59:07,000
+Aún no han respondido a nuestras llamadas.
+
+789
+00:59:07,090 --> 00:59:09,920
+Creemos que todos fueron alcanzados por la explosión.
+
+790
+00:59:10,010 --> 00:59:13,470
+¿Y el Presidente Clyne sigue a salvo?
+
+791
+00:59:10,280 --> 00:59:15,220
+Sector Base Satélite de la Fundación - Acorazado de Crucero Interplanetario clase Vanaheimr "Gullveig"
+
+792
+00:59:13,680 --> 00:59:16,430
+Sí. Según los informes de Millennium,
+
+793
+00:59:15,410 --> 00:59:18,340
+Base satélite - Muelle de buques de guerra
+
+794
+00:59:16,550 --> 00:59:19,890
+se escapó con funcionarios de la Fundación...
+
+795
+00:59:20,310 --> 00:59:21,930
+¿Se ha puesto en contacto con las PLANT?
+
+796
+00:59:22,060 --> 00:59:22,890
+No...
+
+797
+00:59:23,020 --> 00:59:24,520
+¡¿Qué vas a hacer al respecto?!
+
+798
+00:59:24,770 --> 00:59:27,610
+Tenemos una queja severa de Eurasia.
+
+799
+00:59:27,730 --> 00:59:32,530
+Dicen que todo se debió a que el comandante Yamato rompió el acuerdo y cruzó la línea de demarcación militar.
+
+800
+00:59:32,610 --> 00:59:36,200
+Pero eso no es justificación para lanzar armas nucleares.
+
+801
+00:59:36,320 --> 00:59:39,240
+Hacerlo es un acto de traición contra toda la humanidad.
+
+802
+00:59:39,330 --> 00:59:41,870
+Tampoco me convence el caso contra el
+Comandante Yamato, tampoco.
+
+803
+00:59:42,000 --> 00:59:45,480
+Leyendo los informes, hay
+¡demasiados puntos inexplicables!
+
+804
+00:59:45,670 --> 00:59:47,920
+¡No puedo entender qué ha pasado realmente!
+
+805
+00:59:48,040 --> 00:59:49,800
+La verdad está en las sombras.
+
+806
+00:59:49,920 --> 00:59:54,130
+Eso, a menos que el Comandante Yamato o Michael estén vivos y hablen de ello.
+
+807
+00:59:54,220 --> 00:59:59,100
+Todo esto es demasiado conveniente.
+No hay forma de responsabilizar a nadie.
+
+808
+00:59:59,180 --> 01:00:01,180
+¿Qué quiere decir?
+
+809
+01:00:01,310 --> 01:00:06,440
+Quiero decir, ¿el Comandante Yamato
+realmente actuando por su cuenta?
+
+810
+01:00:06,560 --> 01:00:10,270
+Este caso fue la oportunidad perfecta para que las PLANT intervinieran en la Eurasia-.
+
+811
+01:00:10,360 --> 01:00:12,110
+Me gustaría que dejaras de hacer acusaciones falsas.
+
+812
+01:00:12,190 --> 01:00:14,570
+¡No hay forma de que Kira hiciera algo así!
+
+813
+01:00:15,490 --> 01:00:16,990
+Querida hermana mayor.
+
+814
+01:00:17,240 --> 01:00:18,490
+Ya veo...
+
+815
+01:00:18,620 --> 01:00:22,910
+Entonces nuestra nación no tiene intención de seguir tratando con Compass.
+
+816
+01:00:23,040 --> 01:00:27,880
+Ni a nosotros. Sobre todo cuando se incurre en sospechas tan infundadas.
+
+817
+01:00:33,030 --> 01:00:38,140
+Emiratos Árabes Unidos - Isla de Onogoro
+
+818
+01:00:38,950 --> 01:00:42,810
+Cuarteles de los Oficiales del Milenio - Habitación de Shinn
+
+819
+01:00:39,600 --> 01:00:41,180
+¡No aceptaré eso!
+
+820
+01:00:47,190 --> 01:00:49,400
+¿Por qué no vuelves...
+
+821
+01:00:49,860 --> 01:00:51,320
+Shinn, idiota...
+
+822
+01:00:51,400 --> 01:00:54,650
+Ya veo, así que era la Fundación después de todo.
+
+823
+01:00:54,780 --> 01:00:57,990
+Con el momento del atasco y todo eso,
+
+824
+01:00:58,070 --> 01:00:59,530
+hay un 92% de posibilidades
+de que los Caballeros Negros lo hicieran.
+
+825
+01:00:59,620 --> 01:01:04,330
+Sí, los Caballeros Negros
+están negros de culpa.
+
+826
+01:01:04,450 --> 01:01:07,660
+¡¿Qué?! ¡¿Entonces la Fundación
+¡planeó ese ataque nuclear?!
+
+827
+01:01:09,120 --> 01:01:12,340
+Sin embargo, no tenemos
+los medios para demostrarlo.
+
+828
+01:01:12,460 --> 01:01:15,090
+Se ordena al Millennium que regrese.
+No hay trajes móviles a mano.
+
+829
+01:01:15,170 --> 01:01:17,970
+El Arcángel estaba caliente hacia abajo. Y las probabilidades de supervivencia de la tripulación son bastante terribles.
+
+830
+01:01:18,590 --> 01:01:24,010
+No sabemos nada de eso. ¿Crees que esos tipos caerían tan fácilmente?
+
+831
+01:01:24,040 --> 01:01:26,970
+Isla de Akatsuki - Laboratorio Móvil del Puerto Submarino
+
+832
+01:01:24,470 --> 01:01:28,100
+Incluyendo la región de Eldore de la Fundación, las bajas han alcanzado las 50.000.
+
+833
+01:01:28,230 --> 01:01:31,770
+Y más de 100.000 están heridos o desaparecidos.
+
+834
+01:01:31,900 --> 01:01:35,670
+El ejército euroasiático se prepara para tomar represalias y ha ordenado a todas las fuerzas...
+
+835
+01:01:36,240 --> 01:01:38,150
+¿Estáis los dos bien ahora?
+
+836
+01:01:38,240 --> 01:01:39,950
+Oh. Sí.
+
+837
+01:01:42,760 --> 01:01:44,030
+¡Mami!
+
+838
+01:01:44,330 --> 01:01:47,790
+La actividad de Compass ya se ha suspendido para un futuro previsible-.
+
+839
+01:01:50,420 --> 01:01:53,290
+¿Es eso cierto?
+¡¿Se suspende la brújula?!
+
+840
+01:01:53,420 --> 01:01:59,630
+Así es. Cagalli se esforzó mucho, pero las críticas de todo el mundo se centran en ellos...
+
+841
+01:02:00,340 --> 01:02:02,590
+Esos tipos... ¡Maldita sea!
+
+842
+01:02:02,800 --> 01:02:06,600
+La única nave que queda, la Millennium, está actualmente atracada en Orb.
+
+843
+01:02:06,890 --> 01:02:09,060
+No les hemos hablado de nuestra situación aquí.
+
+844
+01:02:10,190 --> 01:02:11,440
+¿Y Lacus...?
+
+845
+01:02:11,520 --> 01:02:15,440
+Supuestamente escapó
+en un transbordador de la Fundación...
+
+846
+01:02:15,940 --> 01:02:17,020
+Ella...
+
+847
+01:02:17,960 --> 01:02:19,640
+nos traicionó a todos.
+
+848
+01:02:25,240 --> 01:02:28,330
+Esto apareció en una investigación
+Terminal estaba llevando a cabo.
+
+849
+01:02:29,410 --> 01:02:32,120
+Esta es... ¿La Reina Aura?
+
+850
+01:02:32,210 --> 01:02:36,800
+Era ella hace 19 años, cuando estaba en el laboratorio de genética de Mendel.
+
+851
+01:02:36,880 --> 01:02:38,510
+¡¿Hace 19 años?!
+
+852
+01:02:39,920 --> 01:02:44,390
+Su tema de investigación era crear una especie que superara a los Coordinadores.
+
+853
+01:02:45,370 --> 01:02:50,560
+Cañón estratégico omnidireccional interorbital "Réquiem"
+
+854
+01:02:46,810 --> 01:02:52,100
+Los anillos de desviación 1, 3 y 6 se han desplegado en los lugares previstos.
+
+855
+01:02:52,160 --> 01:02:54,720
+Fundación Base Satélite - Sala de Control
+
+856
+01:02:52,190 --> 01:02:54,610
+Corrección de coordenadas del objetivo, más dos coma tres.
+
+857
+01:02:54,730 --> 01:02:58,320
+T menos sesenta hasta el umbral de disparo del Réquiem.
+
+858
+01:02:55,000 --> 01:02:58,110
+Fundación Acorazado de Crucero Interplanetario clase Vanaheimr "Gullveig" Hangar
+
+859
+01:02:58,820 --> 01:03:00,940
+El funcionamiento del sistema es normal.
+
+860
+01:03:00,940 --> 01:03:05,660
+Todo era probablemente de Aura... su plan.
+
+861
+01:03:10,200 --> 01:03:12,210
+- Incluyendo el ataque nuclear.
+- ¿Qué?
+
+862
+01:03:12,290 --> 01:03:15,920
+Forzar el lanzamiento nuclear les dio una excusa.
+
+863
+01:03:16,380 --> 01:03:18,550
+Preparativos de disparo de réquiem completados.
+
+864
+01:03:18,630 --> 01:03:20,460
+Que Dios te bendiga...
+
+865
+01:03:22,720 --> 01:03:25,840
+Una excusa para atacar Eurasia.
+
+866
+01:03:26,660 --> 01:03:28,590
+Capital de la Federación Euroasiática
+
+867
+01:03:42,280 --> 01:03:43,780
+¡Hermana mayor Cagalli!
+
+868
+01:03:44,700 --> 01:03:47,320
+¡Capitán Zala! ¡Venga a la
+¡la sala de control inmediatamente!
+
+869
+01:03:47,660 --> 01:03:48,910
+¡Reúne información!
+
+870
+01:03:49,030 --> 01:03:52,160
+Comunicaciones seguras con la sede central de Compass y el gobierno de Orb.
+
+871
+01:03:52,180 --> 01:03:54,370
+Emiratos Árabes Unidos - Sala de control submarino de la isla de Akatsuki
+
+872
+01:03:53,080 --> 01:03:54,330
+Eso es Moscú.
+
+873
+01:03:54,790 --> 01:03:58,710
+Esta es la represalia de la Fundación... ¿ya?
+
+874
+01:03:59,170 --> 01:04:01,130
+¿Un ataque nuclear...?
+
+875
+01:04:01,210 --> 01:04:03,090
+No. Esto es...
+
+876
+01:04:06,260 --> 01:04:07,640
+Réquiem.
+
+877
+01:04:07,870 --> 01:04:11,090
+Residencia Oficial del Líder Orb - Sala de Conferencias de Información de Guerra
+
+878
+01:04:08,050 --> 01:04:11,100
+¿No se desmanteló Requiem?
+
+879
+01:04:11,100 --> 01:04:14,430
+Esto es una clara violación por parte de los
+¡PLANTAS del tratado de alto el fuego!
+
+880
+01:04:14,520 --> 01:04:17,810
+Estas represalias no pueden tolerarse.
+
+881
+01:04:17,940 --> 01:04:19,230
+Señora Presidenta.
+
+882
+01:04:19,650 --> 01:04:21,860
+¿Cómo? Conéctanos inmediatamente.
+
+883
+01:04:23,400 --> 01:04:25,700
+Nos han expulsado de la superficie del planeta
+
+884
+01:04:26,030 --> 01:04:28,780
+por el odio nuclear
+desatado por los naturales.
+
+885
+01:04:29,660 --> 01:04:32,870
+Nuestros sentimientos sólo desean paz y estabilidad
+
+886
+01:04:33,120 --> 01:04:36,540
+han sido pisoteados
+de nuevo por los obstinados Naturals.
+
+887
+01:04:36,670 --> 01:04:37,870
+¿Por qué?
+
+888
+01:04:38,380 --> 01:04:42,590
+Nuestra nación, como política nacional,
+adoptó el Plan Destino
+
+889
+01:04:38,810 --> 01:04:43,250
+Base Satélite de la Fundación - Sala del Comandante
+
+890
+01:04:42,710 --> 01:04:47,090
+propugnada por el anterior presidente del Consejo Supremo de PLANT, Gilbert Durandal.
+
+891
+01:04:47,510 --> 01:04:51,260
+Una sociedad completamente justa
+e igualitaria basada en la genética.
+
+892
+01:04:51,510 --> 01:04:56,020
+Aceptando nuestros propios papeles grabados en los genes,
+
+893
+01:04:54,580 --> 01:04:58,560
+Isla de Akatsuki - Playa de Takitsuhime
+
+894
+01:04:56,390 --> 01:05:01,000
+hemos superado la pobreza, logrado la independencia en la guerra anterior,
+
+895
+01:04:59,460 --> 01:05:03,150
+Emiratos Árabes Unidos - Mass Driver "Kaguya"
+
+896
+01:05:01,420 --> 01:05:03,820
+y logró una recuperación milagrosa.
+
+897
+01:05:03,940 --> 01:05:08,110
+Sin embargo, a los humanos perezosos eso no les gusta nada.
+
+898
+01:05:08,610 --> 01:05:12,950
+Niegan la evolución, se envidian unos a otros, nunca olvidan rencores pasados,
+
+899
+01:05:13,080 --> 01:05:15,950
+y se matan unos a otros impulsados por feas emociones.
+
+900
+01:05:16,330 --> 01:05:22,090
+A pesar de vivir en una tierra tranquila, la Tierra, ¡consumen sus riquezas con avidez, como parásitos!
+
+901
+01:05:16,480 --> 01:05:21,270
+PLANT Edificio del Consejo Supremo - Oficina del Personal de Inteligencia
+
+902
+01:05:22,170 --> 01:05:24,050
+- ¡¿Qué?!
+- Lo cuestionamos.
+
+903
+01:05:24,170 --> 01:05:29,180
+¡¿Por qué tenemos que caminar juntos con una chusma tan poco ilustrada?!
+
+904
+01:05:26,690 --> 01:05:29,420
+ZAFT Destructor de alta velocidad clase Nazca "Burckhardt" - Puente
+
+905
+01:05:29,910 --> 01:05:33,310
+Ciudad de Aprilius - PLANT Edificio del Consejo Supremo
+
+906
+01:05:30,720 --> 01:05:35,720
+A los Coordinadores que viven en las PLANTAS:
+somos vuestros hermanos.
+
+907
+01:05:36,270 --> 01:05:40,850
+Somos seres como tú que continuamos la evolución humana hacia el futuro.
+
+908
+01:05:41,520 --> 01:05:45,570
+También fuimos creados a partir de la ingeniería genética, los últimos coordinadores...
+
+909
+01:05:45,690 --> 01:05:47,070
+¡Los Acuerdos!
+
+910
+01:05:47,440 --> 01:05:52,910
+El papel grabado en nuestros genes es el de guiar al mundo como árbitros de la humanidad.
+
+911
+01:05:53,910 --> 01:05:56,330
+Nacimos para eso.
+
+912
+01:05:56,350 --> 01:05:59,280
+Fundación Base Satélite - Sala VIP
+
+913
+01:05:56,950 --> 01:06:02,170
+Uno de sus líderes, el Presidente Lacus Clyne, es uno de nuestros hermanos.
+
+914
+01:06:02,670 --> 01:06:06,510
+Ella está aquí junto a nosotros ahora, como alguien que guiará a la humanidad.
+
+915
+01:06:06,730 --> 01:06:09,920
+Isla de Akatsuki - Iglesia de Malchio
+
+916
+01:06:07,630 --> 01:06:12,930
+Nuestra voluntad es su voluntad, y nuestro deseo es su deseo.
+
+917
+01:06:13,300 --> 01:06:16,350
+¡Vamos juntos, hermanos coordinadores!
+
+918
+01:06:16,930 --> 01:06:20,770
+¡Los tiempos de contradicciones y salvajismo de la vieja raza humana han terminado!
+
+919
+01:06:22,020 --> 01:06:24,820
+Declaro a todas las naciones de la Tierra.
+
+920
+01:06:22,960 --> 01:06:24,890
+PLANT Salón de actos del Consejo Supremo
+
+921
+01:06:24,900 --> 01:06:29,860
+Deponga inmediatamente todas sus armas.
+A continuación, acepta y aplica el Plan Destino.
+
+922
+01:06:25,210 --> 01:06:28,440
+PLANTA Edificio del Consejo Supremo - Despacho del Presidente
+
+923
+01:06:30,030 --> 01:06:31,860
+Tendrás cinco días.
+
+924
+01:06:31,880 --> 01:06:36,120
+PLANTA Edificio del Consejo Supremo - Muelle subterráneo de evacuación de emergencia
+
+925
+01:06:31,990 --> 01:06:35,990
+Además, las fuerzas que no pueden aceptarnos
+
+926
+01:06:36,120 --> 01:06:40,960
+será castigado por Requiem
+en nombre de Lacus Clyne.
+
+927
+01:06:41,710 --> 01:06:44,920
+Las llamas del Armagedón caerán sobre vuestras cabezas.
+
+928
+01:06:45,340 --> 01:06:47,000
+¡No me lo puedo creer...!
+
+929
+01:06:48,210 --> 01:06:49,050
+¡Kira!
+
+930
+01:06:50,920 --> 01:06:52,380
+¡Presidente en el puente!
+
+931
+01:06:52,840 --> 01:06:57,140
+Sra. Jule, ex representante Canaver...
+ustedes nos salvaron.
+
+932
+01:06:52,990 --> 01:07:00,350
+Terminal Portaaviones MS clase Eternal "Eternal" - Puente
+
+933
+01:06:57,350 --> 01:07:02,020
+Sin embargo, los disturbios domésticos es algo que nos veremos obligados a esperar y ver...
+
+934
+01:07:02,100 --> 01:07:04,270
+Entiendo, Presidente.
+
+935
+01:07:04,480 --> 01:07:08,940
+En el peor de los casos, las PLANTAS volverán a ser objetivo de Réquiem.
+
+936
+01:07:09,030 --> 01:07:12,700
+Ahora es el momento de determinar el estado de las cosas y pasar desapercibidos.
+
+937
+01:07:12,900 --> 01:07:14,780
+¿Cómo son esos acuerdos?
+
+938
+01:07:14,990 --> 01:07:17,660
+Está muy lejos de ser perfecto,
+
+939
+01:07:17,910 --> 01:07:23,290
+pero el asteroide destruido Boaz tiene una instalación de suministro de resistencia que nos confió la señorita Lacus.
+
+940
+01:07:23,370 --> 01:07:25,960
+- Iremos allí.
+- Entendido.
+
+941
+01:07:26,040 --> 01:07:30,090
+Siento haberte hecho esperar
+sola tanto tiempo, princesa.
+
+942
+01:07:30,590 --> 01:07:32,510
+Si desea disculparse,
+
+943
+01:07:32,630 --> 01:07:37,350
+Me gustaría que me dejaras
+volver lo antes posible.
+
+944
+01:07:37,760 --> 01:07:38,760
+¿Volver?
+
+945
+01:07:39,220 --> 01:07:41,770
+Aquí es donde deberías haber estado todo el tiempo.
+
+946
+01:07:42,430 --> 01:07:45,940
+Ese es también el deseo de tu propia madre.
+
+947
+01:07:47,190 --> 01:07:48,480
+¿De mi madre?
+
+948
+01:07:51,400 --> 01:07:53,360
+El Plan Destiny selecciona a las personas por su genética
+
+949
+01:07:53,490 --> 01:07:56,780
+y determina sus funciones en función de la aptitud.
+
+950
+01:07:56,990 --> 01:08:02,330
+Durandal y Aura crearon líderes para gestionar ese sistema y guiar a la gente.
+
+951
+01:08:02,620 --> 01:08:04,460
+Y esos son los Acuerdos.
+
+952
+01:08:07,830 --> 01:08:10,550
+Fuiste creado para el pueblo.
+
+953
+01:08:10,630 --> 01:08:14,470
+Ser amado por todos y guiarlos.
+
+954
+01:08:15,470 --> 01:08:18,090
+Yo te creé así.
+
+955
+01:08:19,010 --> 01:08:21,970
+Creado... ¿yo?
+
+956
+01:08:22,100 --> 01:08:27,020
+Y las piedras angulares para ellos, los Acuerdos más importantes, son Orphee Lam Tao...
+
+957
+01:08:27,350 --> 01:08:29,360
+y Lacus.
+
+958
+01:08:31,190 --> 01:08:32,400
+¿Lacus?
+
+959
+01:08:33,400 --> 01:08:38,240
+Los dos estáis a punto de situaros en el pináculo de toda la humanidad.
+
+960
+01:08:38,370 --> 01:08:42,120
+Las dos últimas piezas que se unen.
+
+961
+01:08:42,990 --> 01:08:47,500
+Tú y yo gobernaremos juntos este mundo.
+
+962
+01:08:48,080 --> 01:08:49,750
+Puedes sentirlo, ¿verdad?
+
+963
+01:08:50,670 --> 01:08:53,300
+¿Juntos? ¿Contigo?
+
+964
+01:08:54,010 --> 01:08:58,180
+Estábamos destinados a sentirnos atraídos el uno por el otro... a estar juntos.
+
+965
+01:08:59,640 --> 01:09:02,260
+Por eso secuestraron a Lacus.
+
+966
+01:09:02,510 --> 01:09:05,100
+Porque ella era una parte necesaria de su plan.
+
+967
+01:09:07,390 --> 01:09:08,400
+¡Lacus!
+
+968
+01:09:13,320 --> 01:09:16,440
+¡Tú no eres de quien estoy enamorada!
+
+969
+01:09:19,160 --> 01:09:21,780
+¿Estás pensando en Kira Yamato?
+
+970
+01:09:22,080 --> 01:09:25,000
+Por desgracia, ya no forma parte de este mundo.
+
+971
+01:09:26,120 --> 01:09:28,920
+Tú fuiste el que dijo
+que podíamos derribarlo.
+
+972
+01:09:32,170 --> 01:09:33,130
+¡Kira!
+
+973
+01:09:33,420 --> 01:09:37,670
+En cualquier caso, ya no es necesario. No para el mundo que está por venir.
+
+974
+01:09:38,630 --> 01:09:40,140
+Necesito...
+
+975
+01:09:40,510 --> 01:09:43,600
+¡No se ama a la gente porque se la necesita!
+
+976
+01:09:44,180 --> 01:09:46,180
+Los necesitas porque los quieres.
+
+977
+01:09:47,180 --> 01:09:51,060
+¡Basta ya! Deja de balbucear
+tonterías como un natural...
+
+978
+01:09:51,480 --> 01:09:52,610
+Haré una salida.
+
+979
+01:09:53,020 --> 01:09:56,690
+¡Shura, Ingrid! Confío en Madre y la Princesa con usted.
+
+980
+01:09:58,150 --> 01:10:02,740
+Según nuestra información, se está produciendo un golpe militar dentro de las PLANTs.
+
+981
+01:10:02,910 --> 01:10:07,370
+No conocemos los detalles de los implicados, pero no hemos podido contactar con el presidente ni con los miembros del consejo.
+
+982
+01:10:07,500 --> 01:10:08,290
+¡¿Qué?!
+
+983
+01:10:08,370 --> 01:10:13,630
+Pero ahora mismo no tenemos medios para actuar. No tenemos trajes móviles ni una nave.
+
+984
+01:10:13,750 --> 01:10:18,470
+En otras palabras, todos los que estamos aquí estamos como muertos... ¿no?
+
+985
+01:10:18,550 --> 01:10:23,260
+Esto es sólo especulación, pero si los Acuerdos pueden leer nuestras mentes...
+
+986
+01:10:24,040 --> 01:10:28,220
+Supongo que también pueden influir
+también en la mente de las personas.
+
+987
+01:10:28,560 --> 01:10:30,390
+Por eso nuestro comandante...
+
+988
+01:10:31,960 --> 01:10:35,650
+Fuerzas de la Alianza Terrestre Base Endymion
+
+989
+01:10:32,310 --> 01:10:37,110
+La Fundación ha aconsejado a las naciones de la Tierra que se desarmen y se rindan...
+
+990
+01:10:37,190 --> 01:10:40,740
+y aplicar el Plan Destino.
+
+991
+01:10:41,030 --> 01:10:45,490
+Dispararán inmediatamente Requiem a quienes no sigan este consejo,
+
+992
+01:10:44,550 --> 01:10:49,040
+Isla de Onogoro - Parque Memorial de la Guerra
+
+993
+01:10:45,700 --> 01:10:50,120
+y la evacuación de civiles estará absolutamente prohibida. Además...
+
+994
+01:10:54,500 --> 01:10:58,880
+Rescatemos a Lacus. Es la única manera.
+
+995
+01:10:59,130 --> 01:11:03,640
+Para revertir esta situación y detener las PLANTAS, necesitamos sus palabras.
+
+996
+01:11:05,350 --> 01:11:06,220
+Es inútil.
+
+997
+01:11:07,430 --> 01:11:08,470
+Kira...
+
+998
+01:11:08,600 --> 01:11:12,250
+Es lo mismo, hagamos lo que hagamos.
+
+999
+01:11:12,390 --> 01:11:16,730
+Flota ZAFT detectada. Se están extendiendo a nuestros lados de estribor y babor, así como por delante.
+
+1000
+01:11:16,790 --> 01:11:19,350
+Portaaviones Espacial de la Alianza Terrestre clase Agamenón "Beowulf" - Puente
+
+1001
+01:11:16,820 --> 01:11:19,280
+El ala izquierda de la flota está bajo fuego.
+
+1002
+01:11:19,360 --> 01:11:22,400
+Todas las naves, maniobras evasivas a estribor. Bombardeo en el ala derecha también.
+
+1003
+01:11:25,450 --> 01:11:28,830
+¡No se amontonen!
+¡Recibiremos un golpe directo de Réquiem!
+
+1004
+01:11:41,050 --> 01:11:45,630
+Al final, no hago más que repetirlo. Después de sufrir profundamente y dudar,
+
+1005
+01:11:45,890 --> 01:11:49,430
+¡Lucho, y lucho, y lucho!
+
+1006
+01:11:49,720 --> 01:11:52,350
+Pero nada cambia...
+
+1007
+01:11:52,890 --> 01:11:56,600
+¿Es porque me equivoco?
+
+1008
+01:11:56,730 --> 01:11:57,610
+Kira...
+
+1009
+01:11:57,690 --> 01:12:01,480
+Por eso Lacus me abandonó
+¡y lo eligió a él!
+
+1010
+01:12:02,110 --> 01:12:03,780
+No soy bueno para ella.
+
+1011
+01:12:04,280 --> 01:12:07,570
+No puedo darle a Lacus nada de lo que quiere.
+¡Ni una sola cosa!
+
+1012
+01:12:07,910 --> 01:12:12,080
+No sólo paz. Ni siquiera puedo
+¡hacerla sonreír!
+
+1013
+01:12:12,290 --> 01:12:17,210
+¡No puedo hacerla feliz!
+¡Por eso me traicionó!
+
+1014
+01:12:20,300 --> 01:12:22,550
+¡Deja de quejarte!
+
+1015
+01:12:22,670 --> 01:12:24,630
+Lo único que dices es "¡yo, yo, yo!".
+
+1016
+01:12:24,760 --> 01:12:28,720
+No has pensado
+en sus sentimientos, ¿verdad?
+
+1017
+01:12:28,850 --> 01:12:33,640
+¡Suficiente! ¡Si tanto odias pelear, puedes deprimirte y pudrirte aquí abajo!
+
+1018
+01:12:33,770 --> 01:12:39,650
+¡No entiendes nada! ¡No quiero oír cosas así de ti!
+
+1019
+01:12:43,280 --> 01:12:45,610
+¡¿Crees que eres el único que lucha?!
+
+1020
+01:12:45,700 --> 01:12:49,030
+¡No puedo evitarlo! ¡Es porque sois todos débiles!
+
+1021
+01:12:49,120 --> 01:12:50,490
+¡Dame un respiro!
+
+1022
+01:12:50,660 --> 01:12:53,540
+Entonces sientes que el peso del mundo entero está sobre tus hombros,
+
+1023
+01:12:53,660 --> 01:12:56,000
+y luego lo abandonas todo
+cuando las cosas no salen como quieres?
+
+1024
+01:12:56,120 --> 01:12:57,580
+Menudo héroe estás hecho.
+
+1025
+01:12:57,870 --> 01:12:58,710
+¡No es eso!
+
+1026
+01:13:04,460 --> 01:13:06,470
+¡Basta, Athrun! Nuestro comandante...
+
+1027
+01:13:09,760 --> 01:13:10,680
+¡Maldita sea!
+
+1028
+01:13:10,800 --> 01:13:11,970
+¡Déjales!
+
+1029
+01:13:13,060 --> 01:13:16,430
+¡Los corriges cuando no tienen agallas! Para eso están los amigos.
+
+1030
+01:13:18,140 --> 01:13:19,350
+Tengo que...
+
+1031
+01:13:19,480 --> 01:13:21,610
+¡No sirve de nada si no lo hago yo!
+
+1032
+01:13:21,770 --> 01:13:23,940
+Lo odio, pero estoy frenéticamente...
+
+1033
+01:13:24,360 --> 01:13:28,660
+¿Por qué no dices nada? ¿Por qué no preguntas? ¡Pregúntale a otro!
+
+1034
+01:13:28,780 --> 01:13:30,870
+¡¿Qué puedes hacer tú solo?!
+
+1035
+01:13:38,830 --> 01:13:41,000
+Quiero ver a Lacus...
+
+1036
+01:13:42,880 --> 01:13:43,800
+Lacus...
+
+1037
+01:13:44,460 --> 01:13:47,800
+Sólo quiero que esté sonriendo a mi lado...
+
+1038
+01:13:48,170 --> 01:13:52,220
+¡Ya no sé lo que debo hacer!
+
+1039
+01:13:53,970 --> 01:13:58,020
+Supongo que Lacus debe haber cambiado bastante desde la última vez que la vi.
+
+1040
+01:13:58,140 --> 01:13:58,980
+¿Eh?
+
+1041
+01:13:59,390 --> 01:14:04,360
+Cómo no puede ser feliz a menos que hagas esto, o no es bueno si no puedes hacer aquello.
+
+1042
+01:14:05,480 --> 01:14:08,320
+El Lacus que yo conozco nunca diría algo así, ¿sabes?
+
+1043
+01:14:12,160 --> 01:14:16,370
+Lacus deseaba que el mundo estuviera en paz...
+
+1044
+01:14:16,490 --> 01:14:22,080
+Pero no estaba pensando en que alguien le sirviera la paz en bandeja de plata, ¿verdad?
+
+1045
+01:14:22,210 --> 01:14:26,670
+¿No estaba deseando tener un compañero que recorriera junto a ella el camino hasta allí?
+
+1046
+01:14:27,090 --> 01:14:30,090
+Paso a paso... por pequeño que sea.
+
+1047
+01:14:31,010 --> 01:14:34,760
+¿Sigue pensando lo mismo? ¿Acaso Lacus...
+
+1048
+01:14:35,050 --> 01:14:37,390
+Si te sientes incómodo, ¿por qué no se lo preguntas en persona?
+
+1049
+01:14:37,470 --> 01:14:38,310
+¿Cómo?
+
+1050
+01:14:38,810 --> 01:14:40,520
+Vamos, Kira.
+
+1051
+01:14:41,480 --> 01:14:42,940
+Vamos a rescatar a Lacus.
+
+1052
+01:14:43,350 --> 01:14:44,520
+Juntos.
+
+1053
+01:14:45,110 --> 01:14:48,280
+Porque algunas cosas sólo se entienden cuando se expresan con palabras.
+
+1054
+01:14:55,620 --> 01:14:57,080
+Analicé la trayectoria del vuelo,
+
+1055
+01:14:56,100 --> 01:14:59,990
+Sector L1 - Terminal Base Satélite "Fábrica"
+
+1056
+01:14:57,200 --> 01:15:00,750
+y acotó a qué sector se dirigía el transbordador de la Fundación.
+
+1057
+01:15:00,870 --> 01:15:04,500
+Combinando eso con la información de Orb,
+creo que Lacus es...
+
+1058
+01:15:04,580 --> 01:15:07,800
+Fortaleza de Artemisa. Esto es complicado.
+
+1059
+01:15:07,880 --> 01:15:12,130
+Si usamos las redes cuánticas de Birdy y Blue, podemos deducir la localización de Lacus.
+
+1060
+01:15:12,430 --> 01:15:15,510
+Mientras nos acerquemos,
+¿podrás averiguar dónde está?
+
+1061
+01:15:15,600 --> 01:15:19,680
+Eso sólo si Lacus aún lo tiene en su poder...
+
+1062
+01:15:19,770 --> 01:15:24,560
+¿Qué haremos por una nave? ¡Ni siquiera tenemos trajes móviles que puedan dar una pelea decente!
+
+1063
+01:15:24,850 --> 01:15:30,400
+Creo que podríamos conseguir una nave. Aunque... será un método un poco duro.
+
+1064
+01:15:30,690 --> 01:15:33,740
+Yo podría ser capaz de hacer algo
+sobre los trajes móviles.
+
+1065
+01:15:34,430 --> 01:15:38,110
+Isla Akatsuki - Hangar subterráneo secreto
+
+1066
+01:15:36,120 --> 01:15:38,030
+El representante Athha me confió esto.
+
+1067
+01:15:38,120 --> 01:15:42,370
+Los utilizaba para evaluar el rendimiento de nuevos reactores de fusión y nuevos equipos.
+
+1068
+01:15:42,750 --> 01:15:45,830
+No es que esperáramos
+situaciones como esta, aunque...
+
+1069
+01:15:46,460 --> 01:15:47,540
+Destino...
+
+1070
+01:15:47,630 --> 01:15:48,960
+Libertad...
+
+1071
+01:15:49,050 --> 01:15:51,840
+Los sistemas de energía y el armamento son los mismos,
+
+1072
+01:15:51,970 --> 01:15:55,260
+pero los sistemas de control se han
+actualizados al último tipo.
+
+1073
+01:15:55,390 --> 01:15:59,220
+Aunque es un poco poco fiable para
+ir contra los Caballeros Negros.
+
+1074
+01:15:59,510 --> 01:16:03,180
+De ninguna manera. Si tengo esto,
+esos tipos nunca...
+
+1075
+01:16:25,920 --> 01:16:26,830
+¡Aquí está!
+
+1076
+01:16:31,050 --> 01:16:33,050
+Capitán, estamos bajo ataque de inyección.
+
+1077
+01:16:33,920 --> 01:16:35,630
+Ya veo.
+
+1078
+01:16:35,720 --> 01:16:38,340
+¡Todos, abandonen el barco inmediatamente!
+
+1079
+01:16:38,470 --> 01:16:44,180
+Repito... ¡Alerta de emergencia! ¡Alerta de emergencia! Gas tóxico detectado a bordo en la cubierta B.
+
+1080
+01:16:44,310 --> 01:16:45,270
+¡¿Qué está pasando?!
+
+1081
+01:16:47,650 --> 01:16:49,940
+- ¡Quieto!
+- ¡Está bien!
+
+1082
+01:16:51,270 --> 01:16:54,030
+Llegó dos minutos tarde en comparación con mis cálculos, Comandante Yamato.
+
+1083
+01:16:55,610 --> 01:16:57,070
+¿Capitán Konoe...?
+
+1084
+01:16:57,570 --> 01:17:00,950
+Todos los preparativos para la partida
+están completados, Capitán Ramius.
+
+1085
+01:17:01,200 --> 01:17:04,330
+No hay necesidad de artículos ominosos como ese.
+
+1086
+01:17:09,170 --> 01:17:10,340
+¡Quieto!
+
+1087
+01:17:11,500 --> 01:17:13,880
+Manos arriba. Suelte el arma.
+
+1088
+01:17:24,620 --> 01:17:26,180
+¡Luna! ¡Soy yo! ¡Soy yo!
+
+1089
+01:17:26,930 --> 01:17:28,060
+¡¿Shinn?!
+
+1090
+01:17:28,140 --> 01:17:30,900
+Ouch... ¿Eh?
+
+1091
+01:17:33,730 --> 01:17:35,110
+¡Shinn!
+
+1092
+01:17:37,900 --> 01:17:42,910
+¡Idiota! ¡Idiota! ¡Caramba! ¡Pensé que estabas muerto!
+
+1093
+01:17:45,040 --> 01:17:49,120
+¡Ay! ¡Me estoy muriendo! Me estoy muriendo de verdad...
+
+1094
+01:17:52,340 --> 01:17:54,710
+¿Dices que secuestraron Millennium?
+
+1095
+01:17:54,800 --> 01:17:59,130
+Sí, señor. Las PLANT y la Federación Atlántica recibieron una notificación.
+
+1096
+01:17:59,300 --> 01:18:04,510
+Las imágenes de satélite también muestran un aumento repentino del movimiento de personas y objetos cerca del muelle.
+
+1097
+01:18:04,680 --> 01:18:07,980
+¡Hmph! ¡Maldito Orb, lo sabía!
+
+1098
+01:18:08,330 --> 01:18:12,890
+Flota de Evacuación Avanzada de Portaaviones Orb de clase Takemikazuchi "Wadatsumi
+
+1099
+01:18:09,480 --> 01:18:12,810
+Nos infiltraremos en la Fortaleza de Artemisa y rescataremos a Lacus.
+
+1100
+01:18:12,900 --> 01:18:16,440
+Usando Mirage Colloid para evadir la detección enemiga y hacer un acercamiento.
+
+1101
+01:18:16,530 --> 01:18:18,360
+La táctica de Nicol, ya veo.
+
+1102
+01:18:18,440 --> 01:18:21,450
+Atravesaremos la flota principal
+y nos dirigiremos a la Luna.
+
+1103
+01:18:21,570 --> 01:18:23,570
+Eso significa que vamos a actuar como señuelos.
+
+1104
+01:18:23,660 --> 01:18:26,490
+Si descubren nuestras identidades,
+atacarán inmediatamente a Orb.
+
+1105
+01:18:26,580 --> 01:18:28,410
+Anularemos a Réquiem antes de que eso ocurra.
+
+1106
+01:18:28,500 --> 01:18:32,170
+El propio Réquiem está protegido por un escudo y es indestructible con fuego ordinario.
+
+1107
+01:18:32,250 --> 01:18:34,920
+Los puntos de retransmisión están
+camuflados con Mirage Colloid,
+
+1108
+01:18:35,000 --> 01:18:38,170
+así que no podemos predecir dónde
+están hasta que se dispara.
+
+1109
+01:18:38,260 --> 01:18:40,880
+Sin embargo, hay una excepción.
+
+1110
+01:18:41,050 --> 01:18:44,930
+El primer punto de relevo siempre está justo encima de Réquiem, a lo largo de la línea de fuego.
+
+1111
+01:18:45,010 --> 01:18:47,310
+Seguramente lo veremos antes de que se dispare.
+
+1112
+01:18:52,310 --> 01:18:54,360
+Entonces, el Capitán Ramius...
+
+1113
+01:18:54,650 --> 01:18:55,480
+¿Cómo?
+
+1114
+01:18:55,770 --> 01:18:57,320
+Oh, no, no puedo hacer eso.
+
+1115
+01:18:57,610 --> 01:19:00,900
+Este barco ya no está afiliado
+con Compass o ZAFT.
+
+1116
+01:19:01,160 --> 01:19:04,120
+Somos rebeldes. Incluso se podría decir piratas.
+
+1117
+01:19:04,280 --> 01:19:09,330
+El que se siente en ese asiento debe saber luchar como un grupo así.
+
+1118
+01:19:09,410 --> 01:19:10,870
+De acuerdo.
+
+1119
+01:19:11,330 --> 01:19:14,040
+Entonces te pediré que seas mi oficial ejecutivo.
+
+1120
+01:19:14,330 --> 01:19:16,420
+- ¡Con mucho gusto!
+- ¿Cómo?
+
+1121
+01:19:16,790 --> 01:19:20,590
+Comprobaciones en todas las secciones completas. Aumento de la potencia del motor principal.
+
+1122
+01:19:20,800 --> 01:19:22,130
+30 segundos hasta los valores nominales.
+
+1123
+01:19:22,550 --> 01:19:23,800
+Preparativos de salida completados.
+
+1124
+01:19:24,090 --> 01:19:25,300
+Suelta el amarre.
+
+1125
+01:19:25,430 --> 01:19:27,050
+Conectando hidrojets.
+
+1126
+01:19:34,900 --> 01:19:38,980
+Estamos saliendo del puerto. Milenio,
+adelante a primera velocidad de combate.
+
+1127
+01:19:49,370 --> 01:19:53,540
+¡Detengan esa nave! Millennium, ¡deténgase inmediatamente!
+
+1128
+01:19:49,810 --> 01:19:53,030
+Segundo Crucero de Misiles de la Flota de Escolta Orb "Yoshitsune"
+
+1129
+01:19:53,710 --> 01:19:55,880
+¡Si no obedecen, atacaremos su barco!
+
+1130
+01:19:55,960 --> 01:19:58,790
+¡Mantengan el rumbo! ¡Ambos bandos
+¡a segunda velocidad de combate!
+
+1131
+01:19:58,880 --> 01:20:00,880
+¿Qué? Pero...
+
+1132
+01:20:02,090 --> 01:20:04,340
+¡Entonces autorizaré el fuego!
+
+1133
+01:20:04,430 --> 01:20:06,010
+¿Lo entiende, Capitán?
+
+1134
+01:20:05,490 --> 01:20:11,140
+"Yoshitsune" - Puente
+
+1135
+01:20:06,010 --> 01:20:06,800
+¡Sí, señor!
+
+1136
+01:20:06,930 --> 01:20:09,720
+¡Aprendí a fallar todos los tiros del vicealmirante Todaka!
+
+1137
+01:20:10,060 --> 01:20:11,600
+¡Empieza a disparar!
+
+1138
+01:20:21,530 --> 01:20:23,400
+Je... Qué farsa.
+
+1139
+01:20:24,360 --> 01:20:28,450
+Parece que Orb ha ignorado nuestras advertencias.
+
+1140
+01:20:28,530 --> 01:20:32,950
+¿De qué está hablando? Todavía deberíamos tener algo de tiempo antes de responder.
+
+1141
+01:20:33,160 --> 01:20:36,670
+Nuestro parlamento aún está considerando
+las peticiones de su nación.
+
+1142
+01:20:36,960 --> 01:20:41,210
+Tus trucos mezquinos son transparentes. Podemos ver exactamente lo que el Milenio está haciendo, también.
+
+1143
+01:20:42,210 --> 01:20:45,130
+Réquiem será disparado contra su nación en diez minutos.
+
+1144
+01:20:45,420 --> 01:20:49,100
+¡Un momento! ¡Alguien secuestró
+¡el Milenio!
+
+1145
+01:20:49,220 --> 01:20:50,430
+Acabamos de informar también a las PLANTAS...
+
+1146
+01:20:50,430 --> 01:20:53,720
+Te dije que dispararíamos si había un movimiento minúsculo.
+
+1147
+01:20:53,850 --> 01:20:56,520
+¡Esto es un malentendido!
+No tenemos nada que ver con esto...
+
+1148
+01:20:56,980 --> 01:21:00,570
+Era una nación que tenía que ser derribada tarde o temprano.
+
+1149
+01:21:01,710 --> 01:21:04,650
+Emiratos Árabes Unidos Capital - Olofat
+
+1150
+01:21:01,730 --> 01:21:06,900
+¡Deprisa, evacuen a todos los ciudadanos!
+¡Fuerzas Orb, apóyenlas con todo lo que tengan!
+
+1151
+01:21:07,030 --> 01:21:10,240
+Transferiremos las funciones del gobierno a la isla de Onogoro; las instalaciones de defensa aérea.
+
+1152
+01:21:07,130 --> 01:21:10,240
+Refugio subterráneo a gran escala para catástrofes "Amanoiwato"
+
+1153
+01:21:10,240 --> 01:21:11,580
+La hermana mayor Cagalli...
+
+1154
+01:21:11,660 --> 01:21:13,580
+¡Deprisa! ¡Sólo tenemos diez minutos!
+
+1155
+01:21:17,540 --> 01:21:19,500
+¡Motores a toda máquina! ¡Prepárense para el despegue!
+
+1156
+01:21:19,580 --> 01:21:21,590
+Propulsores principales, activados.
+
+1157
+01:21:23,550 --> 01:21:24,880
+Millennium, ¡despega!
+
+1158
+01:21:36,360 --> 01:21:38,980
+¡Capitán! Oh, la Fundación es...
+
+1159
+01:21:39,060 --> 01:21:41,310
+¡Réquiem, prepárense para disparar!
+
+1160
+01:21:41,690 --> 01:21:43,980
+¡El objetivo es Olofat, capital de Orb!
+
+1161
+01:21:44,280 --> 01:21:50,030
+Todos los civiles, por favor sigan las indicaciones
+y evacuen inmediatamente. Todos los civiles...
+
+1162
+01:21:50,620 --> 01:21:52,700
+El resto depende de ti, Toyah.
+
+1163
+01:21:52,830 --> 01:21:55,290
+Hermana mayor Cagalli,
+por favor, ten cuidado.
+
+1164
+01:21:55,410 --> 01:21:56,660
+Por favor, por aquí.
+
+1165
+01:21:56,890 --> 01:21:58,540
+Embarque confirmado de Lord Mashima.
+
+1166
+01:21:58,540 --> 01:21:59,750
+¡Representante Athha!
+
+1167
+01:22:00,040 --> 01:22:02,420
+El Strike Rouge y el Cavalier Aifrid-Two están listos.
+
+1168
+01:22:02,540 --> 01:22:04,090
+Por favor, date prisa.
+
+1169
+01:22:04,210 --> 01:22:05,340
+Entendido.
+
+1170
+01:22:08,130 --> 01:22:10,180
+No pudimos engañarlos después de todo, ¿eh?
+
+1171
+01:22:10,300 --> 01:22:14,810
+Para empezar, iban a derribar Orb. ¡Todo lo que necesitaban era una excusa!
+
+1172
+01:22:18,410 --> 01:22:21,350
+Residencia oficial del Líder - Hangar subterráneo
+
+1173
+01:22:21,690 --> 01:22:24,920
+Padre, ¡protege a nuestro pueblo!
+
+1174
+01:22:25,550 --> 01:22:26,390
+¡Kira!
+
+1175
+01:22:28,400 --> 01:22:29,900
+Adiós, Orb.
+
+1176
+01:22:30,150 --> 01:22:32,280
+Fundación, ¿me copia?
+
+1177
+01:22:32,370 --> 01:22:34,870
+Esta es Kira Yamato del Milenio.
+
+1178
+01:22:34,990 --> 01:22:37,330
+Recepción de una emisión en el
+canal internacional de rescate.
+
+1179
+01:22:37,700 --> 01:22:38,750
+¡¿Qué?!
+
+1180
+01:22:38,830 --> 01:22:42,210
+Qué pena, ¿eh? Sigo vivo.
+
+1181
+01:22:42,500 --> 01:22:46,210
+Incluso sacrificó su propia
+gente de tu nación para matarme.
+
+1182
+01:22:46,340 --> 01:22:47,710
+¡¿Qué significa esto, Shura?!
+
+1183
+01:22:47,840 --> 01:22:49,920
+¡Imposible! En las condiciones en que estaba...
+
+1184
+01:22:50,010 --> 01:22:53,340
+Ustedes no son personas
+que guían a la humanidad.
+
+1185
+01:22:53,430 --> 01:22:55,010
+¡No haces más que masacrar!
+
+1186
+01:22:55,100 --> 01:23:02,960
+Conocemos la verdad. Tenemos las pruebas.
+¡Le diremos al mundo entero sobre ti!
+
+1187
+01:23:03,230 --> 01:23:07,980
+¡Habéis sido derrotados! ¡Acuerdos o lo que sea, nos aseguraremos de aplastar los planes de los asesinos en masa!
+
+1188
+01:23:08,110 --> 01:23:09,820
+¡¿Le dejo hablar y oigo esto?!
+
+1189
+01:23:09,940 --> 01:23:10,780
+Madre.
+
+1190
+01:23:10,900 --> 01:23:12,860
+¡Mata a ese fracasado!
+
+1191
+01:23:12,990 --> 01:23:17,220
+¡Réquiem, tu objetivo es el Milenio! ¡Fuego!
+
+1192
+01:23:17,410 --> 01:23:18,880
+¡Te lo ordeno!
+
+1193
+01:23:19,080 --> 01:23:21,040
+Reacción de alta energía en
+la cara oculta de la Luna.
+
+1194
+01:23:21,160 --> 01:23:23,370
+¡Activar Tannhäuser!
+¡Frenado de emergencia!
+
+1195
+01:23:41,600 --> 01:23:42,850
+¡Fuego!
+
+1196
+01:23:49,440 --> 01:23:52,030
+¡Perdí de vista a Millennium! ¡Es el efecto del pulso electromagnético!
+
+1197
+01:23:52,110 --> 01:23:53,240
+¡Maldita sea!
+
+1198
+01:23:54,700 --> 01:24:00,950
+Este es un aviso a todas las fuerzas. A partir de este momento, ¡utilizaremos la fuerza para proteger nuestra patria!
+
+1199
+01:23:55,890 --> 01:24:00,890
+Unidad de Mando y Control Integrado de Información Táctica y Estratégica "Cavalier Aifrid-Two"
+
+1200
+01:24:01,040 --> 01:24:02,910
+¡Anunciando un comando de defensa nacional!
+
+1201
+01:24:03,540 --> 01:24:07,670
+Establecer un vínculo táctico con las naciones del Consejo de la Brújula, el Milenio y el Eterno.
+
+1202
+01:24:07,840 --> 01:24:12,170
+Todas las fuerzas continúan la orientación de evacuación, anteponiendo la seguridad de los civiles.
+
+1203
+01:24:12,360 --> 01:24:17,090
+Unidad de Apoyo de Asalto Táctico de Hipervelocidad "METEOR" - Unidades 07 y 08
+
+1204
+01:24:17,930 --> 01:24:23,640
+Aunque se han reconvertido a la energía nuclear, me sorprende que hayan conservado estas antiguas máquinas.
+
+1205
+01:24:23,730 --> 01:24:27,860
+Sin embargo, me gusta bastante. Y los sistemas de control ZAKU son fáciles de usar.
+
+1206
+01:24:28,190 --> 01:24:30,400
+Yzak Jule, en Duelo, ¡despegando!
+
+1207
+01:24:30,730 --> 01:24:33,070
+Dearka Elthman, en Buster, ¡despegando!
+
+1208
+01:24:37,110 --> 01:24:39,660
+Bueno, Sra. Murrue, ya me voy.
+
+1209
+01:24:39,780 --> 01:24:42,290
+Sí. Por favor, asegúrese de llamar a la Srta. Lacus.
+
+1210
+01:24:42,410 --> 01:24:43,160
+Sí.
+
+1211
+01:24:44,790 --> 01:24:45,620
+Shinn.
+
+1212
+01:24:47,290 --> 01:24:49,000
+Te confío el Milenio.
+
+1213
+01:24:49,540 --> 01:24:50,380
+¿Cómo?
+
+1214
+01:24:52,090 --> 01:24:52,840
+¡Sí, señor!
+
+1215
+01:24:53,300 --> 01:24:54,880
+Bien por ti, muchacho.
+
+1216
+01:24:55,300 --> 01:24:57,430
+Realmente eres tan simple...
+
+1217
+01:24:58,550 --> 01:24:59,720
+¿Ha sido un poco extraño?
+
+1218
+01:25:01,060 --> 01:25:02,720
+Creo que estuvo bastante bien...
+
+1219
+01:25:08,730 --> 01:25:09,810
+Por qué...
+
+1220
+01:25:09,940 --> 01:25:10,820
+¿Sí?
+
+1221
+01:25:10,900 --> 01:25:14,940
+Princesa, ¿por qué no
+aceptas tu propio destino?
+
+1222
+01:25:16,110 --> 01:25:21,660
+Se nos dio poder. Llegamos a la vida con lo que teníamos que hacer ya determinado.
+
+1223
+01:25:21,990 --> 01:25:28,370
+¿No es nuestra felicidad seguir el ejemplo y vivir como los demás nos necesitan?
+
+1224
+01:25:28,580 --> 01:25:33,710
+Creo que toda vida tiene derecho a elegir su propio camino para vivir.
+
+1225
+01:25:33,880 --> 01:25:36,420
+No es un destino que haya deseado.
+
+1226
+01:25:36,630 --> 01:25:38,880
+Para que esta guerra continúe para siempre,
+
+1227
+01:25:39,010 --> 01:25:42,120
+para que todos sean atormentados,
+para que todos vacilen y agonicen...
+
+1228
+01:25:42,370 --> 01:25:44,160
+¿Es eso lo que deseas?
+
+1229
+01:25:45,220 --> 01:25:49,060
+Princesa, no entiendes
+lo afortunada que eres.
+
+1230
+01:25:49,810 --> 01:25:55,360
+Puedes gobernar el mundo entero... ¿Por qué no aceptas a Orfeo?
+
+1231
+01:25:55,690 --> 01:25:57,530
+¿Te conformarías con eso?
+
+1232
+01:26:01,160 --> 01:26:02,830
+¿Ya te has enfriado?
+
+1233
+01:26:03,030 --> 01:26:08,330
+¿Por qué no reconoces tu
+deber ya, y tomas mi mano?
+
+1234
+01:26:08,750 --> 01:26:11,380
+No importa cuántas veces preguntes, la respuesta será la misma.
+
+1235
+01:26:11,500 --> 01:26:14,130
+Tú no eres la persona de la que estoy enamorado.
+
+1236
+01:26:15,460 --> 01:26:16,920
+¡Kira Yamato está muerta!
+
+1237
+01:26:17,010 --> 01:26:18,880
+No, no está muerto.
+
+1238
+01:26:19,220 --> 01:26:21,260
+¿Por qué no aceptas la verdad?
+
+1239
+01:26:21,340 --> 01:26:23,300
+Porque creo en él...
+
+1240
+01:26:27,100 --> 01:26:29,520
+¡¿Por qué?! ¿Por qué alguien como él?
+
+1241
+01:26:29,640 --> 01:26:31,730
+¿Por qué un fracaso que no pudo
+¡convertirse con éxito en un Accord?!
+
+1242
+01:26:31,810 --> 01:26:34,520
+Porque es a él a quien decidí amar.
+
+1243
+01:26:34,610 --> 01:26:39,400
+No pudo darte nada de lo que deseabas. ¡Ni siquiera un mundo en paz!
+
+1244
+01:26:39,530 --> 01:26:42,320
+¡¿Estás diciendo que alguien así está cualificado para estar a tu lado?!
+
+1245
+01:26:42,410 --> 01:26:46,740
+El amor no se trata de calificaciones.
+¿No puedes entender ni siquiera eso?
+
+1246
+01:26:52,250 --> 01:26:57,250
+Aunque subyugues a la gente por la fuerza, nunca podrás subyugar sus corazones.
+
+1247
+01:26:57,380 --> 01:27:02,260
+No importa lo que me hagas, no puedes borrar a Kira de mi mente.
+
+1248
+01:27:03,390 --> 01:27:07,970
+¿Por qué...? Deberías haber
+¡nacido para gobernar el mundo conmigo!
+
+1249
+01:27:08,100 --> 01:27:11,850
+¡¿Entonces por qué no me aceptas?!
+¡¿Aceptas mi amor?!
+
+1250
+01:27:11,940 --> 01:27:15,980
+El "Lacus Clyne" que amas no soy yo.
+
+1251
+01:27:23,070 --> 01:27:27,950
+Me dirigiré a la Luna. Dejaré la defensa de este lugar a ti y a Shura.
+
+1252
+01:27:28,290 --> 01:27:29,200
+Sí...
+
+1253
+01:27:32,080 --> 01:27:34,040
+El primer ministro está en el puente.
+
+1254
+01:27:34,330 --> 01:27:37,710
+¿Algún movimiento del Millennium y las otras flotas enemigas?
+
+1255
+01:27:37,730 --> 01:27:40,920
+Acorazado de Crucero Interplanetario clase Vanaheimr "Gullveig" - Puente de mando
+
+1256
+01:27:37,960 --> 01:27:42,300
+La flota lunar de Orb y las fuerzas terrestres restantes se dirigen a Requiem.
+
+1257
+01:27:42,420 --> 01:27:45,930
+Esperamos que se enfrenten a la flota ZAFT desplegada en el frente.
+
+1258
+01:27:46,220 --> 01:27:48,970
+El Milenio está tomando un rumbo directo para nosotros.
+
+1259
+01:27:49,100 --> 01:27:51,310
+Tiempo estimado hasta la interceptación: cuatro minutos.
+
+1260
+01:27:51,600 --> 01:27:56,400
+Todas las flotas a Formación Ala Crónica. Invertir motores. Igualar velocidades relativas.
+
+1261
+01:27:56,520 --> 01:28:00,070
+¡Apunten al cañón de positrones de doce cañones para proyectar el rumbo enemigo!
+
+1262
+01:28:00,190 --> 01:28:02,820
+Blinden el puente.
+Puestos de combate de nivel uno.
+
+1263
+01:28:02,900 --> 01:28:07,320
+No podemos usar nuestro cañón de positrones en esta formación.
+
+1264
+01:28:07,740 --> 01:28:12,160
+No pasa nada. Tenemos una nueva arma. ¡Desplieguen la armadura cristalina a prueba de calor y golpes!
+
+1265
+01:28:18,540 --> 01:28:20,420
+Seguiremos con la táctica de Badgiruel.
+
+1266
+01:28:20,840 --> 01:28:22,840
+Entrada de cronometraje de misiles completa.
+
+1267
+01:28:24,340 --> 01:28:26,300
+Disparen cargas de profundidad antihaz.
+
+1268
+01:28:27,510 --> 01:28:32,470
+Activar Tristans y CIWS. Cargar lanzamisiles con Niedhardts y Dispars.
+
+1269
+01:28:32,600 --> 01:28:34,770
+Romperemos el centro
+¡a la máxima velocidad de combate!
+
+1270
+01:28:35,230 --> 01:28:36,560
+¡Feuer!
+
+1271
+01:28:43,900 --> 01:28:45,400
+¡¿Ni siquiera va a evadir?!
+
+1272
+01:28:45,700 --> 01:28:47,530
+¡Disparos, CIWS,!
+
+1273
+01:28:47,610 --> 01:28:49,120
+¡Empieza el fuego!
+
+1274
+01:28:51,580 --> 01:28:53,750
+- ¿Podemos soportar esto...?
+- ¡Claro que podemos!
+
+1275
+01:29:01,300 --> 01:29:03,170
+¡No está mal, rebeldes!
+
+1276
+01:29:03,590 --> 01:29:07,180
+Dispersa misiles guiados antibuque a hipervelocidad a lo largo del rumbo proyectado del enemigo.
+
+1277
+01:29:07,300 --> 01:29:10,300
+¡Todas las naves, cambien de rumbo! ¡Persigan al enemigo a máxima velocidad!
+
+1278
+01:29:11,470 --> 01:29:16,520
+Misiles de hipervelocidad acercándose.
+Nos persiguen. La flota enemiga está dando la vuelta.
+
+1279
+01:29:17,440 --> 01:29:24,030
+¡Disparen! Gira la nave 180 grados. ¡Deriva a babor, iguala la velocidad relativa!
+
+1280
+01:29:24,190 --> 01:29:25,780
+¡Lanzad todos los trajes móviles!
+
+1281
+01:29:37,290 --> 01:29:40,290
+Conectando catapulta. Todos los sistemas, en línea.
+
+1282
+01:29:40,420 --> 01:29:43,880
+Condensadores superconductores
+1 a 10 están en el punto crítico.
+
+1283
+01:29:44,000 --> 01:29:45,920
+Sistema de guía todo normal.
+
+1284
+01:29:46,170 --> 01:29:49,550
+El rumbo está claro.
+Destino, estás listo para el lanzamiento.
+
+1285
+01:29:49,640 --> 01:29:52,260
+Shinn Asuka. Destiny, ¡saliendo!
+
+1286
+01:29:53,310 --> 01:29:55,140
+Impulse, ¡listo para despegar!
+
+1287
+01:29:55,220 --> 01:29:58,770
+Lunamaria Hawke. ¡Impulse, vamos!
+
+1288
+01:29:59,230 --> 01:30:01,150
+GELGOOG, ¡listo para el lanzamiento!
+
+1289
+01:30:01,230 --> 01:30:03,690
+Hilda Haken. ¡GELGOOG, nos vamos!
+
+1290
+01:30:05,150 --> 01:30:08,740
+Me dirijo al puente de batalla.
+¡Por favor, ocúpate del resto!
+
+1291
+01:30:09,320 --> 01:30:10,490
+Buena caza.
+
+1292
+01:30:10,610 --> 01:30:13,120
+Puente principal, cambio a modo de combate.
+
+1293
+01:30:13,530 --> 01:30:17,120
+Sistemas de guiado en línea.
+¡Lanzando todas las Siluetas!
+
+1294
+01:30:33,180 --> 01:30:35,760
+La nave enemiga ha lanzado
+trajes móviles. ¡Tres máquinas!
+
+1295
+01:30:35,850 --> 01:30:37,600
+Interceptar... No, espera.
+
+1296
+01:30:38,680 --> 01:30:40,270
+¿Dónde está Kira Yamato?
+
+1297
+01:30:42,230 --> 01:30:45,940
+Se acerca un traje móvil.
+Sólo uno. ¡Es la Libertad!
+
+1298
+01:30:46,980 --> 01:30:48,400
+¿Cómo nos encontró aquí?
+
+1299
+01:30:49,110 --> 01:30:55,200
+Viniendo aquí solo a rescatar a la princesa...
+¿No es un cuento lacrimógeno, Shura?
+
+1300
+01:30:55,280 --> 01:30:59,620
+Entonces es una tontería contrarrestarlo
+con un grupo. Me voy.
+
+1301
+01:30:59,710 --> 01:31:03,920
+Aplastarás por completo sus insensatas esperanzas.
+
+1302
+01:31:04,000 --> 01:31:05,000
+Como quieras.
+
+1303
+01:31:07,210 --> 01:31:08,340
+Lacus...
+
+1304
+01:31:08,510 --> 01:31:09,340
+¡¿Kira?!
+
+1305
+01:31:10,090 --> 01:31:12,720
+¿Qué es esta conexión incómoda que estoy sintiendo...?
+
+1306
+01:31:13,090 --> 01:31:16,140
+Pero pensar que
+imprudentemente dividir sus fuerzas ...
+
+1307
+01:31:16,680 --> 01:31:19,810
+Lanza las fuerzas del traje móvil.
+Aniquilar al enemigo.
+
+1308
+01:31:21,310 --> 01:31:24,730
+¿El Destino? Tienen que estar de broma.
+
+1309
+01:31:24,860 --> 01:31:27,190
+¿Tal vez valga la pena matar?
+
+1310
+01:31:27,270 --> 01:31:30,320
+Es perfecto para entrenar a las tropas.
+
+1311
+01:31:36,870 --> 01:31:39,160
+¡No me subestimes!
+
+1312
+01:31:42,120 --> 01:31:43,830
+¡Yo también puedo hacerlo!
+
+1313
+01:32:12,740 --> 01:32:14,360
+¡Esta vez, no escaparás de la muerte!
+
+1314
+01:32:20,260 --> 01:32:23,200
+Fundación Base Satélite - Muelle Buque de Guerra
+
+1315
+01:32:28,790 --> 01:32:31,550
+¡Sonidos de explosión detectados
+¡dentro de la línea defensiva...!
+
+1316
+01:32:31,550 --> 01:32:33,840
+- ¡Cierren los mamparos de emergencia!
+- Yo me encargo.
+
+1317
+01:32:49,270 --> 01:32:50,650
+Deprisa, deprisa, deprisa...
+
+1318
+01:32:51,280 --> 01:32:53,190
+¡Todos los mamparos, cierren a la fuerza!
+
+1319
+01:33:00,580 --> 01:33:02,950
+No entiendo... ¿Por qué...?
+
+1320
+01:33:04,960 --> 01:33:07,790
+- ¡No aceptaré eso!
+- ¡Allá vamos!
+
+1321
+01:33:07,870 --> 01:33:09,130
+¡Capitán Kisaka!
+
+1322
+01:33:09,250 --> 01:33:10,170
+¡Allá vamos!
+
+1323
+01:33:10,790 --> 01:33:13,130
+- ¡Haro, Haro!
+- ¡Nos vemos!
+
+1324
+01:33:13,210 --> 01:33:15,170
+¡No puede ser!
+
+1325
+01:33:16,130 --> 01:33:17,720
+¡Una forma perfecta!
+
+1326
+01:33:19,640 --> 01:33:22,730
+¡No es bueno! ¡Se apoderaron de los controles! ¡Sistema fuera de servicio!
+
+1327
+01:33:20,530 --> 01:33:23,530
+Comando de reinicio denegado.
+Los valores Hash están cambiando dinámicamente.
+
+1328
+01:33:23,310 --> 01:33:26,060
+¡¿Qué estás haciendo?! ¡Llama a Shura!
+
+1329
+01:33:26,440 --> 01:33:27,640
+Comunicaciones caídas...
+
+1330
+01:33:38,860 --> 01:33:40,820
+Shura, los enemigos se han infiltrado.
+
+1331
+01:33:41,950 --> 01:33:42,910
+Birdy.
+
+1332
+01:33:52,130 --> 01:33:52,960
+Tú...
+
+1333
+01:33:55,670 --> 01:33:57,260
+debe ser Athrun Zala.
+
+1334
+01:33:57,420 --> 01:34:00,140
+Creía que podías leer la mente.
+
+1335
+01:34:00,510 --> 01:34:01,970
+No sirves para nada.
+
+1336
+01:34:02,680 --> 01:34:03,510
+¡Te mataré!
+
+1337
+01:34:07,480 --> 01:34:12,900
+〔♪Mika Nakashima BOUKYOU〕
+
+1338
+01:34:13,110 --> 01:34:15,150
+No podemos entregarte a ellos.
+
+1339
+01:34:16,110 --> 01:34:17,860
+Así que Kira está aquí.
+
+1340
+01:34:18,650 --> 01:34:20,490
+¿Por qué estás contento?
+
+1341
+01:34:21,240 --> 01:34:24,200
+La batalla se inclinará a su
+favor contigo alrededor...
+
+1342
+01:34:24,450 --> 01:34:27,080
+Es por eso que se ponen
+en peligro para secuestrarte.
+
+1343
+01:34:27,160 --> 01:34:28,830
+Eso es todo, ¿no?
+
+1344
+01:34:28,960 --> 01:34:30,290
+¿Es realmente así?
+
+1345
+01:34:30,540 --> 01:34:35,460
+Orphee también. Es porque eres superior. Por eso te ama.
+
+1346
+01:34:35,550 --> 01:34:37,530
+Es lo mismo para todos, ¿no?
+
+1347
+01:34:37,650 --> 01:34:40,590
+Quieres algo superior...
+Los quieres a tu lado...
+
+1348
+01:34:40,720 --> 01:34:45,010
+Porque tienes valor.
+Los necesitas y los amas.
+
+1349
+01:34:45,140 --> 01:34:47,270
+Pero, ¿es eso realmente amor?
+
+1350
+01:34:49,480 --> 01:34:50,390
+¡Lacus!
+
+1351
+01:34:50,480 --> 01:34:51,310
+¡Kira!
+
+1352
+01:34:53,560 --> 01:34:54,560
+¡No te acerques!
+
+1353
+01:34:55,150 --> 01:34:58,610
+¡Si te mueves un centímetro, le saco los ojos!
+
+1354
+01:34:58,940 --> 01:35:02,700
+O podría cortarle la garganta...
+Si ella ya no es capaz de cantar,
+
+1355
+01:35:03,030 --> 01:35:05,080
+¿aún puedes decir que la amas?
+
+1356
+01:35:05,160 --> 01:35:10,960
+Sí. Incluso si esos ojos no pueden ver...
+Incluso si pierde la voz... ¡Lacus es Lacus!
+
+1357
+01:35:11,080 --> 01:35:13,130
+¡Y me encanta todo de ella!
+
+1358
+01:35:13,540 --> 01:35:15,540
+Kira...
+
+1359
+01:35:16,090 --> 01:35:21,510
+No amas a las personas porque las necesites. Las necesitas porque las amas.
+
+1360
+01:35:22,470 --> 01:35:23,390
+¡Azul!
+
+1361
+01:35:40,030 --> 01:35:40,940
+¡Kira!
+
+1362
+01:35:41,400 --> 01:35:42,240
+¡Lacus!
+
+1363
+01:35:43,280 --> 01:35:44,700
+¡Eso fue tan imprudente!
+
+1364
+01:35:44,820 --> 01:35:47,620
+Yo también te quiero...
+
+1365
+01:35:52,080 --> 01:35:53,420
+Lo siento.
+
+1366
+01:35:53,870 --> 01:35:54,790
+¡Adelante!
+
+1367
+01:36:18,570 --> 01:36:21,400
+Cuida de Lacus por mí.
+Me dirijo a Requiem.
+
+1368
+01:36:21,490 --> 01:36:23,820
+Son fuertes. Ten cuidado.
+
+1369
+01:36:23,900 --> 01:36:27,950
+Esta vez no perderé... porque no estoy solo.
+
+1370
+01:36:28,200 --> 01:36:30,790
+Kira... por favor, ten cuidado.
+
+1371
+01:36:30,870 --> 01:36:31,700
+¡Sí!
+
+1372
+01:36:38,460 --> 01:36:41,920
+El anillo de desviación 11 ha completado
+reubicación en el primer punto.
+
+1373
+01:36:42,050 --> 01:36:44,720
+¡Réquiem de Fuego! ¡Quema Orbe!
+
+1374
+01:36:44,800 --> 01:36:48,720
+¡Sí, señor! ¡Disparando Requiem!
+¡Objetivo Olofat, capital de Orb!
+
+1375
+01:36:48,850 --> 01:36:52,560
+Toma esta venganza por lo que
+¡que has hecho, Kira Yamato!
+
+1376
+01:36:49,400 --> 01:36:52,560
+Todos los campos de desviación mantienen niveles aceptables.
+
+1377
+01:36:52,640 --> 01:36:59,440
+Réquiem disparando en diez segundos. Nueve... ocho... siete... seis... cinco...
+
+1378
+01:36:52,640 --> 01:36:55,040
+Los verniers de ajuste geomagnético siguen activos.
+
+1379
+01:37:05,900 --> 01:37:09,160
+Corrección de errores en el eje vertical. Tensión de emisión en niveles críticos
+
+1380
+01:37:09,240 --> 01:37:12,080
+Traje móvil presente cerca del cañón de disparo de Requiem.
+
+1381
+01:37:12,160 --> 01:37:12,910
+¡¿Qué?!
+
+1382
+01:37:14,910 --> 01:37:16,000
+¡Adelante!
+
+1383
+01:37:39,230 --> 01:37:40,230
+¡Mu!
+
+1384
+01:37:41,440 --> 01:37:46,030
+Oh hombre... Es un trabajo duro
+hacer posible lo imposible.
+
+1385
+01:37:46,110 --> 01:37:49,150
+- ¡Lo lograste, Capitán! - ¡Hurra!
+- ¡Muy bien! ¡Estoy tan contento! - ¡Guau! - ¡Genial!
+
+1386
+01:37:50,700 --> 01:37:52,950
+¡Primer punto de relevo eliminado por un ataque!
+
+1387
+01:37:53,080 --> 01:37:55,370
+¡Nave equipada con anillo de deflexión incapaz de navegar!
+
+1388
+01:37:55,500 --> 01:37:58,920
+¡Casco del Requiem dañado!
+¡Sistema de convergencia de rayos dañado!
+
+1389
+01:37:59,040 --> 01:38:02,750
+Fuentes de calor detectadas acercándose a Requiem.
+Ocho máquinas.
+
+1390
+01:38:00,960 --> 01:38:02,750
+Recupérate de inmediato.
+
+1391
+01:38:03,000 --> 01:38:05,090
+¡Maldita seas... vieja raza humana!
+
+1392
+01:38:05,920 --> 01:38:11,870
+Terminando el camuflaje. ¡Nuestro objetivo es la captura de Requiem, o su completa aniquilación!
+
+1393
+01:38:06,820 --> 01:38:08,540
+Orbe Primera Flota Espacial Buque Insignia "Kusanagi"
+
+1394
+01:38:08,530 --> 01:38:11,960
+Kusanagi - Puente
+
+1395
+01:38:12,220 --> 01:38:14,140
+Todas las máquinas son libres de usar todas las armas.
+
+1396
+01:38:14,430 --> 01:38:17,770
+No perdones a aquellos que apuntaron
+¡una espada de muerte contra Orb!
+
+1397
+01:38:25,940 --> 01:38:28,530
+Fuerzas de trajes móviles retirándose del eje de tiro.
+
+1398
+01:38:28,610 --> 01:38:31,320
+Lohengrins, ¡fuego!
+
+1399
+01:38:33,930 --> 01:38:36,100
+Fuerzas de la Alianza Terrestre Base Dédalo
+
+1400
+01:38:36,950 --> 01:38:38,500
+Cañones guiados separados.
+
+1401
+01:38:38,710 --> 01:38:42,000
+¡Tristanes 1 y 2! ¡Kurwenals!
+
+1402
+01:38:42,420 --> 01:38:45,840
+¡Apunten a los buques de guerra enemigos! ¡Fuego!
+
+1403
+01:39:00,600 --> 01:39:02,270
+Vienen los Caballeros Negros.
+
+1404
+01:39:02,690 --> 01:39:05,230
+Los rayos no funcionan.
+Luna, apóyame.
+
+1405
+01:39:14,410 --> 01:39:17,660
+¡Yo también tengo espadas antibuque!
+¡Yo también puedo hacerlo!
+
+1406
+01:39:26,800 --> 01:39:31,630
+¡Realmente eres un idiota que no aprende!
+¡Ustedes no pueden ganar contra nosotros!
+
+1407
+01:39:31,760 --> 01:39:33,190
+¡Te derribaremos de nuevo!
+
+1408
+01:39:43,350 --> 01:39:45,060
+¡No dejaré que te acerques al Milenio!
+
+1409
+01:39:47,650 --> 01:39:48,900
+Ese traje móvil...
+
+1410
+01:39:51,400 --> 01:39:52,780
+¿Agnes? ¿Por qué?
+
+1411
+01:39:52,900 --> 01:39:54,780
+El Impulso... ¡Lunamaria!
+
+1412
+01:39:55,240 --> 01:39:57,080
+¡Agnes! ¡Estabas viva!
+
+1413
+01:39:57,530 --> 01:40:00,580
+Shura era el único
+¡que entendió mi valor!
+
+1414
+01:40:06,250 --> 01:40:08,710
+¡Sólo te están utilizando! ¡¿No lo entiendes?!
+
+1415
+01:40:08,960 --> 01:40:13,010
+Tú también eres Coordinador, ¿verdad?
+
+1416
+01:40:13,130 --> 01:40:16,090
+¿Por qué te pones de su lado? ¿Te has vuelto loco gracias a ese chico idiota?
+
+1417
+01:40:16,180 --> 01:40:18,760
+¿Eh? ¡Shinn no tiene nada que ver con esto!
+
+1418
+01:40:18,890 --> 01:40:21,520
+¿Qué hay de ti? Sólo porque el comandante te ignoraba...
+
+1419
+01:40:21,600 --> 01:40:23,640
+¡Cállate!
+
+1420
+01:40:35,570 --> 01:40:36,910
+¡¿Qué le pasa a este tío?!
+
+1421
+01:40:36,990 --> 01:40:39,780
+¡La última vez perdí porque estaba en la Justicia!
+
+1422
+01:40:39,910 --> 01:40:42,620
+Si estoy en el Destino,
+gente como tú no puede...
+
+1423
+01:40:53,630 --> 01:40:54,720
+¡¿No puedo leer sus pensamientos?!
+
+1424
+01:40:54,880 --> 01:40:56,590
+¡¿Este tipo no piensa en nada?!
+
+1425
+01:41:01,100 --> 01:41:04,730
+¡No dejen pasar ni un barco! ¡Al final, esto es sólo una turba de Naturales!
+
+1426
+01:41:05,190 --> 01:41:07,350
+¡Hamilton y Schecter han caído!
+
+1427
+01:41:07,440 --> 01:41:08,980
+¡Trajes móviles enemigos acercándose!
+
+1428
+01:41:15,200 --> 01:41:17,530
+¡Comandante Jagannath!
+¡Vienen de las PLANTAS!
+
+1429
+01:41:19,240 --> 01:41:23,500
+¡El presidente pide a todas las fuerzas que se retiren y repriman el golpe!
+
+1430
+01:41:23,580 --> 01:41:24,700
+¡¿Qué?!
+
+1431
+01:41:26,410 --> 01:41:30,000
+506 ro CP. El objetivo se ha rendido y desarmado.
+
+1432
+01:41:30,130 --> 01:41:33,420
+CP, copiado. Continúen alerta por IEDs.
+
+1433
+01:41:33,550 --> 01:41:34,590
+505 a CP.
+
+1434
+01:41:34,230 --> 01:41:37,170
+PLANTA Edificio del Departamento de Defensa
+
+1435
+01:41:34,710 --> 01:41:39,680
+¡Continúa el ataque! ¡Si Réquiem derriba a Orb, los tiempos cambiarán!
+
+1436
+01:41:44,680 --> 01:41:46,080
+¡Control de daños!
+
+1437
+01:41:57,360 --> 01:41:59,260
+Soy el Comandante Yzak Jule de la División de Inteligencia de las Fuerzas ZAFT.
+
+1438
+01:41:59,260 --> 01:42:00,870
+Soy el Comandante Yzak Jule de la División de Inteligencia de las Fuerzas ZAFT.
+
+1439
+01:42:00,990 --> 01:42:02,910
+¡Hay órdenes retransmitidas desde el cuartel general militar!
+
+1440
+01:42:03,450 --> 01:42:07,560
+Todas las tropas de la ZAFT que sirven bajo el mando del Comandante Jagannath deben dejar de combatir inmediatamente,
+
+1441
+01:42:07,560 --> 01:42:09,000
+¡y volver a sus unidades de origen!
+
+1442
+01:42:18,550 --> 01:42:20,180
+¡Capitán Ramius!
+
+1443
+01:42:20,890 --> 01:42:24,350
+Millennium, soy yo.
+Por favor, prepárense inmediatamente para la emisión...
+
+1444
+01:42:26,140 --> 01:42:28,140
+¡Señorita Lacus! ¡Me alegro de que haya vuelto!
+
+1445
+01:42:30,850 --> 01:42:33,570
+¡Comandante Jagannath! ¿Quieres ser acusado de traición?
+
+1446
+01:42:33,940 --> 01:42:38,280
+¡Esto no es traición! ¡Somos los que verdaderamente cargamos con el futuro de las PLANTAS!
+
+1447
+01:42:38,400 --> 01:42:40,200
+Soy Lacus Clyne.
+
+1448
+01:42:41,200 --> 01:42:46,290
+Acabo de escapar del cautiverio de las Fundaciones para hablarles a todos ustedes.
+
+1449
+01:42:47,060 --> 01:42:51,980
+Millennium - Puente de navegación
+
+1450
+01:42:47,120 --> 01:42:51,980
+En primer lugar, no estoy en absoluto de acuerdo con las opiniones que defiende la Fundación.
+
+1451
+01:42:52,670 --> 01:42:58,510
+La sociedad justa e igualitaria que proponen es la gobernanza del Plan Destino.
+
+1452
+01:42:58,590 --> 01:43:03,680
+Como he dicho anteriormente,
+nunca aceptaré tal cosa.
+
+1453
+01:43:04,350 --> 01:43:10,440
+Fracasos, cambios, sueños... Un mundo donde ninguna de esas cosas está permitida.
+
+1454
+01:43:10,890 --> 01:43:13,610
+Una sociedad donde el valor de un ser humano
+se decide por la genética.
+
+1455
+01:43:13,810 --> 01:43:17,940
+Nunca confiaré mi valía a otra persona.
+
+1456
+01:43:18,400 --> 01:43:22,740
+Además, imponer esto a los demás mediante la violencia y el terror
+
+1457
+01:43:22,860 --> 01:43:25,450
+es algo que nunca debería permitirse.
+
+1458
+01:43:26,330 --> 01:43:31,250
+Todas las vidas tienen la libertad de elegir su propio destino.
+
+1459
+01:43:31,370 --> 01:43:34,580
+Yo también lucharé por una causa así.
+
+1460
+01:43:35,040 --> 01:43:40,590
+Nunca debes permitir que quien no te ama determine lo que vales.
+
+1461
+01:43:45,800 --> 01:43:47,300
+No irás más lejos.
+
+1462
+01:43:47,830 --> 01:43:51,250
+Lugar del accidente de la Fortaleza Móvil "Mesías
+
+1463
+01:43:51,270 --> 01:43:54,350
+Si no cumplimos con nuestros deberes
+¡nuestras vidas no tienen sentido!
+
+1464
+01:43:54,440 --> 01:43:58,820
+¡Flota enemiga acercándose a Requiem! ¡El M1A1 de Shura se ha enfrentado al X20A!
+
+1465
+01:43:59,190 --> 01:44:01,240
+¡La flota insignia se dirigirá hacia Requiem!
+
+1466
+01:44:01,540 --> 01:44:06,200
+¡Atrae al Millennium a la línea defensiva de la flota y aniquílala!
+
+1467
+01:44:06,320 --> 01:44:11,330
+Madre, te dejo el resto a ti.
+Shura y yo nos encargaremos de la Libertad.
+
+1468
+01:44:11,790 --> 01:44:13,500
+¡Vamos, Ingrid!
+
+1469
+01:44:13,750 --> 01:44:17,840
+Esta nave se abrirá paso a través de la flota enemiga y embestirá al buque insignia enemigo.
+
+1470
+01:44:17,840 --> 01:44:18,760
+¡Hora de un enfrentamiento!
+
+1471
+01:44:19,090 --> 01:44:20,090
+Capitán.
+
+1472
+01:44:21,010 --> 01:44:21,970
+Señorita Lacus...
+
+1473
+01:44:21,990 --> 01:44:28,240
+MM07 Z'Gok, todos los sistemas, listo.
+Todas las armas, listo. Estado, verde.
+
+1474
+01:44:22,720 --> 01:44:25,130
+Yo también saldré. Por favor, autorice.
+
+1475
+01:44:26,510 --> 01:44:28,600
+Tenemos que entregarle esto a Kira...
+
+1476
+01:44:28,850 --> 01:44:31,140
+Esto es algo que debo hacer.
+
+1477
+01:44:28,850 --> 01:44:32,180
+El X18P Cavalier ha alcanzado los valores nominales de potencia.
+
+1478
+01:44:31,810 --> 01:44:33,020
+Pero eso significa...
+
+1479
+01:44:32,550 --> 01:44:34,350
+Separación de la APU en diez segundos.
+
+1480
+01:44:33,140 --> 01:44:36,060
+Te lo ruego. ¡Por favor, déjame ir esta vez!
+
+1481
+01:44:34,860 --> 01:44:37,700
+FCS en línea. Enlaces de datos satisfactorios.
+
+1482
+01:44:36,310 --> 01:44:38,250
+Señora Presidenta, aquí Albert.
+
+1483
+01:44:37,700 --> 01:44:41,250
+IA de apoyo táctico, inicio de conversión neural.
+
+1484
+01:44:38,250 --> 01:44:42,780
+La máquina puede funcionar al 100% de su capacidad,
+pero el acoplamiento requerirá un ajuste manual.
+
+1485
+01:44:42,900 --> 01:44:44,590
+Te guiaré perfectamente, así que puedes estar tranquilo.
+
+1486
+01:44:44,590 --> 01:44:45,570
+Te guiaré perfectamente, así que puedes estar tranquilo.
+
+1487
+01:44:45,990 --> 01:44:48,780
+De acuerdo. Te autorizo a lanzar.
+
+1488
+01:44:48,910 --> 01:44:49,740
+Gracias.
+
+1489
+01:44:51,160 --> 01:44:52,160
+Sheesh...
+
+1490
+01:44:52,370 --> 01:44:57,170
+Esto es bueno. A veces es mucho más agotador cuando sólo estás mirando.
+
+1491
+01:44:58,630 --> 01:45:00,210
+Cavalier, despega.
+
+1492
+01:45:00,290 --> 01:45:03,010
+Athrun Zala, en el Z'Gok,
+¡saliendo!
+
+1493
+01:45:06,630 --> 01:45:08,220
+¡Defensor, lanza a voluntad!
+
+1494
+01:45:08,300 --> 01:45:10,680
+Lacus Clyne, saliendo.
+
+1495
+01:45:20,150 --> 01:45:22,860
+Tú también tienes que demostrar lo que vales.
+
+1496
+01:45:23,530 --> 01:45:25,190
+- Entendido.
+- Allá vamos.
+
+1497
+01:45:35,290 --> 01:45:38,580
+¡Ríndase, Comandante! El golpe en la patria también ha fracasado.
+
+1498
+01:45:38,670 --> 01:45:40,290
+¡No mates tropas sin una buena razón!
+
+1499
+01:45:40,710 --> 01:45:43,500
+¿Por qué te pones del lado
+¡la gente del viejo mundo?!
+
+1500
+01:45:43,630 --> 01:45:45,970
+Tal y como están las cosas ahora,
+¡nada cambiará!
+
+1501
+01:45:46,300 --> 01:45:50,640
+Un mundo en el que sólo unos pocos son ricos, en el que abundan la injusticia y la crueldad.
+
+1502
+01:45:50,930 --> 01:45:53,060
+¡Idiotas anacrónicos!
+
+1503
+01:46:02,150 --> 01:46:03,730
+Todo lo demás es inútil, Yzak.
+
+1504
+01:46:03,860 --> 01:46:06,820
+Si se le pudiera convencer, para empezar no estaría haciendo algo así.
+
+1505
+01:46:06,940 --> 01:46:07,780
+¡Maldita sea!
+
+1506
+01:46:11,780 --> 01:46:12,660
+¡Fuego!
+
+1507
+01:46:31,640 --> 01:46:33,720
+- ¡Qué patético!
+- ¿Qué cosa?
+
+1508
+01:46:35,430 --> 01:46:38,060
+¡Que nos desafiarías
+¡en un traje móvil anticuado!
+
+1509
+01:46:45,020 --> 01:46:48,610
+El rendimiento de un traje móvil no determina lo fuerte que eres.
+
+1510
+01:46:52,490 --> 01:46:56,080
+Correcto. Precisamente por eso nunca ganaréis, ¡porque sois inferiores a nosotros!
+
+1511
+01:47:04,290 --> 01:47:06,500
+¡Pero yo también tengo un arma!
+
+1512
+01:47:06,630 --> 01:47:07,800
+¿Y eso qué es?
+
+1513
+01:47:10,680 --> 01:47:11,930
+¡El amor de Lacus!
+
+1514
+01:47:16,310 --> 01:47:17,810
+¡Basta ya!
+
+1515
+01:47:20,560 --> 01:47:26,020
+¡Qué despreciable! ¡Para basura
+¡como tú pronunciar el nombre de Lacus!
+
+1516
+01:47:26,110 --> 01:47:28,860
+Ese pecado no se disipará
+¡aunque te mate un millón de veces!
+
+1517
+01:47:45,790 --> 01:47:46,440
+¡Shinn!
+
+1518
+01:47:48,380 --> 01:47:49,210
+¡Luna!
+
+1519
+01:48:01,980 --> 01:48:02,890
+¡Luna!
+
+1520
+01:48:03,020 --> 01:48:03,850
+¡Shinn!
+
+1521
+01:48:05,150 --> 01:48:06,980
+¡Disparando haz de deuteriones!
+
+1522
+01:48:13,200 --> 01:48:15,740
+¡Tan tenaz! ¡Liu! ¡Daniel!
+
+1523
+01:48:15,870 --> 01:48:18,780
+- Sí.
+
+1524
+01:48:27,080 --> 01:48:30,670
+Siempre ibas detrás de los novios
+novios de otras personas, ¿no?
+
+1525
+01:48:30,760 --> 01:48:36,720
+¿Qué hay de malo en eso? Cualquier hombre obviamente me amaría. ¡No te sientas tan celosa!
+
+1526
+01:48:42,270 --> 01:48:46,900
+¿Por qué te metes en mi camino? ¡No eres más que un fracasado que no puede hacer nada!
+
+1527
+01:48:50,610 --> 01:48:52,940
+¡Nunca deberías haber nacido!
+
+1528
+01:48:53,030 --> 01:48:55,400
+Sin embargo, usted vive una vida cómoda,
+¡e incluso eres amado!
+
+1529
+01:48:56,610 --> 01:48:58,870
+¡No estás cualificado para nada de eso!
+
+1530
+01:49:00,620 --> 01:49:03,370
+¡No necesitas cualificaciones para ser amado!
+
+1531
+01:49:04,250 --> 01:49:06,750
+¡Entonces dame ese amor tuyo!
+
+1532
+01:49:06,870 --> 01:49:09,270
+Debería haber sido mía
+para empezar, pero gracias a ti...
+
+1533
+01:49:09,270 --> 01:49:11,340
+Debería haber sido mía
+para empezar, pero gracias a ti...
+
+1534
+01:49:25,480 --> 01:49:27,230
+Este es el final, Libertad.
+
+1535
+01:49:31,320 --> 01:49:32,320
+¡Kira!
+
+1536
+01:49:36,990 --> 01:49:37,990
+¡Athrun!
+
+1537
+01:49:54,170 --> 01:49:55,010
+¡¿Qué?!
+
+1538
+01:49:55,800 --> 01:49:57,170
+¿Estás bien, Kira?
+
+1539
+01:49:57,300 --> 01:49:58,090
+¡Athrun!
+
+1540
+01:49:58,220 --> 01:49:58,970
+¡Kira!
+
+1541
+01:49:59,090 --> 01:49:59,840
+¡Lacus!
+
+1542
+01:50:01,550 --> 01:50:02,430
+¡Necesitamos atracar!
+
+1543
+01:50:04,520 --> 01:50:07,940
+¡Dad el golpe final!
+¡Pon toda nuestra potencia de fuego en la Libertad!
+
+1544
+01:50:11,440 --> 01:50:14,530
+Velocidad relativa, +1,2, eje
+corrección +3. Conectar.
+
+1545
+01:50:14,610 --> 01:50:15,900
+¡Comprométete!
+
+1546
+01:50:34,800 --> 01:50:35,630
+¡¿Qué?!
+
+1547
+01:50:53,230 --> 01:50:54,230
+Interesante.
+
+1548
+01:50:56,730 --> 01:50:58,820
+Lacus... ¿Por qué?
+
+1549
+01:50:58,900 --> 01:51:02,370
+Mi voluntad está siempre junto a ti.
+
+1550
+01:51:00,200 --> 01:51:07,940
+furetetemo tsumetai yubisaki
+
+1551
+01:51:00,200 --> 01:51:07,940
+Se tocan, aunque con dedos helados
+
+1552
+01:51:02,570 --> 01:51:05,580
+Espero estar
+contigo para siempre.
+
+1553
+01:51:05,870 --> 01:51:06,660
+Vámonos.
+
+1554
+01:51:06,740 --> 01:51:07,500
+¡Vale!
+
+1555
+01:51:09,270 --> 01:51:16,510
+kooritsuita tsuki ni terasarete
+
+1556
+01:51:09,270 --> 01:51:16,510
+Iluminado por la luna helada
+
+1557
+01:51:09,660 --> 01:51:12,040
+¡¿Me rechazas tan a fondo?!
+
+1558
+01:51:14,290 --> 01:51:18,340
+Si es así, perecerás junto
+¡con ese tonto amor tuyo!
+
+1559
+01:51:18,230 --> 01:51:22,140
+hibiwareta kokoro ga
+
+1560
+01:51:18,230 --> 01:51:22,140
+Mi corazón imperfecto aún abraza la noche,
+
+1561
+01:51:22,140 --> 01:51:26,020
+moetsukiru yoru wo dakukedo
+
+1562
+01:51:22,140 --> 01:51:26,020
+aunque se queme
+
+1563
+01:51:25,970 --> 01:51:27,310
+Me llevaré esto.
+
+1564
+01:51:26,950 --> 01:51:31,730
+isshun no kanata de kirameita omoi ga
+
+1565
+01:51:26,950 --> 01:51:31,730
+Esa sensación que brilló en la distancia durante una fracción de segundo...
+
+1566
+01:51:31,730 --> 01:51:40,530
+ai nara maboroshi ni shitemisete
+
+1567
+01:51:31,730 --> 01:51:40,530
+Si es amor, intentaré esa visión
+
+1568
+01:51:40,530 --> 01:51:45,280
+hanatsu hikari sora ni ochiru
+
+1569
+01:51:40,530 --> 01:51:45,280
+La luz se libera y cae por el cielo,
+
+1570
+01:51:45,280 --> 01:51:49,960
+nozomu dake no netsu wo sasagete
+
+1571
+01:51:45,280 --> 01:51:49,960
+sacrificando su calor sólo por la esperanza
+
+1572
+01:51:48,240 --> 01:51:49,830
+¡¿Qué es esa arma?!
+
+1573
+01:51:49,910 --> 01:51:51,460
+Usaré el Disruptor.
+
+1574
+01:51:49,960 --> 01:51:54,340
+shini iku hoshi no unda honoo ga
+
+1575
+01:51:49,960 --> 01:51:54,340
+Las llamas que han aparecido en las estrellas moribundas
+
+1576
+01:51:51,660 --> 01:51:54,670
+Comodoro Kira Yamato
+solicitando el uso del Disruptor.
+
+1577
+01:51:54,340 --> 01:52:01,630
+saigo no yume ni yakarete iruyo
+
+1578
+01:51:54,340 --> 01:52:01,630
+Arde con los sueños de la próxima generación
+
+1579
+01:51:54,880 --> 01:51:58,500
+El Presidente Lacus Clyne
+¡autoriza el uso del Disruptor!
+
+1580
+01:51:58,590 --> 01:52:01,170
+¡Arrancando Disruptor!
+Salida al 80%
+
+1581
+01:52:01,260 --> 01:52:05,390
+El enemigo está en las sombras del Mesías. Por favor, une tu conciencia a la mía.
+
+1582
+01:52:08,070 --> 01:52:15,040
+furi tsumoru tsumi wa yasashisa ni
+
+1583
+01:52:08,070 --> 01:52:15,040
+Si el pecado que cae y todo lo cubre se convierte en bondad
+
+1584
+01:52:16,730 --> 01:52:21,740
+Las reparaciones del Requiem están completas. Anillo de desviación dirigiéndose al primer punto de relevo.
+
+1585
+01:52:17,000 --> 01:52:23,960
+toge wa hohoe ni kaete yukeru nara
+
+1586
+01:52:17,000 --> 01:52:23,960
+Y si una espina pudiera convertirse en sonrisa
+
+1587
+01:52:21,820 --> 01:52:26,450
+¡Dispara a Orb en cuanto estés listo!
+¡Junto con la flota enemiga!
+
+1588
+01:52:26,010 --> 01:52:29,500
+chiru magiwa no hana no
+
+1589
+01:52:26,010 --> 01:52:29,500
+Se parecía a los gritos inauditos
+
+1590
+01:52:27,410 --> 01:52:29,870
+¡Hora de un ataque sincro! ¡Allá vamos!
+
+1591
+01:52:29,800 --> 01:52:34,420
+todoka nai sakebi ni mo nita
+
+1592
+01:52:29,800 --> 01:52:34,420
+De las flores a punto de perder sus pétalos
+
+1593
+01:52:29,990 --> 01:52:30,950
+- Entendido
+- ¡Roger!
+
+1594
+01:52:31,040 --> 01:52:32,500
+¡Cae en la oscuridad!
+
+1595
+01:52:35,130 --> 01:52:39,710
+inori no hakanasa ga motomeru setsuna saga
+
+1596
+01:52:35,130 --> 01:52:39,710
+La fugacidad del deseo, el dolor de la nostalgia
+
+1597
+01:52:36,880 --> 01:52:39,340
+¡Protegeré a Shinn!
+
+1598
+01:52:39,710 --> 01:52:48,560
+futari no deatta toki wo yurasu
+
+1599
+01:52:39,710 --> 01:52:48,560
+Sacude la hora en que nos conocimos
+
+1600
+01:52:44,300 --> 01:52:45,720
+Su oscuridad es...
+
+1601
+01:52:45,930 --> 01:52:47,260
+¡demasiado profundo!
+
+1602
+01:52:48,560 --> 01:52:53,190
+nageki hikari wa nami ni nomare
+
+1603
+01:52:48,560 --> 01:52:53,190
+Tragado por una ola de dolor y luz
+
+1604
+01:52:53,140 --> 01:52:55,600
+¡¿Desapareció?! ¡No puede ser!
+
+1605
+01:52:53,190 --> 01:52:57,690
+itami no naka kimi wa mezamete
+
+1606
+01:52:53,190 --> 01:52:57,690
+En medio del dolor, despiertas
+
+1607
+01:52:57,100 --> 01:53:00,820
+Duplicados que están medio dormidos
+¡así no funcionará contra mí!
+
+1608
+01:52:57,690 --> 01:53:02,320
+kizutsuke nagara dekiru kizuna ga
+
+1609
+01:52:57,690 --> 01:53:02,320
+El vínculo que podría formarse haciéndose daño mutuamente
+
+1610
+01:53:02,320 --> 01:53:10,180
+kodoku wo ima egaki hajimeru
+
+1611
+01:53:02,320 --> 01:53:10,180
+Ahora empieza a pintar mi soledad
+
+1612
+01:53:02,860 --> 01:53:04,610
+No sé nada de esta arma.
+
+1613
+01:53:05,950 --> 01:53:09,330
+Así es como se lucha contra los duplicados.
+
+1614
+01:53:12,120 --> 01:53:12,850
+¿Cómo?
+
+1615
+01:53:15,840 --> 01:53:20,480
+sosogu inochi kizamu hana de
+
+1616
+01:53:15,840 --> 01:53:20,480
+La vida que se derrama tallada con plumas
+
+1617
+01:53:15,920 --> 01:53:18,330
+¡Esto es una venganza para mis chicos!
+
+1618
+01:53:20,480 --> 01:53:25,050
+kimiyo douka boku o tsutsunde
+
+1619
+01:53:20,480 --> 01:53:25,050
+Te lo ruego, por favor envuélveme en ellos
+
+1620
+01:53:21,710 --> 01:53:22,550
+¡Redel!
+
+1621
+01:53:23,660 --> 01:53:24,300
+¡No!
+
+1622
+01:53:25,050 --> 01:53:29,390
+hikari wa mata sora ni ochiru
+
+1623
+01:53:25,050 --> 01:53:29,390
+La luz vuelve a caer por el cielo,
+
+1624
+01:53:29,390 --> 01:53:34,230
+nozomu dake no netsu o sasagete
+
+1625
+01:53:29,390 --> 01:53:34,230
+sacrificando su calor por la esperanza
+
+1626
+01:53:34,230 --> 01:53:38,530
+kuzure ochiyuku ayamachi no hate
+
+1627
+01:53:34,230 --> 01:53:38,530
+Este error cede y llega a su fin,
+
+1628
+01:53:38,530 --> 01:53:46,370
+saigo no yume o mi tsuzuketeruyo
+
+1629
+01:53:38,530 --> 01:53:46,370
+y mi sueño final continúa
+
+1630
+01:53:42,690 --> 01:53:45,020
+Mis hijos...
+
+1631
+01:53:46,610 --> 01:53:49,490
+¡Quemaré tanto el Orbe como las PLANTAS!
+
+1632
+01:53:50,700 --> 01:53:54,830
+Todas y cada una de las veces. ¿Por qué
+¡las cosas siempre me salen mal?!
+
+1633
+01:53:55,620 --> 01:53:57,370
+¿Lo dices en serio?
+
+1634
+01:53:57,500 --> 01:54:01,040
+Estás saliendo con ese carlino al que ni siquiera quieres,
+
+1635
+01:54:01,170 --> 01:54:03,000
+y te encontraste
+en una situación bastante buena.
+
+1636
+01:54:04,760 --> 01:54:07,840
+¿Eh? ¡Lo amo! ¡¿Tienes algún problema?!
+
+1637
+01:54:08,130 --> 01:54:11,430
+¡No puede ser! ¡¿Amas a ese pequeño mono de montaña?!
+
+1638
+01:54:12,430 --> 01:54:15,640
+¡No es asunto tuyo! ¡¿Por qué lo aguantaría si no lo amara?!
+
+1639
+01:54:16,530 --> 01:54:19,190
+¡Soy digno de ser amado!
+
+1640
+01:54:19,270 --> 01:54:20,480
+¿Y qué?
+
+1641
+01:54:27,440 --> 01:54:29,820
+Yo... también lo amaba...
+
+1642
+01:54:30,570 --> 01:54:32,410
+Lo siento, Agnes...
+
+1643
+01:54:33,530 --> 01:54:35,910
+<i>¡Tannhäuser, fuego!</i>
+
+1644
+01:54:41,580 --> 01:54:43,420
+¡Ahora! ¡Ambos motores, a toda máquina!
+
+1645
+01:54:43,500 --> 01:54:46,090
+Alcance del cañón principal de la nave enemiga,
+¡Bravo marca 31 a 65!
+
+1646
+01:54:46,170 --> 01:54:48,050
+¡Apunten al buque insignia enemigo!
+
+1647
+01:54:48,170 --> 01:54:49,680
+¡Derríbenlo aunque tengamos que embestirlo!
+
+1648
+01:54:51,640 --> 01:54:56,350
+¡No dejaré que lo olvides! La sangre
+de los difuntos, ¡los rencores!
+
+1649
+01:54:56,770 --> 01:54:58,810
+No hay que olvidarlo.
+
+1650
+01:55:01,850 --> 01:55:02,940
+No lo hemos olvidado.
+
+1651
+01:55:16,370 --> 01:55:19,960
+Por eso tenemos que poner fin a cosas como ésta.
+
+1652
+01:55:26,250 --> 01:55:28,710
+Eres fuerte, Athrun Zala.
+
+1653
+01:55:31,340 --> 01:55:33,890
+¡Pero sigues sin ser rival para mí!
+
+1654
+01:55:34,010 --> 01:55:39,100
+Ganar es el deber que se me ha encomendado.
+Es la razón por la que existo.
+
+1655
+01:55:40,480 --> 01:55:43,810
+Es inútil. No puedes cerrar tus pensamientos...
+
+1656
+01:55:44,650 --> 01:55:46,480
+Cagalli...
+
+1657
+01:55:50,990 --> 01:55:57,030
+¡Maldito seas! ¡Estás en un campo de batalla sagrado! ¿Qué clase de fantasías indecentes estás...
+
+1658
+01:55:58,990 --> 01:55:59,830
+¡Lo veo!
+
+1659
+01:56:02,040 --> 01:56:02,870
+¡¿Qué?!
+
+1660
+01:56:06,290 --> 01:56:07,840
+¡Imposible! ¡¿Por qué?!
+
+1661
+01:56:08,170 --> 01:56:09,760
+Realmente no sirves para nada.
+
+1662
+01:56:16,550 --> 01:56:18,100
+¡¿Mando a distancia?!
+
+1663
+01:56:19,100 --> 01:56:20,970
+¿Fantasías indecentes?
+
+1664
+01:56:21,560 --> 01:56:22,640
+¡Athrun...!
+
+1665
+01:56:22,730 --> 01:56:24,350
+Pequeño asqueroso...
+
+1666
+01:56:28,570 --> 01:56:30,230
+Al fin y al cabo, soy superior.
+
+1667
+01:56:30,320 --> 01:56:33,860
+La fuerza no es sólo poder. ¡Es la voluntad de vivir!
+
+1668
+01:56:38,030 --> 01:56:39,660
+He... ¿perdido?
+
+1669
+01:56:47,090 --> 01:56:48,500
+Orphee, Shura es...
+
+1670
+01:56:48,630 --> 01:56:49,610
+Shura...
+
+1671
+01:56:49,920 --> 01:56:52,210
+¡Malditos... todos los insectos!
+
+1672
+01:56:52,300 --> 01:56:55,430
+Orphee, Ingrid. Detengamos todo esto.
+
+1673
+01:56:55,880 --> 01:56:59,430
+¡Elegiste a ese hombre sólo porque es inferior a ti!
+
+1674
+01:56:59,720 --> 01:57:03,560
+¡¿Es tan reconfortante estar rodeado y adorado por tus inferiores?!
+
+1675
+01:57:04,600 --> 01:57:06,480
+¡Qué mujer tan egocéntrica y fría!
+
+1676
+01:57:06,560 --> 01:57:10,900
+¿No te importa que estos tontos sigan luchando hasta extinguirse?
+
+1677
+01:57:21,290 --> 01:57:23,540
+- ¡Shinn!
+- ¡Destruiré a Réquiem!
+
+1678
+01:57:23,830 --> 01:57:25,460
+- ¡Chico!
+- ¡Viejo!
+
+1679
+01:57:25,580 --> 01:57:28,330
+¡No me llames viejo!
+¡Y llévate tu equipo!
+
+1680
+01:57:28,460 --> 01:57:29,250
+¡Vale!
+
+1681
+01:57:29,380 --> 01:57:31,300
+Lunamaria, usa esto.
+
+1682
+01:57:34,470 --> 01:57:35,510
+¡Vamos, Luna!
+
+1683
+01:57:37,010 --> 01:57:37,930
+¡Cuando quieras!
+
+1684
+01:57:41,600 --> 01:57:42,970
+¡El Milenio se acerca!
+
+1685
+01:57:43,060 --> 01:57:46,980
+¡Oh, sólo derríbalo!
+¡¿Requiem aún no está listo?!
+
+1686
+01:57:47,100 --> 01:57:48,690
+300 segundos para disparar.
+
+1687
+01:57:50,310 --> 01:57:51,400
+¡Nos apresuramos a entrar!
+
+1688
+01:57:51,520 --> 01:57:53,780
+¡Preparen el arco para embestir a "Goten"!
+
+1689
+01:57:53,860 --> 01:57:56,240
+¡Todos los cañones, carguen munición de corto alcance!
+
+1690
+01:57:58,950 --> 01:58:00,950
+¡Todos, prepárense para el impacto!
+
+1691
+01:58:10,380 --> 01:58:13,550
+No hay superior ni inferior cuando se trata de vidas.
+
+1692
+01:58:13,670 --> 01:58:16,510
+Todo el mundo es valioso para alguien.
+
+1693
+01:58:17,510 --> 01:58:19,550
+Entonces, ¿por qué no soy amado?
+
+1694
+01:58:19,840 --> 01:58:23,470
+No, seguro que alguien mira hacia ti.
+
+1695
+01:58:23,810 --> 01:58:27,000
+No tiene por qué ser ahora.
+Podría ser alguien en el futuro.
+
+1696
+01:58:27,410 --> 01:58:30,000
+O alguien tan cerca de ti que no te diste cuenta.
+
+1697
+01:58:35,230 --> 01:58:38,740
+¡No me importa el futuro!
+Te quiero... ¡ahora mismo!
+
+1698
+01:58:39,610 --> 01:58:42,160
+Nacimos por
+la insensatez de los humanos.
+
+1699
+01:58:42,370 --> 01:58:46,290
+Siguen hablando de paz e igualdad, ¡pero exigen que los demás cambien por ellos!
+
+1700
+01:58:46,450 --> 01:58:48,660
+Nunca quieren cambiarse a sí mismos.
+
+1701
+01:58:49,160 --> 01:58:50,420
+¡Eso no es verdad!
+
+1702
+01:58:51,080 --> 01:58:53,460
+Entonces, ¿por qué nunca
+en ningún momento?
+
+1703
+01:58:53,960 --> 01:58:57,300
+Nunca olvidan el odio,
+e incluso al borde de la extinción,
+
+1704
+01:58:57,420 --> 01:59:01,390
+¡están obsesionados por el interés propio inmediato o por los prejuicios y se arrastran unos a otros!
+
+1705
+01:59:01,470 --> 01:59:03,390
+¡Son todos tontos!
+
+1706
+01:59:03,850 --> 01:59:04,810
+¡Orphee!
+
+1707
+01:59:05,350 --> 01:59:07,600
+Necesitan a alguien que les guíe.
+
+1708
+01:59:07,680 --> 01:59:10,690
+¡Poner fin a esta historia de división y derramamiento de sangre!
+
+1709
+01:59:10,810 --> 01:59:12,860
+Ese es el sentido de nuestro nacimiento.
+
+1710
+01:59:12,940 --> 01:59:15,820
+El ser humano no nace de la necesidad.
+
+1711
+01:59:17,530 --> 01:59:19,030
+Nacen del amor.
+
+1712
+01:59:21,280 --> 01:59:23,740
+Elegiré mi futuro con mis propias manos.
+
+1713
+01:59:44,720 --> 01:59:45,850
+¡Fuego!
+
+1714
+01:59:54,690 --> 01:59:58,690
+Imposible... Tengo un deber...
+
+1715
+01:59:59,230 --> 02:00:01,950
+Es suficiente, Orphee...
+
+1716
+02:00:02,490 --> 02:00:03,780
+¿Ingrid...?
+
+1717
+02:00:04,110 --> 02:00:06,160
+Porque sé...
+
+1718
+02:00:14,180 --> 02:00:19,230
+Saigo ni utauyo...
+Cantaré una última canción...
+
+1719
+02:00:25,160 --> 02:00:32,660
+Kono akai zanzou wa sarigiwa no romantikusu
+Esta roja imagen posterior es el romance de la partida
+
+1720
+02:00:32,660 --> 02:00:44,750
+Hon o kasanete futari no saisei no kiroku ga owaru
+El libro que registra repetidamente nuestro renacimiento ha llegado por fin a su fin
+
+1721
+02:00:41,690 --> 02:00:44,530
+Lo contrario del amor no es el odio.
+
+1722
+02:00:45,030 --> 02:00:47,410
+Lo contrario del amor es la indiferencia.
+
+1723
+02:00:48,660 --> 02:00:52,120
+Estás ahí dentro de mí.
+
+1724
+02:00:50,260 --> 02:00:57,610
+Mezameru to soko wa hisou no ue ni
+Cuando me desperté, había una fina capa de hielo
+
+1725
+02:00:52,790 --> 02:00:56,460
+¿Estoy ahí dentro de ti?
+
+1726
+02:00:57,610 --> 02:01:04,780
+Hadashi de tatte ite anata no te sagashita
+Y yo estaba descalzo sobre ella, buscando tu mano.
+
+1727
+02:00:57,750 --> 02:01:02,210
+La alegría de tu existencia dentro de mí,
+
+1728
+02:01:02,630 --> 02:01:06,760
+la fuerza de mi existencia dentro de ti.
+
+1729
+02:01:04,780 --> 02:01:15,460
+Motomerareru mama ano isu ni suwari tsudzuketa no wa
+Me pidieron que siguiera sentado en esa silla,
+
+1730
+02:01:08,260 --> 02:01:11,560
+No puedo decir si es brillante u oscuro,
+
+1731
+02:01:12,560 --> 02:01:14,980
+porque el futuro no se puede ver en absoluto.
+
+1732
+02:01:15,460 --> 02:01:20,860
+Tourubeki yakusoku datta
+era una promesa que debía cumplir
+
+1733
+02:01:15,480 --> 02:01:22,820
+Pero si tienen manos para cogerse, si tienen corazones para apoyarse,
+
+1734
+02:01:20,860 --> 02:01:28,520
+Asai kokyuu no naka de sarigiwa no romantikusu
+En el breve intervalo del romántico momento de tu partida
+
+1735
+02:01:23,490 --> 02:01:26,150
+la pareja ciega podrá seguir adelante.
+
+1736
+02:01:27,700 --> 02:01:36,620
+Por el bien de las manos que nos unen, aprendamos unos de otros para fortalecer esas manos.
+
+1737
+02:01:28,520 --> 02:01:35,560
+Watashi ga bodaiju no suigen da to shitemo
+Aunque sea la fuente del tilo
+
+1738
+02:01:35,560 --> 02:01:43,030
+Kimi wa mou dareka no tame ni utawanakute ii to
+Ya no tienes que cantar para nadie
+
+1739
+02:01:38,670 --> 02:01:47,050
+Hablaré de las multitudes dentro de mi corazón... de todas las cosas insignificantes.
+
+1740
+02:01:43,030 --> 02:01:57,580
+Shirisugita hana wa utsukushii kono kotoba dake eranda
+Las flores que conocí tan bien eligieron sólo esas hermosas palabras para mí
+
+1741
+02:01:47,930 --> 02:01:52,220
+Por eso quiero que tú también hables conmigo.
+
+1742
+02:01:52,930 --> 02:01:59,650
+De las multitudes de cosas insignificantes
+que residen dentro de tu corazón...
+
+1743
+02:02:11,370 --> 02:02:22,160
+Sabiteiku sutoorii uta ezu ni kooto no naka ni kakushiteta
+
+1744
+02:02:11,370 --> 02:02:22,160
+Una historia oxidada que no me atrevía a cantar así que me escondí detrás de mi abrigo
+
+1745
+02:02:22,160 --> 02:02:33,240
+Sore to hikikae ni nando mo jibun o tebanashiteitta
+
+1746
+02:02:22,160 --> 02:02:33,240
+Aun así, a cambio, me dejé llevar muchas veces
+
+1747
+02:02:33,240 --> 02:02:42,230
+Dakedo jinsei ni wa "soredemo" ga tsuitekuru
+
+1748
+02:02:33,240 --> 02:02:42,230
+Sin embargo, en la vida siempre hay un "y sin embargo" que le sigue
+
+1749
+02:02:42,230 --> 02:02:49,810
+Anata e kokuhaku shimasu yuubae no romantikusu
+
+1750
+02:02:42,230 --> 02:02:49,810
+Te confieso en el romántico resplandor de un atardecer
+
+1751
+02:02:49,810 --> 02:02:56,870
+Rousoku o mannaka katari tsukushita netsu to
+
+1752
+02:02:49,810 --> 02:02:56,870
+Hablamos juntos bajo el calor de una vela en medio
+
+1753
+02:02:56,870 --> 02:03:04,270
+Ano sekai ni senaka mukete negau saigo no rasuto songu
+
+1754
+02:02:56,870 --> 02:03:04,270
+Esta última canción es mi deseo para mi carga en ese mundo
+
+1755
+02:03:04,270 --> 02:03:15,970
+Kono modokashisa to korekara futari de ikiru
+
+1756
+02:03:04,270 --> 02:03:15,970
+Viviremos con esta frustración a partir de ahora
+
+1757
+02:03:19,580 --> 02:03:29,380
+Hon no sumi hashirigaki sareta mune no uchi wa mada
+
+1758
+02:03:19,580 --> 02:03:29,380
+En la esquina del libro, hay un garabato de mi corazón que necesita ser hecho,
+
+1759
+02:03:29,380 --> 02:03:39,930
+Iriguchi ni sae tatetenai to omou kara
+
+1760
+02:03:29,380 --> 02:03:39,930
+aún no he puesto el pie en la puerta
+
+1761
+02:03:39,930 --> 02:03:47,780
+Watashi wa kokuhaku shimasu sarigiwa no romantikusu
+
+1762
+02:03:39,930 --> 02:03:47,780
+Confieso en el momento romántico de tu partida
+
+1763
+02:03:47,780 --> 02:03:54,780
+Anata no shimei wa ai kara michibikareru
+
+1764
+02:03:47,780 --> 02:03:54,780
+Tu misión fue guiada por el amor
+
+1765
+02:03:54,780 --> 02:04:02,000
+Tobu tori ga hanashi ni oritekuru kata ni nareru
+
+1766
+02:03:54,780 --> 02:04:02,000
+De los hombros bajaban a hablar los pájaros voladores
+
+1767
+02:04:02,000 --> 02:04:15,020
+Awai yasuragi to korekara wa futari de ikiru
+
+1768
+02:04:02,000 --> 02:04:15,020
+Los dos viviremos con fugaz tranquilidad a partir de ahora
+
+1769
+01:48:15,870 --> 01:48:18,780
+- Este es el final, lacayo.
+- Este es el final, lacayo.
+- Este es el final, lacayo.
