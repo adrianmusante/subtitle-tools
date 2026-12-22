@@ -2,6 +2,8 @@ package translate
 
 import (
 	"strings"
+
+	"github.com/adrianmusante/subtitle-tools/internal/lang"
 )
 
 const (
@@ -13,65 +15,35 @@ const (
 	LanguageSpanishNeutral = "Spanish (Neutral)"
 )
 
-// keys are normalized to lowercase for case-insensitive matching
-var languageLabels = map[string]string{
-	"en":    LanguageEnglish,
-	"en-us": LanguageEnglishUS,
-	"en-gb": LanguageEnglishUK,
-	"es":    LanguageSpanishNeutral,
-	"spa":   LanguageSpanishNeutral,
-	"es-es": LanguageSpanishSpain,
-	"ea":    LanguageSpanishLatin,
-	"spl":   LanguageSpanishLatin,
+const LanguageSeparator = lang.Separator
 
-	// If a specific region isn't recognized, but the language is, we can still apply a more general label.
-	"en-*": LanguageEnglish,
-	"es-*": LanguageSpanishLatin,
+// languageLabels maps canonical lowercase BCP-47 tags to human-friendly prompt labels.
+var languageLabels = map[string]string{
+	"en":     LanguageEnglish,
+	"en-us":  LanguageEnglishUS,
+	"en-gb":  LanguageEnglishUK,
+	"es":     LanguageSpanishNeutral,
+	"es-es":  LanguageSpanishSpain,
+	"es-419": LanguageSpanishLatin,
 }
 
-const LanguageSeparator = "-"
-
-// normalizeTargetLanguage takes user input (often BCP-47-ish tags like "es", "es-MX",
-// "es_419", or patterns like "es-*"), normalizes it, and returns:
-// - tag: normalized tag/pattern for traceability
-// - label: a human-friendly variant that is better suited for prompts
-//
-// This is intentionally conservative: it only maps a small set of common values
-// and otherwise falls back to the normalized input.
+// normalizeTargetLanguage canonicalizes user input (BCP-47 tags, ISO 639-2 codes,
+// subtitle aliases like "spl"/"ea", or wildcards like "es-*") and returns:
+//   - tag: canonical language tag for traceability
+//   - label: human-friendly variant for translation prompts, falling back to tag
 func normalizeTargetLanguage(input string) (tag string, label string) {
-	tag = strings.TrimSpace(input)
-	tag = strings.ReplaceAll(tag, "_", LanguageSeparator)
-	for strings.Contains(tag, "--") {
-		tag = strings.ReplaceAll(tag, "--", LanguageSeparator)
-	}
+	tag = lang.Canonicalize(input)
 	if tag == "" {
 		return "", ""
 	}
 
-	// Normalize to canonical-ish casing for language/region tags.
-	parts := strings.Split(tag, LanguageSeparator)
-	if len(parts) >= 1 {
-		parts[0] = strings.ToLower(parts[0])
-	}
-	wildcardLang := ""
-	if len(parts) >= 2 {
-		// Region is usually 2 letters or 3 digits.
-		if len(parts[1]) == 2 {
-			parts[1] = strings.ToUpper(parts[1])
-		} else if len(parts[1]) == 3 {
-			parts[1] = strings.ToLower(parts[1])
-		}
-		wildcardLang = parts[0] + LanguageSeparator + "*" // e.g. "es-AR" would match "es-*"
-	}
-	tag = strings.Join(parts, LanguageSeparator)
 	lower := strings.ToLower(tag)
-
 	if label, ok := languageLabels[lower]; ok {
 		return tag, label
 	}
 
-	if wildcardLang != "" {
-		if label, ok := languageLabels[wildcardLang]; ok {
+	if primary := lang.PrimarySubtag(lower); primary != lower {
+		if label, ok := languageLabels[primary]; ok {
 			return tag, label
 		}
 	}

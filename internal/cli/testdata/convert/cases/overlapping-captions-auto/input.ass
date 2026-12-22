@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize
+Style: Subtitle,Arial,60
+Style: Subtitle-Alt,Arial,60
+Style: Caption,Arial,70
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.22,0:00:10.39,Caption,,0,0,0,,{\fnCentSchbook BT\fs102\an8}2029 CE
+Dialogue: 0,0:00:14.22,0:00:17.49,Subtitle,,0,0,0,,I miss my mom and dad!
+Dialogue: 0,0:00:46.59,0:00:51.17,Caption,,0,0,0,,{\fnCentSchbook BT\fs102\an8}2038 CE
+Dialogue: 0,0:00:47.00,0:00:50.00,Subtitle,,0,0,0,,Our next story pertains to AI technology.
+Dialogue: 0,0:01:19.68,0:01:22.30,Subtitle-Alt,,0,0,0,,What are your thoughts?
+Dialogue: 0,0:01:20.00,0:01:21.50,Subtitle,,0,0,0,,{\pos(384,86)}Newspaper Headline

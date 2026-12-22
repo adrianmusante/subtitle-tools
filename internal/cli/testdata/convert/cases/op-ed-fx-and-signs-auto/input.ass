@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize
+Style: Main,Cabin,75
+Style: Sign,Arial,50
+Style: Shadow-OP-JP,Bogart,80
+Style: Shadow-OP-ENG,Bogart,80
+Style: INS07-ENG,Arial,55
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 10,0:00:10.00,0:00:12.00,Main,,0,0,0,,Ignored line{ED: drop}
+Dialogue: 10,0:00:41.79,0:00:43.02,Main,,0,0,0,,Shadow...
+Dialogue: 0,0:00:43.02,0:00:43.02,Sign,,0,0,0,OP,{chptr}
+Dialogue: 0,0:00:48.82,0:00:50.97,Shadow-OP-JP,,0,0,0,fx,{\an5\pos(824,65)\t(130,130,\alpha&HFF&)}that
+Dialogue: 0,0:00:48.82,0:00:50.97,Shadow-OP-ENG,,0,0,0,fx,{\an5\pos(824,1015)\t(-50,-50,\alpha&HFF&)}That
+Dialogue: 0,0:00:48.82,0:00:50.97,Shadow-OP-ENG,,0,0,0,fx,{\an5\pos(923,1015)\t(620,620,\alpha&HFF&)}is
+Dialogue: 0,0:02:13.01,0:02:18.05,Sign,,0,0,0,,{\fad(540,540)\pos(1805,841)\p1}m 0 0 l 100 0 100 100
+Dialogue: 0,0:02:13.01,0:02:18.05,Sign,,0,0,0,,{\fad(540,540)\fnAsul\pos(1805,841)}Something Precious
+Dialogue: 10,0:02:25.79,0:02:28.00,Main,,0,0,0,,This bank, as well?{This bank, too?}
+Dialogue: 10,0:02:28.00,0:02:33.10,Main,,0,0,0,,{\i1}He{\i0} is the one who put \Nthe counterfeit bills in circulation.{He's the one!}
+Dialogue: 0,0:02:34.00,0:02:37.00,INS07-ENG,,0,0,0,,Insert song lyric without fx

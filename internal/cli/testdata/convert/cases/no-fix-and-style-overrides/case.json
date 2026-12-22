@@ -1,0 +1,4 @@
+{
+  "args": ["--no-fix", "--include-style", "OP-Bonus", "--exclude-style", "Extra-Note", "-o", "{{output}}", "{{input}}"],
+  "expected_target": "output"
+}

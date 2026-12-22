@@ -11,8 +11,8 @@ PKG_MAIN      := $(PROJECT_DIR)/cmd/$(BINARY)
 BUILD_DIR     := $(PROJECT_DIR)/bin
 COVERAGE_OUT  ?= coverage.out
 INTERNAL_CLI_PATH := $(PROJECT_DIR)/internal/cli
-FIX_CASES_DIR := $(INTERNAL_CLI_PATH)/testdata/fix/cases
-LOCAL_DIR     := $(PROJECT_DIR)/_local
+CLI_TESTDATA_DIR  := $(INTERNAL_CLI_PATH)/testdata
+LOCAL_DIR         := $(PROJECT_DIR)/_local
 
 .PHONY: help
 help:
@@ -20,10 +20,10 @@ help:
 	@echo "  tidy                     - go mod tidy"
 	@echo "  fmt                      - go fmt ./..."
 	@echo "  test                     - run all unit tests (writes $(COVERAGE_OUT))"
-	@echo "  test-fix-regression       - run fix CLI regression fixtures"
-	@echo "  test-fix-cases            - list available fix CLI regression cases"
-	@echo "  test-fix-case             - run a single fix CLI case (CASE=... or fzf)"
-	@echo "  test-fix-update-expected  - regenerate fix CLI expected fixtures"
+	@echo "  test-cli-regression       - run CLI regression fixtures (optional CMD=fix|convert)"
+	@echo "  test-cli-cases            - list available CLI regression cases (optional CMD=...)"
+	@echo "  test-cli-case             - run a single CLI case (CASE=cmd/name, CMD=... CASE=..., or fzf)"
+	@echo "  test-cli-update-expected  - regenerate CLI expected fixtures (optional CMD=... or CASE=...)"
 	@echo "  build                    - build $(BINARY) into $(BUILD_DIR)/"
 	@echo "  build-windows            - build Windows amd64 .exe"
 	@echo "  build-windows-arm64      - build Windows arm64 .exe"
@@ -46,44 +46,98 @@ fmt:
 test:
 	$(GO) test -coverprofile=$(COVERAGE_OUT) ./...
 
-# Runs fix CLI regression fixtures without updating expected outputs.
-.PHONY: test-fix-regression
-test-fix-regression:
-	$(GO) test "$(INTERNAL_CLI_PATH)" -run TestFixCLI_RegressionCases
+# Runs CLI regression fixtures without updating expected outputs.
+# Usage: make test-cli-regression
+#        make test-cli-regression CMD=convert
+.PHONY: test-cli-regression
+test-cli-regression:
+	@CMD_NAME="$(CMD)"; \
+	if [ -n "$$CMD_NAME" ]; then \
+		$(GO) test "$(INTERNAL_CLI_PATH)" -run "^Test(?i:$$CMD_NAME)CLI_RegressionCases$$"; \
+	else \
+		$(GO) test "$(INTERNAL_CLI_PATH)" -run "^Test.*CLI_RegressionCases$$"; \
+	fi
 
-# Lists available fix CLI regression cases.
-.PHONY: test-fix-cases
-test-fix-cases:
-	@echo "Available fix CLI regression cases:"
-	@find "$(FIX_CASES_DIR)" -mindepth 1 -maxdepth 1 -type d -exec basename {} \; | sort
-
-# Runs a single fix CLI regression case.
-# Usage: make test-fix-case CASE=strip-hi-safe-inplace
-# If CASE is empty and fzf is installed, an interactive selector is shown.
-.PHONY: test-fix-case
-test-fix-case:
-	@CASE_NAME="$(CASE)"; \
-	if [ -z "$$CASE_NAME" ]; then \
-		if command -v fzf >/dev/null 2>&1; then \
-			CASE_NAME="$$(find "$(FIX_CASES_DIR)" -mindepth 1 -maxdepth 1 -type d -exec basename {} \; | sort | fzf --prompt='Fix case> ' --height=40% --reverse --border --exit-0)"; \
+# Lists available CLI regression cases as <cmd>/<case>.
+# Usage: make test-cli-cases
+#        make test-cli-cases CMD=fix
+.PHONY: test-cli-cases
+test-cli-cases:
+	@CMD_NAME="$(CMD)"; \
+	echo "Available CLI regression cases:"; \
+	for dir in "$(CLI_TESTDATA_DIR)"/*/cases/*; do \
+		[ -d "$$dir" ] || continue; \
+		case_name="$$(basename "$$dir")"; \
+		cmd_name="$$(basename "$$(dirname "$$(dirname "$$dir")")")"; \
+		if [ -n "$$CMD_NAME" ] && [ "$$cmd_name" != "$$CMD_NAME" ]; then \
+			continue; \
 		fi; \
+		echo "$$cmd_name/$$case_name"; \
+	done | sort
+
+# Runs a single CLI regression case.
+# Usage: make test-cli-case CASE=fix/strip-hi-safe-inplace
+#        make test-cli-case CMD=convert CASE=op-ed-fx-and-signs-auto
+# If CASE is empty and fzf is installed, an interactive selector is shown.
+.PHONY: test-cli-case
+test-cli-case:
+	@CMD_NAME="$(CMD)"; \
+	CASE_NAME="$(CASE)"; \
+	list_cases() { \
+		for dir in "$(CLI_TESTDATA_DIR)"/*/cases/*; do \
+			[ -d "$$dir" ] || continue; \
+			c="$$(basename "$$dir")"; \
+			m="$$(basename "$$(dirname "$$(dirname "$$dir")")")"; \
+			if [ -n "$$CMD_NAME" ] && [ "$$m" != "$$CMD_NAME" ]; then continue; fi; \
+			echo "$$m/$$c"; \
+		done | sort; \
+	}; \
+	if [ -z "$$CASE_NAME" ] && command -v fzf >/dev/null 2>&1; then \
+		CASE_NAME="$$(list_cases | fzf --prompt='CLI case> ' --height=40% --reverse --border --exit-0)"; \
 	fi; \
 	if [ -z "$$CASE_NAME" ]; then \
-		echo "CASE is required (e.g. CASE=strip-hi-safe-inplace)"; \
+		echo "CASE is required (e.g. CASE=fix/strip-hi-safe-inplace or CMD=convert CASE=op-ed-fx-and-signs-auto)"; \
 		echo ""; \
 		echo "Available cases:"; \
-		find "$(FIX_CASES_DIR)" -mindepth 1 -maxdepth 1 -type d -exec basename {} \; | sort; \
+		list_cases; \
 		echo ""; \
 		echo "Tip: install fzf or pass CASE explicitly."; \
 		exit 1; \
 	fi; \
-	echo "Running fix CLI regression case: $$CASE_NAME"; \
-	$(GO) test "$(INTERNAL_CLI_PATH)" -run "TestFixCLI_RegressionCases/$$CASE_NAME$$"
+	if [[ "$$CASE_NAME" == */* ]]; then \
+		CMD_NAME="$${CASE_NAME%%/*}"; \
+		CASE_NAME="$${CASE_NAME#*/}"; \
+	fi; \
+	if [ -z "$$CMD_NAME" ]; then \
+		echo "CMD is required when CASE does not include <cmd>/ prefix (e.g. CASE=fix/$$CASE_NAME)"; \
+		exit 1; \
+	fi; \
+	echo "Running CLI regression case: $$CMD_NAME/$$CASE_NAME"; \
+	$(GO) test "$(INTERNAL_CLI_PATH)" -run "^Test(?i:$$CMD_NAME)CLI_RegressionCases/$$CASE_NAME$$"
 
-# Regenerates expected outputs for fix CLI regression fixtures.
-.PHONY: test-fix-update-expected
-test-fix-update-expected:
-	UPDATE_FIX_GOLDEN=1 $(GO) test "$(INTERNAL_CLI_PATH)" -run TestFixCLI_RegressionCases
+# Regenerates expected outputs for CLI regression fixtures.
+# Usage: make test-cli-update-expected
+#        make test-cli-update-expected CMD=convert
+#        make test-cli-update-expected CASE=convert/op-ed-fx-and-signs-auto
+.PHONY: test-cli-update-expected
+test-cli-update-expected:
+	@CMD_NAME="$(CMD)"; \
+	CASE_NAME="$(CASE)"; \
+	if [[ "$$CASE_NAME" == */* ]]; then \
+		CMD_NAME="$${CASE_NAME%%/*}"; \
+		CASE_NAME="$${CASE_NAME#*/}"; \
+	fi; \
+	if [ -n "$$CASE_NAME" ] && [ -z "$$CMD_NAME" ]; then \
+		echo "CMD is required when CASE does not include <cmd>/ prefix (e.g. CASE=convert/$$CASE_NAME)"; \
+		exit 1; \
+	fi; \
+	if [ -n "$$CASE_NAME" ] && [ -n "$$CMD_NAME" ]; then \
+		UPDATE_CLI_GOLDEN=1 $(GO) test "$(INTERNAL_CLI_PATH)" -run "^Test(?i:$$CMD_NAME)CLI_RegressionCases/$$CASE_NAME$$"; \
+	elif [ -n "$$CMD_NAME" ]; then \
+		UPDATE_CLI_GOLDEN=1 $(GO) test "$(INTERNAL_CLI_PATH)" -run "^Test(?i:$$CMD_NAME)CLI_RegressionCases$$"; \
+	else \
+		UPDATE_CLI_GOLDEN=1 $(GO) test "$(INTERNAL_CLI_PATH)" -run "^Test.*CLI_RegressionCases$$"; \
+	fi
 
 .PHONY: build
 build:
