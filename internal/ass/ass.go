@@ -104,6 +104,12 @@ func (p *documentParser) processLine(line string, lineNum int) error {
 		p.parseStyleLine(trimmed)
 	case "events":
 		return p.parseEventSectionLine(trimmed, lineNum)
+	default:
+		// Recover events misplaced after a trailing section (such as
+		// [Aegisub Extradata]) when [Events] was already declared.
+		if p.hasEventsSection {
+			p.tryParseMisplacedEventLine(trimmed, lineNum)
+		}
 	}
 	return nil
 }
@@ -154,6 +160,18 @@ func (p *documentParser) parseEventSectionLine(trimmed string, lineNum int) erro
 	}
 	p.doc.Events = append(p.doc.Events, ev)
 	return nil
+}
+
+func (p *documentParser) tryParseMisplacedEventLine(trimmed string, lineNum int) {
+	kind, rest, ok := splitEventDirective(trimmed)
+	if !ok {
+		return
+	}
+	ev, err := parseEventLine(kind, rest, p.eventFormat, p.eventCols, lineNum)
+	if err != nil {
+		return
+	}
+	p.doc.Events = append(p.doc.Events, ev)
 }
 
 func splitEventDirective(trimmed string) (string, string, bool) {

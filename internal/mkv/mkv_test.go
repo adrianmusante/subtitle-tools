@@ -583,6 +583,58 @@ func TestFormatEdgeCases(t *testing.T) {
 		t.Errorf("expected [Events] added, err=%v out:\n%s", err, assNoEvents.String())
 	}
 
+	// ASS with trailing sections after [Events] (e.g. [Aegisub Extradata]) must
+	// place Dialogue lines inside [Events] before the trailing sections.
+	codecPrivateWithExtradata := strings.Join([]string{
+		"[Script Info]",
+		"ScriptType: v4.00+",
+		"",
+		"[Events]",
+		"Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
+		"Comment: 0,0:22:04.97,0:22:05.01,OP_eng,,0,0,0,,First frame of ED",
+		"",
+		"",
+		"[Aegisub Extradata]",
+		"Data: 2,a-mo,e{\"uuid\"#3A\"abc\"}",
+		"",
+		"[Fonts]",
+		"fontname: test.ttf",
+		"",
+	}, "\n")
+	var assExtradata bytes.Buffer
+	err = WriteTrackSubtitles(&assExtradata, &TrackSubtitles{
+		Track: Track{CodecID: CodecASS, CodecPrivate: []byte(codecPrivateWithExtradata)},
+		Cues: []SubtitleCue{
+			{Start: 6*time.Second + 240*time.Millisecond, End: 8*time.Second + 900*time.Millisecond, Data: []byte("1,20,Default,,0,0,0,,Hello"), Order: 1},
+		},
+	})
+	if err != nil {
+		t.Fatalf("WriteTrackSubtitles ASS with extradata failed: %v", err)
+	}
+	gotExtradata := assExtradata.String()
+	idxEvents := strings.Index(gotExtradata, "[Events]")
+	idxComment := strings.Index(gotExtradata, "Comment: 0,0:22:04.97")
+	idxDialogue := strings.Index(gotExtradata, "Dialogue: 20,0:00:06.24,0:00:08.90,Default,,0,0,0,,Hello")
+	idxExtra := strings.Index(gotExtradata, "[Aegisub Extradata]")
+	idxFonts := strings.Index(gotExtradata, "[Fonts]")
+	if idxEvents < 0 || idxComment <= idxEvents || idxDialogue <= idxComment || idxExtra <= idxDialogue || idxFonts <= idxExtra {
+		t.Errorf("unexpected section order for ASS with trailing extradata:\n%s", gotExtradata)
+	}
+
+	// ASS with [Events] missing Format line AND trailing [Aegisub Extradata].
+	var assNoFormatWithExtra bytes.Buffer
+	err = WriteTrackSubtitles(&assNoFormatWithExtra, &TrackSubtitles{
+		Track: Track{CodecID: CodecASS, CodecPrivate: []byte("[Script Info]\n[Events]\n\n[Aegisub Extradata]\nData: 1,k,v\n")},
+		Cues:  []SubtitleCue{{Start: time.Second, End: 2 * time.Second, Data: []byte("1,0,Main,,0,0,0,,Hi"), Order: 1}},
+	})
+	if err != nil {
+		t.Fatalf("WriteTrackSubtitles ASS missing Format with extradata failed: %v", err)
+	}
+	gotNoFmt := assNoFormatWithExtra.String()
+	if idxFmt, idxDlg, idxEx := strings.Index(gotNoFmt, "Format: Layer"), strings.Index(gotNoFmt, "Dialogue: 0,0:00:01.00"), strings.Index(gotNoFmt, "[Aegisub Extradata]"); idxFmt < 0 || idxDlg <= idxFmt || idxEx <= idxDlg {
+		t.Errorf("unexpected order when Format missing with trailing extradata:\n%s", gotNoFmt)
+	}
+
 	// WebVTT with empty CodecPrivate and no BlockAdditions.
 	var vttBuf bytes.Buffer
 	err = WriteTrackSubtitles(&vttBuf, &TrackSubtitles{

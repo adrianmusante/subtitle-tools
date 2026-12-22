@@ -71,7 +71,7 @@ type assDialogueRow struct {
 }
 
 func writeASS(w io.Writer, codecPrivate []byte, cues []SubtitleCue, isSSA bool) error {
-	header := ensureASSEventsHeader(codecPrivate, isSSA)
+	prefix, suffix := splitASSEventsHeader(codecPrivate, isSSA)
 
 	rows := make([]assDialogueRow, 0, len(cues))
 	for _, cue := range cues {
@@ -90,11 +90,16 @@ func writeASS(w io.Writer, codecPrivate []byte, cues []SubtitleCue, isSSA bool) 
 		return rows[i].arrivalOrder < rows[j].arrivalOrder
 	})
 
-	if _, err := io.WriteString(w, header+"\n"); err != nil {
+	if _, err := io.WriteString(w, prefix+"\n"); err != nil {
 		return err
 	}
 	for _, row := range rows {
 		if _, err := io.WriteString(w, row.line+"\n"); err != nil {
+			return err
+		}
+	}
+	if suffix != "" {
+		if _, err := io.WriteString(w, "\n"+suffix+"\n"); err != nil {
 			return err
 		}
 	}
@@ -135,7 +140,11 @@ func buildASSDialogueRow(raw string, cue SubtitleCue, isSSA bool) assDialogueRow
 	}
 }
 
-func ensureASSEventsHeader(codecPrivate []byte, isSSA bool) string {
+// splitASSEventsHeader prepares CodecPrivate for appending Dialogue lines.
+// Any sections that appear after [Events] (such as [Aegisub Extradata]) are
+// returned as suffix so they are written after the Dialogue lines instead of
+// closing [Events] prematurely.
+func splitASSEventsHeader(codecPrivate []byte, isSSA bool) (prefix, suffix string) {
 	formatLine := "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"
 	scriptType := "v4.00+"
 	if isSSA {
@@ -145,27 +154,45 @@ func ensureASSEventsHeader(codecPrivate []byte, isSSA bool) string {
 
 	header := strings.TrimRight(normalizeNewlines(trimTrailingNUL(string(codecPrivate))), "\n")
 	if header == "" {
-		return fmt.Sprintf("[Script Info]\nScriptType: %s\n\n[Events]\n%s", scriptType, formatLine)
+		return fmt.Sprintf("[Script Info]\nScriptType: %s\n\n[Events]\n%s", scriptType, formatLine), ""
 	}
 
-	hasEvents, hasEventsFormat := scanEventsSection(header)
-	if !hasEvents {
-		return header + "\n\n[Events]\n" + formatLine
+	lines := strings.Split(header, "\n")
+	eventsIdx, afterEventsIdx, hasEventsFormat := scanEventsSection(lines)
+	if eventsIdx == -1 {
+		return header + "\n\n[Events]\n" + formatLine, ""
 	}
+
+	prefixLines := lines
+	if afterEventsIdx != -1 {
+		prefixLines = trimTrailingBlankLines(lines[:afterEventsIdx])
+		suffix = strings.Trim(strings.Join(lines[afterEventsIdx:], "\n"), "\n")
+	}
+
+	prefix = strings.Join(prefixLines, "\n")
 	if !hasEventsFormat {
-		return header + "\n" + formatLine
+		prefix += "\n" + formatLine
 	}
-	return header
+	return prefix, suffix
 }
 
-func scanEventsSection(header string) (hasEvents bool, hasFormat bool) {
+func scanEventsSection(lines []string) (lastEventsIdx, afterEventsIdx int, hasFormat bool) {
+	lastEventsIdx = -1
+	afterEventsIdx = -1
 	inEvents := false
-	for _, line := range strings.Split(header, "\n") {
+	for i, line := range lines {
 		trimmed := strings.TrimSpace(line)
-		if strings.HasPrefix(trimmed, "[") && strings.HasSuffix(trimmed, "]") {
-			inEvents = strings.EqualFold(trimmed, "[Events]")
-			if inEvents {
-				hasEvents = true
+		if isASSSectionHeader(trimmed) {
+			if strings.EqualFold(trimmed, "[Events]") {
+				lastEventsIdx = i
+				afterEventsIdx = -1
+				hasFormat = false
+				inEvents = true
+			} else {
+				if inEvents {
+					afterEventsIdx = i
+				}
+				inEvents = false
 			}
 			continue
 		}
@@ -173,7 +200,19 @@ func scanEventsSection(header string) (hasEvents bool, hasFormat bool) {
 			hasFormat = true
 		}
 	}
-	return hasEvents, hasFormat
+	return lastEventsIdx, afterEventsIdx, hasFormat
+}
+
+func isASSSectionHeader(trimmed string) bool {
+	return len(trimmed) > 2 && strings.HasPrefix(trimmed, "[") && strings.HasSuffix(trimmed, "]")
+}
+
+func trimTrailingBlankLines(lines []string) []string {
+	end := len(lines)
+	for end > 0 && strings.TrimSpace(lines[end-1]) == "" {
+		end--
+	}
+	return lines[:end]
 }
 
 func writeWebVTT(w io.Writer, codecPrivate []byte, cues []SubtitleCue) error {

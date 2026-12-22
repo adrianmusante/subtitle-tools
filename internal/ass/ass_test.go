@@ -104,6 +104,43 @@ func TestRead_MissingEventsSection(t *testing.T) {
 	}
 }
 
+func TestRead_EventsMisplacedAfterTrailingSection(t *testing.T) {
+	input := `[Script Info]
+ScriptType: v4.00+
+Comment: non-event metadata before [Events]
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize
+Style: Default,Cabin,75
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:22:04.97,0:22:05.01,OP_eng,,0,0,0,,First frame of ED
+
+[Aegisub Extradata]
+Data: 2,a-mo,e{"uuid"#3A"abc"}
+Comment: non-event line in extradata
+Dialogue: 20,0:00:06.24,0:00:08.90,Default,,0,0,0,,Handler One to Undertaker:
+Dialogue: 20,0:00:08.90,0:00:13.56,Default,,0,0,0,,Enemy interception forces detected.
+`
+	doc, err := Read(strings.NewReader(input))
+	if err != nil {
+		t.Fatalf("Read() error: %v", err)
+	}
+	if len(doc.Events) != 3 {
+		t.Fatalf("got %d events, want 3: %+v", len(doc.Events), doc.Events)
+	}
+	if doc.Events[0].Kind != "Comment" {
+		t.Errorf("event 0 kind = %q, want Comment", doc.Events[0].Kind)
+	}
+	if doc.Events[1].Kind != "Dialogue" || doc.Events[1].Text != "Handler One to Undertaker:" {
+		t.Errorf("unexpected event 1: %+v", doc.Events[1])
+	}
+	if doc.Events[2].Kind != "Dialogue" || doc.Events[2].Text != "Enemy interception forces detected." {
+		t.Errorf("unexpected event 2: %+v", doc.Events[2])
+	}
+}
+
 type analyzeTextCase struct {
 	name      string
 	raw       string
