@@ -16,83 +16,144 @@ import (
 )
 
 const (
+	updateCLIGoldenEnv         = "UPDATE_CLI_GOLDEN"
 	updateFixGoldenEnv         = "UPDATE_FIX_GOLDEN"
 	mismatchContextBeforeLines = 10
 	mismatchContextAfterLines  = 2
 )
 
-type fixRegressionCase struct {
+type cliRegressionCase struct {
 	Args           []string `json:"args"`
 	ExpectedTarget string   `json:"expected_target"`
 }
 
+type goldenSuiteSpec struct {
+	casesRoot         string
+	updateEnv         string
+	inputFilename     string
+	defaultTarget     string
+	validTargets      []string
+	newCommand        func() *cobra.Command
+	resolveActualPath func(target, runDir, inputPath, outputPath string) string
+}
+
 func TestFixCLI_RegressionCases(t *testing.T) {
-	testCasesRoot := filepath.Join("testdata", "fix", "cases")
-	entries, err := os.ReadDir(testCasesRoot)
+	runGoldenRegressionSuite(t, goldenSuiteSpec{
+		casesRoot:     filepath.Join("testdata", "fix", "cases"),
+		updateEnv:     updateFixGoldenEnv,
+		inputFilename: "input.srt",
+		defaultTarget: "input",
+		validTargets:  []string{"input", "output"},
+		newCommand:    newFixTestCommand,
+		resolveActualPath: func(target, _ string, inputPath, outputPath string) string {
+			return resolveActualPath(target, inputPath, outputPath)
+		},
+	})
+}
+
+func runGoldenRegressionSuite(t *testing.T, spec goldenSuiteSpec) {
+	t.Helper()
+
+	entries, err := os.ReadDir(spec.casesRoot)
 	if err != nil {
 		if errors.Is(err, os.ErrNotExist) {
-			t.Skipf("no regression cases found under %s", testCasesRoot)
+			t.Skipf("no regression cases found under %s", spec.casesRoot)
 		}
-		t.Fatalf("ReadDir(%s): %v", testCasesRoot, err)
+		t.Fatalf("ReadDir(%s): %v", spec.casesRoot, err)
 	}
 
-	updateGolden := os.Getenv(updateFixGoldenEnv) == "1"
+	updateGolden := os.Getenv(spec.updateEnv) == "1" || os.Getenv(updateCLIGoldenEnv) == "1"
 
 	for _, entry := range entries {
 		if !entry.IsDir() {
 			continue
 		}
-		caseName := entry.Name()
-		caseDir := filepath.Join(testCasesRoot, caseName)
-
-		t.Run(caseName, func(t *testing.T) {
+		caseDir := filepath.Join(spec.casesRoot, entry.Name())
+		t.Run(entry.Name(), func(t *testing.T) {
 			t.Parallel()
-
-			cfg, err := loadFixRegressionCase(filepath.Join(caseDir, "case.json"))
-			if err != nil {
-				t.Fatalf("load case config: %v", err)
-			}
-
-			inputFixturePath := filepath.Join(caseDir, "input.srt")
-			expectedFixturePath := filepath.Join(caseDir, "expected.srt")
-			runDir := t.TempDir()
-			workDir := filepath.Join(runDir, "workdir")
-			inputRunPath := filepath.Join(runDir, "input.srt")
-			outputRunPath := filepath.Join(runDir, "output.srt")
-
-			if err := fs.CopyFile(inputFixturePath, inputRunPath); err != nil {
-				t.Fatalf("copy input fixture: %v", err)
-			}
-
-			args := materializeArgs(cfg.Args, inputRunPath, outputRunPath, workDir)
-			cmd := newFixTestCommand()
-			cmd.SetContext(context.Background())
-			cmd.SetArgs(args)
-
-			if err := cmd.Execute(); err != nil {
-				t.Fatalf("command execution failed: %v", err)
-			}
-
-			actualPath := resolveActualPath(cfg.ExpectedTarget, inputRunPath, outputRunPath)
-			if updateGolden {
-				if err := fs.CopyFile(actualPath, expectedFixturePath); err != nil {
-					t.Fatalf("update golden expected: %v", err)
-				}
-				return
-			}
-
-			actualB, readActualErr := os.ReadFile(actualPath)
-			expectedB, readExpectedErr := os.ReadFile(expectedFixturePath)
-			if readActualErr != nil || readExpectedErr != nil {
-				t.Fatalf("failed to read files for comparison (actualErr=%v, expectedErr=%v)", readActualErr, readExpectedErr)
-			}
-
-			if !bytes.Equal(normalizeLineEndings(expectedB), normalizeLineEndings(actualB)) {
-				report := buildMismatchReport(expectedFixturePath, actualPath, expectedB, actualB)
-				t.Fatalf("output mismatch\n%s", report)
-			}
+			runSingleGoldenCase(t, spec, caseDir, updateGolden)
 		})
 	}
+}
+
+func runSingleGoldenCase(t *testing.T, spec goldenSuiteSpec, caseDir string, updateGolden bool) {
+	t.Helper()
+
+	cfg, err := loadCLIRegressionCase(filepath.Join(caseDir, "case.json"), spec.defaultTarget, spec.validTargets)
+	if err != nil {
+		t.Fatalf("load case config: %v", err)
+	}
+
+	runDir := t.TempDir()
+	workDir := filepath.Join(runDir, "workdir")
+	inputRunPath := filepath.Join(runDir, spec.inputFilename)
+	outputRunPath := filepath.Join(runDir, "output.srt")
+
+	if err := fs.CopyFile(filepath.Join(caseDir, spec.inputFilename), inputRunPath); err != nil {
+		t.Fatalf("copy input fixture: %v", err)
+	}
+
+	cmd := spec.newCommand()
+	cmd.SetContext(context.Background())
+	cmd.SetArgs(materializeArgs(cfg.Args, inputRunPath, outputRunPath, workDir))
+	if err := cmd.Execute(); err != nil {
+		t.Fatalf("command execution failed: %v", err)
+	}
+
+	actualPath := spec.resolveActualPath(cfg.ExpectedTarget, runDir, inputRunPath, outputRunPath)
+	compareOrUpdateGolden(t, actualPath, filepath.Join(caseDir, "expected.srt"), updateGolden)
+}
+
+func compareOrUpdateGolden(t *testing.T, actualPath, expectedPath string, updateGolden bool) {
+	t.Helper()
+
+	if updateGolden {
+		if err := fs.CopyFile(actualPath, expectedPath); err != nil {
+			t.Fatalf("update golden expected: %v", err)
+		}
+		return
+	}
+
+	actualB, readActualErr := os.ReadFile(actualPath)
+	expectedB, readExpectedErr := os.ReadFile(expectedPath)
+	if readActualErr != nil || readExpectedErr != nil {
+		t.Fatalf("failed to read files for comparison (actualErr=%v, expectedErr=%v)", readActualErr, readExpectedErr)
+	}
+
+	if !bytes.Equal(normalizeLineEndings(expectedB), normalizeLineEndings(actualB)) {
+		t.Fatalf("output mismatch\n%s", buildMismatchReport(expectedPath, actualPath, expectedB, actualB))
+	}
+}
+
+func loadCLIRegressionCase(path, defaultTarget string, validTargets []string) (cliRegressionCase, error) {
+	b, err := os.ReadFile(path)
+	if err != nil {
+		return cliRegressionCase{}, err
+	}
+	var cfg cliRegressionCase
+	if err := json.Unmarshal(b, &cfg); err != nil {
+		return cliRegressionCase{}, err
+	}
+	if len(cfg.Args) == 0 {
+		return cliRegressionCase{}, fmt.Errorf("case has no args: %s", path)
+	}
+	cfg.ExpectedTarget = strings.ToLower(strings.TrimSpace(cfg.ExpectedTarget))
+	if cfg.ExpectedTarget == "" {
+		cfg.ExpectedTarget = defaultTarget
+	}
+	if !containsString(validTargets, cfg.ExpectedTarget) {
+		return cliRegressionCase{}, fmt.Errorf("invalid expected_target %q in %s", cfg.ExpectedTarget, path)
+	}
+	return cfg, nil
+}
+
+func containsString(items []string, target string) bool {
+	for _, item := range items {
+		if item == target {
+			return true
+		}
+	}
+	return false
 }
 
 func buildMismatchReport(expectedPath, actualPath string, expectedB, actualB []byte) string {
@@ -167,28 +228,6 @@ func formatLineWindow(lines []string, start, diffIdx, end int) string {
 		_, _ = fmt.Fprintf(&b, "%s %6d | %s\n", prefix, i+1, lineContent)
 	}
 	return strings.TrimRight(b.String(), "\n")
-}
-
-func loadFixRegressionCase(path string) (fixRegressionCase, error) {
-	b, err := os.ReadFile(path)
-	if err != nil {
-		return fixRegressionCase{}, err
-	}
-	var cfg fixRegressionCase
-	if err := json.Unmarshal(b, &cfg); err != nil {
-		return fixRegressionCase{}, err
-	}
-	if len(cfg.Args) == 0 {
-		return fixRegressionCase{}, fmt.Errorf("case has no args: %s", path)
-	}
-	cfg.ExpectedTarget = strings.ToLower(strings.TrimSpace(cfg.ExpectedTarget))
-	if cfg.ExpectedTarget == "" {
-		cfg.ExpectedTarget = "input"
-	}
-	if cfg.ExpectedTarget != "input" && cfg.ExpectedTarget != "output" {
-		return fixRegressionCase{}, fmt.Errorf("invalid expected_target %q in %s", cfg.ExpectedTarget, path)
-	}
-	return cfg, nil
 }
 
 func materializeArgs(args []string, inputPath, outputPath, workdir string) []string {

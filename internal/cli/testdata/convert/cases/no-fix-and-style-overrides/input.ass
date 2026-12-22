@@ -1,0 +1,8 @@
+[Script Info]
+ScriptType: v4.00+
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.00,0:00:08.00,OP-Bonus,,0,0,0,,Bonus line\Nkept verbatim
+Dialogue: 0,0:00:01.00,0:00:03.00,Main,,0,0,0,,First line\Nstays split
+Dialogue: 0,0:00:09.00,0:00:11.00,Extra-Note,,0,0,0,,Excluded manually

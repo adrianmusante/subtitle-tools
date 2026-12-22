@@ -1,0 +1,4 @@
+{
+  "args": ["{{input}}"],
+  "expected_target": "default"
+}

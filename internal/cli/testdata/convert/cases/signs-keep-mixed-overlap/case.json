@@ -1,0 +1,4 @@
+{
+  "args": ["--signs", "keep", "-o", "{{output}}", "{{input}}"],
+  "expected_target": "output"
+}

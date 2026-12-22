@@ -1,0 +1,4 @@
+{
+  "args": ["--keep-songs", "--signs", "strip", "-o", "{{output}}", "{{input}}"],
+  "expected_target": "output"
+}

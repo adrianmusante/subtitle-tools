@@ -1,0 +1,12 @@
+1
+00:00:10,000 --> 00:00:13,000
+Class: Hero
+Balanced offense and defense.
+Can use basic magic and equip any weapon.
+I told you there was a chance
+she might still be alive, right?
+
+2
+00:00:13,000 --> 00:00:15,000
+Let's move on.
+

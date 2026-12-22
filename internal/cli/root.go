@@ -64,6 +64,8 @@ func init() {
 	// Enable Cobra's built-in --version flag. This prints Version and exits.
 	rootCmd.SetVersionTemplate("{{.Version}}\n")
 
+	rootCmd.AddCommand(convertCmd)
+	rootCmd.AddCommand(extractCmd)
 	rootCmd.AddCommand(fixCmd)
 	rootCmd.AddCommand(translateCmd)
 	rootCmd.AddCommand(updateCmd)

@@ -1,6 +1,6 @@
 # subtitle-tools
 
-CLI toolkit for cleaning, fixing, and translating subtitles.
+CLI toolkit for extracting, converting, fixing, and translating subtitles.
 
 ## Install
 
@@ -31,6 +31,105 @@ Usage:
 ```text
 subtitle-tools [flags]
 subtitle-tools [command]
+```
+
+### convert
+
+Converts `.ass` and `.ssa` subtitle files to clean `.srt`.
+
+Features:
+- plain text output: strips all ASS override tags and inline `{...}` comments, converts `\N` to line breaks, and converts `\n`/`\h` to spaces.
+- 3-layer OP/ED, song, and karaoke filtering:
+  - technical layer: always removes `Comment:` events, vector drawings (`\p1`+), and Aegisub FX/templater effects (`fx`, `karaoke`, `template*`, `code*`). Karaoke-tagged events (`\k`, `\K`, `\kf`, `\ko`, `\kt`) are removed by default.
+  - style/actor layer: matches OP/ED, insert song, lyric, romaji/kanji, and credit style or actor names (e.g. `Shadow-OP-ENG`, `INS07-JP`, `ED2`, `Song-3`).
+  - animation burst layer: detects unlabelled styles made of dense overlapping or frame-by-frame positioned/animated fragments.
+- sign/caption handling: keeps readable on-screen signs and captions (`Sign`, `Caption`, `\pos`/`\move`) only when they do not overlap spoken dialogue (`--signs auto`), or keeps/strips all of them (`keep`, `strip`).
+- default `fix` pass: runs the default `fix` pipeline (sort, overlap merge, dedupe, balanced wrapping, HTML style strip) on the converted output unless `--no-fix` is passed.
+
+#### Usage:
+
+```text
+subtitle-tools convert [flags] <input-file>
+```
+
+Flags:
+
+| Flag              | Environment variable     | Description                                                                             | Type     | Default |
+|-------------------|--------------------------|-----------------------------------------------------------------------------------------|----------|---------|
+| `--dry-run`       | `SUBTITLE_TOOLS_DRY_RUN` | Write output to a temporary file and do not create the final output file                | bool     | `false` |
+| `--exclude-style` |                          | ASS style name(s) to exclude (comma-separated or repeatable)                            | strings  |         |
+| `--include-style` |                          | ASS style name(s) to force-include as dialogue (comma-separated or repeatable)          | strings  |         |
+| `--keep-songs`    |                          | Keep opening, ending, insert song, and karaoke lyric events                             | bool     | `false` |
+| `--no-fix`        |                          | Skip running the default fix pipeline after converting                                  | bool     | `false` |
+| `-o, --output`    |                          | Output `.srt` file path (defaults to `<input-stem>.srt`)                                | string   |         |
+| `--overwrite`     |                          | Overwrite output file if it already exists                                              | bool     | `false` |
+| `--signs`         |                          | On-screen sign/caption handling: `auto`, `keep`, or `strip`                             | string   | `auto`  |
+| `-w, --workdir`   | `SUBTITLE_TOOLS_WORKDIR` | Working directory base; unique subdirectory per run                                     | string   |         |
+
+Behavior:
+- If `-o/--output` is omitted, `convert` writes `<input-stem>.srt` next to the input file.
+- By default, `convert` refuses to overwrite an existing output file. Pass `--overwrite` to replace it.
+- If filtering leaves zero cues (for example, a Signs & Songs track), `convert` exits with an error and does not write an empty `.srt` file.
+- Use `-v/--verbose` to inspect per-style keep/drop counts and drop reasons.
+
+Examples:
+
+```bash
+subtitle-tools convert episode.ass
+subtitle-tools convert -o clean.srt --signs strip episode.ass
+subtitle-tools convert --keep-songs --include-style Sign episode.ass
+subtitle-tools convert -v --dry-run episode.ass
+```
+
+### extract
+
+Extracts text subtitle tracks from `.mkv` files without external dependencies (`ffmpeg` or `mkvextract` are not required).
+
+Supported codecs:
+- `S_TEXT/UTF8` (`.srt`)
+- `S_TEXT/ASS` (`.ass`, preserves original `ReadOrder`)
+- `S_TEXT/SSA` (`.ssa`)
+- `S_TEXT/WEBVTT` (`.vtt`)
+
+Bitmap subtitle tracks (such as `S_HDMV/PGS` and `S_VOBSUB`) are shown in `--list` and skipped with a warning during default extraction.
+
+#### Usage:
+
+```text
+subtitle-tools extract [flags] <input-file>
+```
+
+Flags:
+
+| Flag                | Environment variable     | Description                                                                             | Type    | Default |
+|---------------------|--------------------------|-----------------------------------------------------------------------------------------|---------|---------|
+| `--dry-run`         | `SUBTITLE_TOOLS_DRY_RUN` | Write extracted files to a temporary directory without modifying the destination        | bool    | `false` |
+| `--json`            |                          | Output track list as JSON (requires `--list`)                                           | bool    | `false` |
+| `--lang`            |                          | Language code(s) to extract (comma-separated or repeatable, e.g. `en`, `es`, `es-419`, `es-MX`, `spl`) | strings |         |
+| `-l, --list`        |                          | List subtitle tracks in the MKV without extracting                                      | bool    | `false` |
+| `-o, --output`      |                          | Output file path (only valid when extracting a single track)                            | string  |         |
+| `-d, --output-dir`  |                          | Output directory for extracted files (defaults to input file directory)                 | string  |         |
+| `--overwrite`       |                          | Overwrite output file(s) if they already exist                                          | bool    | `false` |
+| `-t, --track`       |                          | 0-based track ID(s) to extract (comma-separated or repeatable)                          | strings |         |
+| `-w, --workdir`     | `SUBTITLE_TOOLS_WORKDIR` | Working directory base; unique subdirectory per run                                     | string  |         |
+
+Behavior:
+- By default, `extract` extracts all supported text subtitle tracks in a single pass, writing files next to the input `.mkv`.
+- Track IDs are 0-based stream indices across all tracks in the container (matching `ffprobe`, `mkvextract`, and Bazarr), shown in the `TRACK_ID` column of `--list`. `--list --json` includes both `track_id` (0-based) and `track_number` (native 1-based Matroska `TrackNumber`).
+- Auto-generated filenames follow `<stem>.<lang>[.hi][.forced].<ext>`. When two extracted tracks would produce the same filename, `.track<N>` (using the 0-based `track_id`) is added before the extension to disambiguate them.
+- Language tags are normalized to canonical short BCP-47 codes (`eng` -> `en`, `spa` -> `es`). Latin American Spanish variants and aliases (`es-MX`, `es-AR`, `es-LA`, `es-419`, `es-*`, `spl`, `ea`, `latam`) canonicalize to `es-419`, `es-ES` stays `es-ES`, and `pob` maps to `pt-BR`. Original `raw_language` and `language_ietf` values remain in `--list --json`. For generic Spanish (`spa`/`es`), `es-419` or `es-ES` is inferred from the track title when a clear regional marker is present.
+- Regional `--lang` filters (such as `es-419`, `es-MX`, `spl`, `es-ES`, `en-US`, `pt-BR`) match only that canonical variant and do not match regionless tracks (`es`, `en`, `pt`). Base language filters (`es`, `en`, `en-*`) match all regional variants of that language.
+- `-o/--output` and `-d/--output-dir` are mutually exclusive. `-o/--output` requires that exactly one track matches.
+- By default, `extract` checks output paths before scanning clusters and refuses to overwrite existing files. Pass `--overwrite` to replace them.
+
+Examples:
+
+```bash
+subtitle-tools extract --list movie.mkv
+subtitle-tools extract --list --json movie.mkv
+subtitle-tools extract movie.mkv
+subtitle-tools extract --lang en,es-419 -d ./subs movie.mkv
+subtitle-tools extract --track 2 -o episode.ass episode.mkv
 ```
 
 ### fix
