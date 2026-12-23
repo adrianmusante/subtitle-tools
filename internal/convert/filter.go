@@ -13,6 +13,7 @@ import (
 const (
 	// Animation burst detection thresholds (Layer 3).
 	burstMinEvents         = 15
+	burstClusterMaxGap     = 500 * time.Millisecond
 	burstMinPosOrAnimRatio = 0.70
 	burstMinFrameRatio     = 0.50
 	burstMaxFrameDuration  = 120 * time.Millisecond
@@ -34,6 +35,7 @@ const (
 	DropKaraokeTag     DropReason = "karaoke-tag"
 	DropSongStyle      DropReason = "song-style"
 	DropAnimationBurst DropReason = "animation-burst"
+	DropDuplicate      DropReason = "duplicate"
 	DropSignStripped   DropReason = "sign-stripped"
 	DropSignOverlap    DropReason = "sign-overlap"
 )
@@ -334,28 +336,92 @@ type candidateEvent struct {
 	feat  ass.TextFeatures
 }
 
-// detectAnimationBurstStyles identifies styles that behave like unlabelled
-// per-character, per-word, or frame-by-frame animated effects (Layer 3).
-func detectAnimationBurstStyles(candidates []candidateEvent, includeSet map[string]struct{}) map[string]struct{} {
-	byStyle := make(map[string][]candidateEvent)
-	for _, c := range candidates {
+// detectAnimationBurstEvents identifies temporal clusters within each style
+// that behave like unlabelled per-character, per-word, or frame-by-frame
+// animated effects (Layer 3). Evaluating per temporal cluster prevents a
+// shared sign style from dropping unrelated readable signs elsewhere in the file.
+func detectAnimationBurstEvents(candidates []candidateEvent, includeSet map[string]struct{}) []bool {
+	byStyle := groupCandidateIndicesByStyle(candidates, includeSet)
+	burstMask := make([]bool, len(candidates))
+	for _, indices := range byStyle {
+		markBurstClustersForStyle(candidates, indices, burstMask)
+	}
+	return burstMask
+}
+
+func groupCandidateIndicesByStyle(candidates []candidateEvent, includeSet map[string]struct{}) map[string][]int {
+	byStyle := make(map[string][]int)
+	for i, c := range candidates {
 		key := strings.ToLower(strings.TrimSpace(c.event.Style))
 		if _, forced := includeSet[key]; forced {
 			continue
 		}
-		byStyle[key] = append(byStyle[key], c)
+		byStyle[key] = append(byStyle[key], i)
 	}
+	return byStyle
+}
 
-	burstStyles := make(map[string]struct{})
-	for styleKey, group := range byStyle {
-		if len(group) < burstMinEvents {
+func markBurstClustersForStyle(candidates []candidateEvent, indices []int, burstMask []bool) {
+	if len(indices) < burstMinEvents {
+		return
+	}
+	for _, cluster := range splitTemporalClusters(candidates, indices, burstClusterMaxGap) {
+		if len(cluster) < burstMinEvents {
 			continue
 		}
-		if isAnimationBurstGroup(group) {
-			burstStyles[styleKey] = struct{}{}
+		if isAnimationBurstGroup(selectCandidates(candidates, cluster)) {
+			for _, idx := range cluster {
+				burstMask[idx] = true
+			}
 		}
 	}
-	return burstStyles
+}
+
+func selectCandidates(candidates []candidateEvent, indices []int) []candidateEvent {
+	group := make([]candidateEvent, len(indices))
+	for i, idx := range indices {
+		group[i] = candidates[idx]
+	}
+	return group
+}
+
+// splitTemporalClusters sorts candidate indices by start time and groups events
+// whose time spans overlap or are separated by at most maxGap.
+func splitTemporalClusters(candidates []candidateEvent, indices []int, maxGap time.Duration) [][]int {
+	if len(indices) == 0 {
+		return nil
+	}
+	sorted := make([]int, len(indices))
+	copy(sorted, indices)
+	sort.Slice(sorted, func(i, j int) bool {
+		a, b := candidates[sorted[i]].event, candidates[sorted[j]].event
+		if a.Start != b.Start {
+			return a.Start < b.Start
+		}
+		if a.End != b.End {
+			return a.End < b.End
+		}
+		return a.Line < b.Line
+	})
+
+	var clusters [][]int
+	clusterStart := 0
+	clusterEnd := candidates[sorted[0]].event.End
+
+	for i := 1; i < len(sorted); i++ {
+		ev := candidates[sorted[i]].event
+		if ev.Start > clusterEnd+maxGap {
+			clusters = append(clusters, sorted[clusterStart:i])
+			clusterStart = i
+			clusterEnd = ev.End
+			continue
+		}
+		if ev.End > clusterEnd {
+			clusterEnd = ev.End
+		}
+	}
+	clusters = append(clusters, sorted[clusterStart:])
+	return clusters
 }
 
 func isAnimationBurstGroup(group []candidateEvent) bool {
