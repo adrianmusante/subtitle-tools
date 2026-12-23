@@ -134,12 +134,12 @@ func ConvertDocument(doc *ass.Document, opts Options) ([]*srt.Subtitle, Stats, e
 	stats := newStats(len(doc.Events))
 	candidates := filterInitialEvents(doc.Events, cfg, &stats)
 
-	var burstStyles map[string]struct{}
+	var burstMask []bool
 	if !cfg.keepSongs {
-		burstStyles = detectAnimationBurstStyles(candidates, cfg.includeSet)
+		burstMask = detectAnimationBurstEvents(candidates, cfg.includeSet)
 	}
 
-	dialogueEvents, signEvents := partitionDialogueAndSigns(candidates, burstStyles, cfg.includeSet, &stats)
+	dialogueEvents, signEvents := partitionDialogueAndSigns(candidates, burstMask, cfg.includeSet, &stats)
 	kept := collectKeptSubtitles(dialogueEvents, signEvents, cfg.signsMode, &stats)
 
 	srt.Sort(kept)
@@ -216,20 +216,20 @@ func checkFXOrSongDrop(ev ass.Event, feat ass.TextFeatures, keepSongs bool) (Dro
 
 func partitionDialogueAndSigns(
 	candidates []candidateEvent,
-	burstStyles map[string]struct{},
+	burstMask []bool,
 	includeSet map[string]struct{},
 	stats *Stats,
 ) ([]candidateEvent, []candidateEvent) {
 	var dialogueEvents []candidateEvent
 	var signEvents []candidateEvent
 
-	for _, c := range candidates {
+	for i, c := range candidates {
 		styleKey := strings.ToLower(strings.TrimSpace(c.event.Style))
 		if _, forceInclude := includeSet[styleKey]; forceInclude {
 			dialogueEvents = append(dialogueEvents, c)
 			continue
 		}
-		if _, isBurst := burstStyles[styleKey]; isBurst {
+		if len(burstMask) > i && burstMask[i] {
 			stats.recordDrop(c.event.Style, DropAnimationBurst)
 			continue
 		}
@@ -248,6 +248,12 @@ type keptEvent struct {
 	isSign    bool
 }
 
+type keptEventKey struct {
+	start time.Duration
+	end   time.Duration
+	text  string
+}
+
 func collectKeptSubtitles(
 	dialogueEvents []candidateEvent,
 	signEvents []candidateEvent,
@@ -256,8 +262,15 @@ func collectKeptSubtitles(
 ) []*srt.Subtitle {
 	events := make([]keptEvent, 0, len(dialogueEvents)+len(signEvents))
 	dialogueSpans := make([]timeSpan, 0, len(dialogueEvents))
+	seen := make(map[keptEventKey]struct{}, len(dialogueEvents)+len(signEvents))
 
 	for _, c := range dialogueEvents {
+		key := keptEventKey{start: c.event.Start, end: c.event.End, text: c.feat.CleanText}
+		if _, dup := seen[key]; dup {
+			stats.recordDrop(c.event.Style, DropDuplicate)
+			continue
+		}
+		seen[key] = struct{}{}
 		stats.recordKeep(c.event.Style, false)
 		dialogueSpans = append(dialogueSpans, timeSpan{start: c.event.Start, end: c.event.End})
 		events = append(events, keptEvent{candidate: c, isSign: false})
@@ -270,6 +283,12 @@ func collectKeptSubtitles(
 			stats.recordDrop(c.event.Style, reason)
 			continue
 		}
+		key := keptEventKey{start: c.event.Start, end: c.event.End, text: c.feat.CleanText}
+		if _, dup := seen[key]; dup {
+			stats.recordDrop(c.event.Style, DropDuplicate)
+			continue
+		}
+		seen[key] = struct{}{}
 		stats.recordKeep(c.event.Style, true)
 		events = append(events, keptEvent{candidate: c, isSign: true})
 	}
@@ -321,6 +340,23 @@ func buildKeptSubtitles(events []keptEvent) []*srt.Subtitle {
 }
 
 func appendClusterSubtitles(out []*srt.Subtitle, cluster []keptEvent, start, end time.Duration) []*srt.Subtitle {
+	if !isMixedSignDialogueCluster(cluster) {
+		for _, item := range cluster {
+			out = append(out, candidateToSubtitle(item.candidate))
+		}
+		return out
+	}
+
+	lines := collectMixedClusterLines(cluster)
+	return append(out, &srt.Subtitle{
+		Idx:      cluster[0].candidate.event.Line,
+		FromTime: start,
+		ToTime:   end,
+		Text:     strings.Join(lines, "\n"),
+	})
+}
+
+func isMixedSignDialogueCluster(cluster []keptEvent) bool {
 	hasSign := false
 	hasDialogue := false
 	for _, item := range cluster {
@@ -329,33 +365,33 @@ func appendClusterSubtitles(out []*srt.Subtitle, cluster []keptEvent, start, end
 		} else {
 			hasDialogue = true
 		}
-	}
-
-	if !hasSign || !hasDialogue {
-		for _, item := range cluster {
-			out = append(out, candidateToSubtitle(item.candidate))
+		if hasSign && hasDialogue {
+			return true
 		}
-		return out
 	}
+	return false
+}
 
+func collectMixedClusterLines(cluster []keptEvent) []string {
 	lines := make([]string, 0, len(cluster))
+	seenSignText := make(map[string]struct{}, len(cluster))
 	for _, item := range cluster {
-		if item.isSign {
-			lines = append(lines, item.candidate.feat.CleanText)
+		if !item.isSign {
+			continue
 		}
+		text := item.candidate.feat.CleanText
+		if _, dup := seenSignText[text]; dup {
+			continue
+		}
+		seenSignText[text] = struct{}{}
+		lines = append(lines, text)
 	}
 	for _, item := range cluster {
 		if !item.isSign {
 			lines = append(lines, item.candidate.feat.CleanText)
 		}
 	}
-
-	return append(out, &srt.Subtitle{
-		Idx:      cluster[0].candidate.event.Line,
-		FromTime: start,
-		ToTime:   end,
-		Text:     strings.Join(lines, "\n"),
-	})
+	return lines
 }
 
 func shouldKeepSign(ev ass.Event, signsMode string, mergedDialogue []timeSpan) (bool, DropReason) {

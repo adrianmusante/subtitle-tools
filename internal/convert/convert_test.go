@@ -112,6 +112,108 @@ func TestConvertDocument_AnimationBurstLayer3(t *testing.T) {
 	}
 }
 
+func TestConvertDocument_AnimationBurstPreservesReadableSignsInSameStyle(t *testing.T) {
+	doc := &ass.Document{
+		Events: []ass.Event{
+			// Standalone readable sign using the shared sign style.
+			{Kind: "Dialogue", Start: 1 * time.Second, End: 4 * time.Second, Style: "MixedSigns", Text: `{\pos(960,930)}May 13th, Stellar Year 2148`, Line: 1},
+			// Dialogue overlapping another readable sign in the same style.
+			{Kind: "Dialogue", Start: 20 * time.Second, End: 23 * time.Second, Style: "Default", Text: "Good morning.", Line: 2},
+			{Kind: "Dialogue", Start: 21 * time.Second, End: 22 * time.Second, Style: "MixedSigns", Text: `{\pos(500,200)}Military HQ`, Line: 3},
+		},
+	}
+
+	// Frame-by-frame burst later in the episode using the same "MixedSigns" style.
+	for i := 0; i < 20; i++ {
+		start := 60*time.Second + time.Duration(i)*40*time.Millisecond
+		doc.Events = append(doc.Events, ass.Event{
+			Kind:  "Dialogue",
+			Start: start,
+			End:   start + 40*time.Millisecond,
+			Style: "MixedSigns",
+			Text:  `{\pos(100,50)}S`,
+			Line:  i + 10,
+		})
+	}
+
+	// With --signs auto, the burst is dropped, the overlapping sign is dropped,
+	// and the standalone readable sign is kept.
+	subsAuto, statsAuto, err := ConvertDocument(doc, Options{SignsMode: SignsModeAuto})
+	if err != nil {
+		t.Fatalf("ConvertDocument(auto) error: %v", err)
+	}
+	if statsAuto.DroppedBy[DropAnimationBurst] != 20 {
+		t.Errorf("auto DropAnimationBurst = %d, want 20", statsAuto.DroppedBy[DropAnimationBurst])
+	}
+	if statsAuto.DroppedBy[DropSignOverlap] != 1 {
+		t.Errorf("auto DropSignOverlap = %d, want 1", statsAuto.DroppedBy[DropSignOverlap])
+	}
+	if len(subsAuto) != 2 {
+		t.Fatalf("auto got %d cues, want 2: %+v", len(subsAuto), subsAuto)
+	}
+	if subsAuto[0].Text != "May 13th, Stellar Year 2148" || subsAuto[1].Text != "Good morning." {
+		t.Errorf("auto cues = (%q, %q), want standalone sign and dialogue", subsAuto[0].Text, subsAuto[1].Text)
+	}
+
+	// With --signs keep, the burst is still dropped while both readable signs survive.
+	subsKeep, statsKeep, err := ConvertDocument(doc, Options{SignsMode: SignsModeKeep})
+	if err != nil {
+		t.Fatalf("ConvertDocument(keep) error: %v", err)
+	}
+	if statsKeep.DroppedBy[DropAnimationBurst] != 20 {
+		t.Errorf("keep DropAnimationBurst = %d, want 20", statsKeep.DroppedBy[DropAnimationBurst])
+	}
+	if statsKeep.KeptSigns != 2 {
+		t.Errorf("keep KeptSigns = %d, want 2", statsKeep.KeptSigns)
+	}
+	if len(subsKeep) != 2 {
+		t.Fatalf("keep got %d cues, want 2: %+v", len(subsKeep), subsKeep)
+	}
+	if subsKeep[0].Text != "May 13th, Stellar Year 2148" {
+		t.Errorf("keep cue 0 = %q, want standalone sign", subsKeep[0].Text)
+	}
+	if subsKeep[1].Text != "Military HQ\nGood morning." {
+		t.Errorf("keep cue 1 = %q, want sign above dialogue", subsKeep[1].Text)
+	}
+}
+
+func TestConvertDocument_DeduplicatesLayeredASSRenderCopies(t *testing.T) {
+	doc := &ass.Document{
+		Events: []ass.Event{
+			// 3 stacked ASS render layers (glow, outline, fill) for a standalone sign.
+			{Kind: "Dialogue", Layer: 0, Start: 1 * time.Second, End: 4 * time.Second, Style: "Signs", Text: `{\pos(960,930)\blur6}May 13th, Stellar Year 2148`, Line: 1},
+			{Kind: "Dialogue", Layer: 1, Start: 1 * time.Second, End: 4 * time.Second, Style: "Signs", Text: `{\pos(960,930)\bord1.2}May 13th, Stellar Year 2148`, Line: 2},
+			{Kind: "Dialogue", Layer: 2, Start: 1 * time.Second, End: 4 * time.Second, Style: "Signs", Text: `{\pos(960,930)}May 13th, Stellar Year 2148`, Line: 3},
+
+			// 3 stacked ASS render layers for a sign overlapping spoken dialogue,
+			// plus one layer with a slightly staggered end time.
+			{Kind: "Dialogue", Layer: 0, Start: 10 * time.Second, End: 13 * time.Second, Style: "Signs", Text: `{\pos(960,930)\blur6}May 20th, Stellar Year 2148`, Line: 4},
+			{Kind: "Dialogue", Layer: 1, Start: 10 * time.Second, End: 13 * time.Second, Style: "Signs", Text: `{\pos(960,930)\bord1.2}May 20th, Stellar Year 2148`, Line: 5},
+			{Kind: "Dialogue", Layer: 2, Start: 10 * time.Second, End: 13*time.Second + 10*time.Millisecond, Style: "Signs", Text: `{\pos(960,930)}May 20th, Stellar Year 2148`, Line: 6},
+			{Kind: "Dialogue", Layer: 20, Start: 10*time.Second + 300*time.Millisecond, End: 12 * time.Second, Style: "Default", Text: "What's wrong, Pleiades?", Line: 7},
+			{Kind: "Dialogue", Layer: 20, Start: 12 * time.Second, End: 13 * time.Second, Style: "Default", Text: "Please respond!", Line: 8},
+		},
+	}
+
+	subs, stats, err := ConvertDocument(doc, Options{SignsMode: SignsModeKeep})
+	if err != nil {
+		t.Fatalf("ConvertDocument() error: %v", err)
+	}
+	if stats.DroppedBy[DropDuplicate] != 3 {
+		t.Errorf("DropDuplicate = %d, want 3", stats.DroppedBy[DropDuplicate])
+	}
+	if len(subs) != 2 {
+		t.Fatalf("got %d cues, want 2: %+v", len(subs), subs)
+	}
+	if subs[0].Text != "May 13th, Stellar Year 2148" {
+		t.Errorf("cue 0 = %q, want single standalone sign", subs[0].Text)
+	}
+	wantMixed := "May 20th, Stellar Year 2148\nWhat's wrong, Pleiades?\nPlease respond!"
+	if subs[1].Text != wantMixed {
+		t.Errorf("cue 1 =\n%s\nwant:\n%s", subs[1].Text, wantMixed)
+	}
+}
+
 func TestConvertDocument_SignsModes(t *testing.T) {
 	doc := &ass.Document{
 		Events: []ass.Event{

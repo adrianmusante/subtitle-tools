@@ -42,8 +42,8 @@ Features:
 - 3-layer OP/ED, song, and karaoke filtering:
   - technical layer: always removes `Comment:` events, vector drawings (`\p1`+), and Aegisub FX/templater effects (`fx`, `karaoke`, `template*`, `code*`). Karaoke-tagged events (`\k`, `\K`, `\kf`, `\ko`, `\kt`) are removed by default.
   - style/actor layer: matches OP/ED, insert song, lyric, romaji/kanji, and credit style or actor names (e.g. `Shadow-OP-ENG`, `INS07-JP`, `ED2`, `Song-3`).
-  - animation burst layer: detects unlabelled styles made of dense overlapping or frame-by-frame positioned/animated fragments.
-- sign/caption handling: keeps readable on-screen signs and captions (`Sign`, `Caption`, `\pos`/`\move`) only when they do not overlap spoken dialogue (`--signs auto`), or keeps/strips all of them (`keep`, `strip`).
+  - animation burst layer: detects temporal clusters within each style made of dense overlapping or frame-by-frame positioned/animated fragments, preserving unrelated readable signs that share the same style.
+- sign/caption handling: keeps readable on-screen signs and captions (`Sign`, `Caption`, `\pos`/`\move`) only when they do not overlap spoken dialogue (`--signs auto`), or keeps/strips all of them (`keep`, `strip`), while deduplicating stacked ASS render layers with identical timestamps and text.
 - default `fix` pass: runs the default `fix` pipeline (sort, overlap merge, dedupe, balanced wrapping, HTML style strip) on the converted output unless `--no-fix` is passed.
 
 #### Usage:
