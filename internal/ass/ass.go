@@ -29,10 +29,33 @@ type Event struct {
 	Line   int    // 1-based line number in the source file
 }
 
+// StyleDef holds parsed typography attributes for a style defined in
+// [V4+ Styles] or [V4 Styles].
+type StyleDef struct {
+	Name          string
+	Fontname      string
+	Fontsize      float64
+	PrimaryColour string
+	Bold          int
+	Italic        int
+	Alignment     int
+	MarginV       int
+}
+
 // Document represents the parsed structure of an ASS/SSA subtitle file.
 type Document struct {
-	Styles []string
-	Events []Event
+	Styles    []string
+	StyleDefs map[string]StyleDef // keyed by lowercase style name
+	Events    []Event
+}
+
+// Default [V4+ Styles] column order for ASS v4+.
+var defaultStyleFields = []string{
+	"name", "fontname", "fontsize", "primarycolour", "secondarycolour",
+	"outlinecolour", "backcolour", "bold", "italic", "underline",
+	"strikeout", "scalex", "scaley", "spacing", "angle", "borderstyle",
+	"outline", "shadow", "alignment", "marginl", "marginr", "marginv",
+	"encoding",
 }
 
 // Default [Events] column order for ASS v4+.
@@ -45,14 +68,17 @@ type documentParser struct {
 	doc              *Document
 	section          string
 	hasEventsSection bool
-	styleNameCol     int
+	styleCols        map[string]int
 	eventFormat      []string
 	eventCols        map[string]int
 }
 
 func newDocumentParser() *documentParser {
 	return &documentParser{
-		doc:         &Document{},
+		doc: &Document{
+			StyleDefs: make(map[string]StyleDef),
+		},
+		styleCols:   buildColumnMap(defaultStyleFields),
 		eventFormat: defaultEventFields,
 		eventCols:   buildColumnMap(defaultEventFields),
 	}
@@ -123,8 +149,8 @@ func parseSectionHeader(trimmed string) (string, bool) {
 
 func (p *documentParser) parseStyleLine(trimmed string) {
 	if rest, ok := cutDirective(trimmed, "Format:"); ok {
-		if idx, found := findFieldIndex(splitFormatFields(rest), "name"); found {
-			p.styleNameCol = idx
+		if fields := splitFormatFields(rest); len(fields) > 0 {
+			p.styleCols = buildColumnMap(fields)
 		}
 		return
 	}
@@ -133,10 +159,20 @@ func (p *documentParser) parseStyleLine(trimmed string) {
 		return
 	}
 	parts := strings.Split(rest, ",")
-	if p.styleNameCol < len(parts) {
-		if name := strings.TrimSpace(parts[p.styleNameCol]); name != "" {
-			p.doc.Styles = append(p.doc.Styles, name)
-		}
+	name := strings.TrimSpace(getEventField(parts, p.styleCols, "name"))
+	if name == "" {
+		return
+	}
+	p.doc.Styles = append(p.doc.Styles, name)
+	p.doc.StyleDefs[strings.ToLower(name)] = StyleDef{
+		Name:          name,
+		Fontname:      strings.TrimSpace(getEventField(parts, p.styleCols, "fontname")),
+		Fontsize:      parseOptionalFloat(strings.TrimSpace(getEventField(parts, p.styleCols, "fontsize"))),
+		PrimaryColour: strings.ToUpper(strings.TrimSpace(getEventField(parts, p.styleCols, "primarycolour"))),
+		Bold:          parseOptionalInt(strings.TrimSpace(getEventField(parts, p.styleCols, "bold"))),
+		Italic:        parseOptionalInt(strings.TrimSpace(getEventField(parts, p.styleCols, "italic"))),
+		Alignment:     parseOptionalInt(strings.TrimSpace(getEventField(parts, p.styleCols, "alignment"))),
+		MarginV:       parseOptionalInt(strings.TrimSpace(getEventField(parts, p.styleCols, "marginv"))),
 	}
 }
 
@@ -203,15 +239,6 @@ func splitFormatFields(raw string) []string {
 	return fields
 }
 
-func findFieldIndex(fields []string, target string) (int, bool) {
-	for i, f := range fields {
-		if f == target {
-			return i, true
-		}
-	}
-	return -1, false
-}
-
 func buildColumnMap(fields []string) map[string]int {
 	m := make(map[string]int, len(fields))
 	for i, f := range fields {
@@ -266,6 +293,17 @@ func parseOptionalInt(raw string) int {
 		return 0
 	}
 	v, err := strconv.Atoi(raw)
+	if err != nil {
+		return 0
+	}
+	return v
+}
+
+func parseOptionalFloat(raw string) float64 {
+	if raw == "" {
+		return 0
+	}
+	v, err := strconv.ParseFloat(raw, 64)
 	if err != nil {
 		return 0
 	}
