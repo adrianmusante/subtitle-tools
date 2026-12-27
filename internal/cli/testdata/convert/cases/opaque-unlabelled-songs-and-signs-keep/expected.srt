@@ -1,0 +1,189 @@
+1
+00:00:02,000 --> 00:00:04,500
+We should check the perimeter first.
+
+2
+00:00:05,000 --> 00:00:07,500
+Are you sure the route is clear?
+
+3
+00:00:08,000 --> 00:00:10,500
+It looked quiet a minute ago.
+
+4
+00:00:11,000 --> 00:00:13,500
+Stay alert anyway!
+
+5
+00:00:14,000 --> 00:00:16,500
+Roger that.
+
+6
+00:00:18,000 --> 00:00:20,500
+North Outpost
+
+7
+00:00:21,000 --> 00:00:23,500
+Sensors are picking up movement ahead.
+
+8
+00:00:24,000 --> 00:00:26,500
+How many targets do you see?
+
+9
+00:00:27,000 --> 00:00:29,500
+At least a dozen near the ridge.
+
+10
+00:00:30,000 --> 00:00:32,500
+Then let's move out right now!
+
+11
+00:00:33,000 --> 00:00:35,500
+Lead the way.
+
+12
+00:00:36,000 --> 00:00:38,500
+Keep your guard up.
+
+13
+00:00:41,000 --> 00:00:43,000
+Watch the left flank!
+
+14
+00:00:47,000 --> 00:00:49,000
+I have it covered.
+
+15
+00:00:56,000 --> 00:00:58,500
+Push forward together!
+
+16
+00:01:07,000 --> 00:01:09,000
+Almost through the gate.
+
+17
+00:01:26,000 --> 00:01:28,500
+That was close.
+
+18
+00:01:29,000 --> 00:01:31,500
+Everyone still in one piece?
+
+19
+00:01:32,000 --> 00:01:34,500
+Yeah, barely a scratch.
+
+20
+00:01:35,000 --> 00:01:37,500
+Good, let's regroup by the depot.
+
+21
+00:01:38,000 --> 00:01:40,500
+I will radio the commander.
+
+22
+00:01:42,000 --> 00:01:44,500
+Tell her the road is secure.
+
+23
+00:01:46,000 --> 00:01:48,500
+Already on it.
+
+24
+00:01:50,000 --> 00:01:52,500
+Wait, did you hear that?
+
+25
+00:01:54,000 --> 00:01:56,500
+Just the wind through the valley.
+
+26
+00:01:58,000 --> 00:02:00,500
+Still gives me chills.
+
+27
+00:02:02,000 --> 00:02:04,500
+We should rest before dusk.
+
+28
+00:02:06,000 --> 00:02:08,500
+Agreed.
+
+29
+00:02:10,000 --> 00:02:13,000
+Seriously, she handled the tough part.
+Hey, do you have a minute?
+
+30
+00:02:15,000 --> 00:02:17,500
+Sure, what is on your mind?
+
+31
+00:02:19,000 --> 00:02:21,500
+The next sector won't be this easy.
+
+32
+00:02:23,000 --> 00:02:25,500
+We will train harder tomorrow.
+
+33
+00:02:27,000 --> 00:02:29,500
+Count me in!
+
+34
+00:02:31,000 --> 00:02:33,500
+Same here.
+
+35
+00:02:35,000 --> 00:02:37,500
+Let's check the supply crates.
+
+36
+00:02:39,000 --> 00:02:41,500
+Everything is accounted for.
+
+37
+00:02:43,000 --> 00:02:45,500
+Not a single ration missing.
+
+38
+00:02:47,000 --> 00:02:49,500
+That is rare for once.
+
+39
+00:02:51,000 --> 00:02:53,500
+Let's head back to base.
+
+40
+00:02:55,000 --> 00:02:57,500
+Dinner should be ready soon.
+
+41
+00:02:59,000 --> 00:03:01,500
+Now you are talking!
+
+42
+00:03:03,000 --> 00:03:05,500
+Don't get ahead of yourself.
+
+43
+00:03:07,000 --> 00:03:09,500
+First we file the mission report.
+
+44
+00:03:11,000 --> 00:03:13,500
+Fine, I'll write the summary.
+
+45
+00:03:15,000 --> 00:03:17,500
+Thanks, that helps a lot.
+
+46
+00:03:19,000 --> 00:03:21,500
+See you at the briefing room.
+
+47
+00:04:30,000 --> 00:04:32,500
+Next time, the real test begins.
+

@@ -35,6 +35,7 @@ const (
 	DropKaraokeTag     DropReason = "karaoke-tag"
 	DropSongStyle      DropReason = "song-style"
 	DropAnimationBurst DropReason = "animation-burst"
+	DropUnlabelledSong DropReason = "unlabelled-song"
 	DropDuplicate      DropReason = "duplicate"
 	DropSignStripped   DropReason = "sign-stripped"
 	DropSignOverlap    DropReason = "sign-overlap"
@@ -48,6 +49,18 @@ type StyleSummary struct {
 	Reasons map[DropReason]int
 }
 
+// SongClusterFinding describes a heuristic unlabelled song cluster that was
+// either auto-dropped or flagged with a warning for review.
+type SongClusterFinding struct {
+	Style      string
+	Start      time.Duration
+	End        time.Duration
+	EventCount int
+	Dropped    bool
+	Reason     string
+	Sample     string
+}
+
 // Stats summarizes event counts across the conversion pipeline.
 type Stats struct {
 	TotalEvents  int
@@ -55,6 +68,7 @@ type Stats struct {
 	KeptSigns    int
 	DroppedBy    map[DropReason]int
 	StyleSummary map[string]*StyleSummary
+	SongFindings []SongClusterFinding
 }
 
 func newStats(total int) Stats {

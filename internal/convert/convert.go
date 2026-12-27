@@ -135,11 +135,15 @@ func ConvertDocument(doc *ass.Document, opts Options) ([]*srt.Subtitle, Stats, e
 	candidates := filterInitialEvents(doc.Events, cfg, &stats)
 
 	var burstMask []bool
+	var unlabelledSongMask []bool
 	if !cfg.keepSongs {
 		burstMask = detectAnimationBurstEvents(candidates, cfg.includeSet)
+		var findings []SongClusterFinding
+		unlabelledSongMask, findings = detectUnlabelledSongClusters(candidates, burstMask, doc.StyleDefs, cfg.includeSet)
+		stats.SongFindings = findings
 	}
 
-	dialogueEvents, signEvents := partitionDialogueAndSigns(candidates, burstMask, cfg.includeSet, &stats)
+	dialogueEvents, signEvents := partitionDialogueAndSigns(candidates, burstMask, unlabelledSongMask, cfg.includeSet, &stats)
 	kept := collectKeptSubtitles(dialogueEvents, signEvents, cfg.signsMode, &stats)
 
 	srt.Sort(kept)
@@ -217,6 +221,7 @@ func checkFXOrSongDrop(ev ass.Event, feat ass.TextFeatures, keepSongs bool) (Dro
 func partitionDialogueAndSigns(
 	candidates []candidateEvent,
 	burstMask []bool,
+	unlabelledSongMask []bool,
 	includeSet map[string]struct{},
 	stats *Stats,
 ) ([]candidateEvent, []candidateEvent) {
@@ -231,6 +236,10 @@ func partitionDialogueAndSigns(
 		}
 		if len(burstMask) > i && burstMask[i] {
 			stats.recordDrop(c.event.Style, DropAnimationBurst)
+			continue
+		}
+		if len(unlabelledSongMask) > i && unlabelledSongMask[i] {
+			stats.recordDrop(c.event.Style, DropUnlabelledSong)
 			continue
 		}
 		if isSignEvent(c.event, c.feat) {
@@ -567,6 +576,28 @@ func writeSRT(path string, subs []*srt.Subtitle) error {
 }
 
 func logStats(stats Stats) {
+	for _, f := range stats.SongFindings {
+		timeRange := formatShortTimestamp(f.Start) + "-" + formatShortTimestamp(f.End)
+		if f.Dropped {
+			slog.Info("dropped unlabelled song block",
+				"style", f.Style,
+				"events", f.EventCount,
+				"time_range", timeRange,
+				"signal", f.Reason,
+				"sample", f.Sample,
+			)
+			continue
+		}
+		slog.Warn("possible unlabelled song block kept",
+			"style", f.Style,
+			"events", f.EventCount,
+			"time_range", timeRange,
+			"reason", f.Reason,
+			"sample", f.Sample,
+			"hint", fmt.Sprintf("use --exclude-style %s to remove it", f.Style),
+		)
+	}
+
 	slog.Debug("conversion summary",
 		"total_events", stats.TotalEvents,
 		"kept_dialogue", stats.KeptDialogue,
@@ -588,4 +619,15 @@ func logStats(stats Stats) {
 			"reasons", ss.Reasons,
 		)
 	}
+}
+
+func formatShortTimestamp(d time.Duration) string {
+	if d < 0 {
+		d = 0
+	}
+	totalSec := int(d / time.Second)
+	h := totalSec / 3600
+	m := (totalSec % 3600) / 60
+	s := totalSec % 60
+	return fmt.Sprintf("%02d:%02d:%02d", h, m, s)
 }

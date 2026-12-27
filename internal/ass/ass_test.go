@@ -63,6 +63,10 @@ func TestRead_ASSAndSSA(t *testing.T) {
 	if len(doc.Styles) != 2 || doc.Styles[0] != "Main" || doc.Styles[1] != "Sign" {
 		t.Fatalf("unexpected styles: %#v", doc.Styles)
 	}
+	mainDef, ok := doc.StyleDefs["main"]
+	if !ok || mainDef.Fontname != "Cabin" || mainDef.Fontsize != 75 {
+		t.Fatalf("unexpected Main StyleDef: %+v (ok=%v)", mainDef, ok)
+	}
 	if len(doc.Events) != 3 {
 		t.Fatalf("got %d events, want 3", len(doc.Events))
 	}

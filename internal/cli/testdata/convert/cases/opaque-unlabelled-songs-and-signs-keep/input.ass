@@ -1,0 +1,82 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Q0,Swis721 BT,48,&HC3F5F9,&HC3F5F9,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q1,Times New Roman,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q4,Swis721 BT,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q7,Swis721 BT,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q9,Swis721 BT,40,&HC3F5F9,&HC3F5F9,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:04.50,Q0,,0,0,0,,We should check the perimeter first.
+Dialogue: 0,0:00:05.00,0:00:07.50,Q0,,0,0,0,,Are you sure the route is clear?
+Dialogue: 0,0:00:08.00,0:00:10.50,Q0,,0,0,0,,It looked quiet a minute ago.
+Dialogue: 0,0:00:11.00,0:00:13.50,Q0,,0,0,0,,Stay alert anyway!
+Dialogue: 0,0:00:14.00,0:00:16.50,Q0,,0,0,0,,Roger that.
+Dialogue: 0,0:00:18.00,0:00:20.50,Q1,,0,0,0,,{\pos(200,100)}{\an7}North Outpost
+Dialogue: 0,0:00:21.00,0:00:23.50,Q0,,0,0,0,,Sensors are picking up movement ahead.
+Dialogue: 0,0:00:24.00,0:00:26.50,Q0,,0,0,0,,How many targets do you see?
+Dialogue: 0,0:00:27.00,0:00:29.50,Q0,,0,0,0,,At least a dozen near the ridge.
+Dialogue: 0,0:00:30.00,0:00:32.50,Q0,,0,0,0,,Then let's move out right now!
+Dialogue: 0,0:00:33.00,0:00:35.50,Q0,,0,0,0,,Lead the way.
+Dialogue: 0,0:00:36.00,0:00:38.50,Q0,,0,0,0,,Keep your guard up.
+Dialogue: 0,0:00:40.00,0:00:44.50,Q4,,0,0,0,,Shadows fade as the morning rises over the horizon
+Dialogue: 0,0:00:41.00,0:00:43.00,Q0,,0,0,0,,Watch the left flank!
+Dialogue: 0,0:00:45.00,0:00:49.50,Q4,,0,0,0,,Chasing distant echoes through the storm
+Dialogue: 0,0:00:47.00,0:00:49.00,Q0,,0,0,0,,I have it covered.
+Dialogue: 0,0:00:50.00,0:00:54.50,Q4,,0,0,0,,Every step brings back a brighter sky
+Dialogue: 0,0:00:55.00,0:00:59.50,Q4,,0,0,0,,Holding onto courage in the quiet night
+Dialogue: 0,0:00:56.00,0:00:58.50,Q0,,0,0,0,,Push forward together!
+Dialogue: 0,0:01:00.00,0:01:04.50,Q4,,0,0,0,,Even when the road ahead feels steep
+Dialogue: 0,0:01:05.00,0:01:09.50,Q4,,0,0,0,,We keep running toward a brand new dawn
+Dialogue: 0,0:01:07.00,0:01:09.00,Q0,,0,0,0,,Almost through the gate.
+Dialogue: 0,0:01:10.00,0:01:14.50,Q4,,0,0,0,,Can we reach the distant light?
+Dialogue: 0,0:01:15.00,0:01:19.50,Q4,,0,0,0,,Never letting go of what we promised
+Dialogue: 0,0:01:20.00,0:01:24.50,Q4,,0,0,0,,Carry the signal into tomorrow
+Dialogue: 0,0:01:26.00,0:01:28.50,Q0,,0,0,0,,That was close.
+Dialogue: 0,0:01:29.00,0:01:31.50,Q0,,0,0,0,,Everyone still in one piece?
+Dialogue: 0,0:01:32.00,0:01:34.50,Q0,,0,0,0,,Yeah, barely a scratch.
+Dialogue: 0,0:01:35.00,0:01:37.50,Q0,,0,0,0,,Good, let's regroup by the depot.
+Dialogue: 0,0:01:38.00,0:01:40.50,Q0,,0,0,0,,I will radio the commander.
+Dialogue: 0,0:01:42.00,0:01:44.50,Q0,,0,0,0,,Tell her the road is secure.
+Dialogue: 0,0:01:46.00,0:01:48.50,Q0,,0,0,0,,Already on it.
+Dialogue: 0,0:01:50.00,0:01:52.50,Q0,,0,0,0,,Wait, did you hear that?
+Dialogue: 0,0:01:54.00,0:01:56.50,Q0,,0,0,0,,Just the wind through the valley.
+Dialogue: 0,0:01:58.00,0:02:00.50,Q0,,0,0,0,,Still gives me chills.
+Dialogue: 0,0:02:02.00,0:02:04.50,Q0,,0,0,0,,We should rest before dusk.
+Dialogue: 0,0:02:06.00,0:02:08.50,Q0,,0,0,0,,Agreed.
+Dialogue: 0,0:02:10.00,0:02:13.00,Q7,,0,0,0,,Seriously, she handled the tough part.
+Dialogue: 0,0:02:10.00,0:02:13.00,Q0,,0,0,0,,Hey, do you have a minute?
+Dialogue: 0,0:02:15.00,0:02:17.50,Q0,,0,0,0,,Sure, what is on your mind?
+Dialogue: 0,0:02:19.00,0:02:21.50,Q0,,0,0,0,,The next sector won't be this easy.
+Dialogue: 0,0:02:23.00,0:02:25.50,Q0,,0,0,0,,We will train harder tomorrow.
+Dialogue: 0,0:02:27.00,0:02:29.50,Q0,,0,0,0,,Count me in!
+Dialogue: 0,0:02:31.00,0:02:33.50,Q0,,0,0,0,,Same here.
+Dialogue: 0,0:02:35.00,0:02:37.50,Q0,,0,0,0,,Let's check the supply crates.
+Dialogue: 0,0:02:39.00,0:02:41.50,Q0,,0,0,0,,Everything is accounted for.
+Dialogue: 0,0:02:43.00,0:02:45.50,Q0,,0,0,0,,Not a single ration missing.
+Dialogue: 0,0:02:47.00,0:02:49.50,Q0,,0,0,0,,That is rare for once.
+Dialogue: 0,0:02:51.00,0:02:53.50,Q0,,0,0,0,,Let's head back to base.
+Dialogue: 0,0:02:55.00,0:02:57.50,Q0,,0,0,0,,Dinner should be ready soon.
+Dialogue: 0,0:02:59.00,0:03:01.50,Q0,,0,0,0,,Now you are talking!
+Dialogue: 0,0:03:03.00,0:03:05.50,Q0,,0,0,0,,Don't get ahead of yourself.
+Dialogue: 0,0:03:07.00,0:03:09.50,Q0,,0,0,0,,First we file the mission report.
+Dialogue: 0,0:03:11.00,0:03:13.50,Q0,,0,0,0,,Fine, I'll write the summary.
+Dialogue: 0,0:03:15.00,0:03:17.50,Q0,,0,0,0,,Thanks, that helps a lot.
+Dialogue: 0,0:03:19.00,0:03:21.50,Q0,,0,0,0,,See you at the briefing room.
+Dialogue: 0,0:03:25.00,0:03:28.00,Q9,,0,0,0,,Starlight signal!
+Dialogue: 0,0:03:28.00,0:03:31.00,Q9,,0,0,0,,Yozora no mukou e
+Dialogue: 0,0:03:48.00,0:03:52.00,Q9,,0,0,0,,Yozora ni hibiku chiisana koe
+Dialogue: 0,0:03:48.00,0:03:52.50,Q9,,0,0,0,,Kaze no naka de yurete iru
+Dialogue: 0,0:03:52.50,0:03:57.00,Q9,,0,0,0,,Mada minu ashita o sagashite
+Dialogue: 0,0:03:57.00,0:04:01.50,Q9,,0,0,0,,Kimi to aruku nagai michi
+Dialogue: 0,0:04:01.50,0:04:06.00,Q9,,0,0,0,,Kokoro no oku ni tomoru akari
+Dialogue: 0,0:04:06.00,0:04:10.50,Q9,,0,0,0,,Ima sugu todoketai omoi
+Dialogue: 0,0:04:10.50,0:04:15.00,Q9,,0,0,0,,Hoshikuzu koete tonde yuku
+Dialogue: 0,0:04:15.00,0:04:20.00,Q9,,0,0,0,,Owaranai yume no mukou e
+Dialogue: 0,0:04:30.00,0:04:32.50,Q0,,0,0,0,,Next time, the real test begins.

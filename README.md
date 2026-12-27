@@ -39,10 +39,11 @@ Converts `.ass` and `.ssa` subtitle files to clean `.srt`.
 
 Features:
 - plain text output: strips all ASS override tags and inline `{...}` comments, converts `\N` to line breaks, and converts `\n`/`\h` to spaces.
-- 3-layer OP/ED, song, and karaoke filtering:
+- 4-layer OP/ED, song, and karaoke filtering:
   - technical layer: always removes `Comment:` events, vector drawings (`\p1`+), and Aegisub FX/templater effects (`fx`, `karaoke`, `template*`, `code*`). Karaoke-tagged events (`\k`, `\K`, `\kf`, `\ko`, `\kt`) are removed by default.
   - style/actor layer: matches OP/ED, insert song, lyric, romaji/kanji, and credit style or actor names (e.g. `Shadow-OP-ENG`, `INS07-JP`, `ED2`, `Song-3`).
   - animation burst layer: detects temporal clusters within each style made of dense overlapping or frame-by-frame positioned/animated fragments, preserving unrelated readable signs that share the same style.
+  - unlabelled song block layer: conservatively auto-drops song-like temporal clusters in opaque/auto-generated styles (e.g. `Q4`, `Q9`, `Style2`) when typography and content signals agree (music symbols, Japanese/CJK script in a Latin dialogue track, or sharp punctuation drop relative to the dominant dialogue style), while preserving positioned signs, recurring dialogue styles, and semantic style names (emitting a `WARN` log with `--exclude-style` guidance for borderline or semantic-style song blocks).
 - sign/caption handling: keeps readable on-screen signs and captions (`Sign`, `Caption`, `\pos`/`\move`) only when they do not overlap spoken dialogue (`--signs auto`), or keeps/strips all of them (`keep`, `strip`), while deduplicating stacked ASS render layers with identical timestamps and text.
 - default `fix` pass: runs the default `fix` pipeline (sort, overlap merge, dedupe, balanced wrapping, HTML style strip) on the converted output unless `--no-fix` is passed.
 
